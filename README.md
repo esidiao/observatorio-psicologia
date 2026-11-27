@@ -20,7 +20,7 @@ Compartilha o método e o design system; não compartilha código, dados nem dep
 | Vagas **a distância em atividade** | **591** | **0** (encerradas por decreto) |
 | Vagas **semipresenciais** | **0** | 33.256 |
 | Participação da oferta não presencial | **0,2%** | 58,7% |
-| Polos | 2.500 locais em 1.488 municípios | 3.352 em 1.404 |
+| Polos | 2.498 locais em 1.488 municípios | 3.345 em 1.404 |
 | Vagas em cursos encerrados ou em extinção | 200 (1 curso) | 39.580 (24 cursos) |
 | Matrículas | 410.621 | 49.505 |
 | Concluintes | 44.301 | 2.463 |
@@ -55,13 +55,20 @@ E a modalidade está encolhendo, não crescendo:
 | 2022 | 4.057 | 755 |
 | 2023 | 2.905 | 204 |
 | 2024 | 549 | 114 |
-| 2025 | **591** | 2.500 |
+| 2025 | **591** | 2.498 |
 
 O salto dos polos é de MEDIDA, não de oferta: em 2025 o polo mora na tabela de local de
 oferta, que lista o endereço de cada local por curso, enquanto o cadastro de 2024 trazia
 uma linha agregada por camada. Os dois cursos a distância que restaram são atendidos por
-2.500 locais distintos, em 1.488 municípios — e é por isso que a comparação da coluna de
+2.498 locais distintos, em 1.488 municípios — e é por isso que a comparação da coluna de
 polos entre 2024 e 2025 não é comparação, e está dita como tal na página da série.
+
+Duas linhas de polo vêm sem `CO_LOCAL_OFERTA`, e o código vazio entrava no conjunto de
+locais como se fosse um local — colapsando em um polo inventado por UF afetada. O
+município delas, que é conhecido, continua contando no alcance; a identidade do polo, não.
+Onze polos ativos vêm sem UF, contados e declarados em
+`metadados.sem_localizacao.polos_sem_uf` e nunca atribuídos: polo é por definição um
+endereço.
 
 ### A anomalia que este observatório publica em vez de esconder
 

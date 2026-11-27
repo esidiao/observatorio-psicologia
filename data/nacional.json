@@ -57,6 +57,10 @@
    "polos_sem_uf": {
     "ativos": 11,
     "em_extincao": 0
+   },
+   "polos_sem_codigo": {
+    "ativos": 2,
+    "em_extincao": 0
    }
   },
   "gerado_em": "2026-11-26",
@@ -2063,7 +2067,7 @@
    "vagas_capital": 5409,
    "n_cursos_presencial": 91,
    "n_cursos_ead": 1,
-   "ead_polos_registros": 210,
+   "ead_polos_registros": 209,
    "matriculas": 25032,
    "matriculas_presencial": 24939,
    "matriculas_ead": 93,
@@ -2154,7 +2158,7 @@
    "vagas_capital": 1105,
    "n_cursos_presencial": 65,
    "n_cursos_ead": 0,
-   "ead_polos_registros": 156,
+   "ead_polos_registros": 155,
    "matriculas": 15541,
    "matriculas_presencial": 15541,
    "matriculas_ead": 0,

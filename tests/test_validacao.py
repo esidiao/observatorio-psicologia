@@ -65,12 +65,16 @@ MATRICULAS_EM_EXTINCAO = 186
 # polo. O salto é de MEDIDA, não de oferta: em 2025 o polo mora na tabela de
 # local de oferta, que lista o endereço de cada local por curso, enquanto o
 # cadastro de 2024 trazia uma linha agregada por camada.
-POLOS_REGISTROS = 2500
+POLOS_REGISTROS = 2498
 POLOS_MUNICIPIOS = 1488
 POLOS_EM_EXTINCAO = 0
 # Polo que a fonte não localiza: contado e declarado, nunca atribuído a UF.
 POLOS_SEM_UF_ATIVOS = 11
 POLOS_SEM_UF_EM_EXTINCAO = 0
+# Linhas de polo sem `CO_LOCAL_OFERTA`: o código vazio entrava no conjunto de
+# locais como se fosse um local, colapsando em um polo que não existe.
+POLOS_SEM_CODIGO_ATIVOS = 2
+POLOS_SEM_CODIGO_EM_EXTINCAO = 0
 
 MATRICULAS = 410621
 CONCLUINTES = 44301
@@ -242,6 +246,12 @@ def test_polos_ead():
               .get("polos_sem_uf") or {})
     assert sem_uf.get("ativos") == POLOS_SEM_UF_ATIVOS
     assert sem_uf.get("em_extincao") == POLOS_SEM_UF_EM_EXTINCAO
+    sem_codigo = ((_ler("bruto.json")["metadados"].get("sem_localizacao") or {})
+                  .get("polos_sem_codigo") or {})
+    assert sem_codigo.get("ativos") == POLOS_SEM_CODIGO_ATIVOS, (
+        f"linhas de polo ativo sem código de local: esperado "
+        f"{POLOS_SEM_CODIGO_ATIVOS}, veio {sem_codigo.get('ativos')}")
+    assert sem_codigo.get("em_extincao") == POLOS_SEM_CODIGO_EM_EXTINCAO
 
 
 def test_fluxo():

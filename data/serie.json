@@ -94,7 +94,7 @@
    "n_cursos_presencial": 1316,
    "n_ies": 1080,
    "municipios_oferta": 514,
-   "ead_polos_registros": 2500,
+   "ead_polos_registros": 2498,
    "ead_polos_municipios": 1488,
    "matriculas": 410621,
    "concluintes": 44301
@@ -1247,7 +1247,7 @@
     "n_cursos_presencial": 91,
     "n_ies": 76,
     "municipios_oferta": 33,
-    "ead_polos_registros": 210,
+    "ead_polos_registros": 209,
     "ead_polos_municipios": 129,
     "matriculas": 25032,
     "concluintes": 3025
@@ -1631,7 +1631,7 @@
     "n_cursos_presencial": 65,
     "n_ies": 47,
     "municipios_oferta": 34,
-    "ead_polos_registros": 156,
+    "ead_polos_registros": 155,
     "ead_polos_municipios": 93,
     "matriculas": 15541,
     "concluintes": 1588
