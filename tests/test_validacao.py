@@ -17,27 +17,77 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent
 DATA = REPO / "data"
 
-CENSO = 2024
+CENSO = 2025
 CICLO_CPC = "2022"
 COMPETENCIA_CNES = "202609"
 ANOMES_SUAS = "202608"
 
-# ------------------------------------------------------- âncoras: Censo 2024
-REGISTROS_CENSO = 1372
+# ------------------------------------------------------- âncoras: Censo 2025
+#
+# A EDIÇÃO MUDOU DE FORMA, NÃO SÓ DE NÚMERO.
+#
+# O INEP normalizou os microdados em 2025: o cadastro único virou sete tabelas
+# e `TP_DIMENSAO` deixou de existir. Por isso `REGISTROS_CENSO` cai de 1.372
+# para 1.319 sem que nada tenha encolhido — antes era uma linha por curso E POR
+# CAMADA, agora é uma linha por curso.
+#
+# E HÁ UMA ANOMALIA QUE ESTE OBSERVATÓRIO PUBLICA EM VEZ DE ESCONDER.
+#
+# O Decreto 12.456/2025 encerrou a graduação em saúde inteiramente a distância.
+# Psicologia é um curso de saúde, e nos observatórios irmãos a medição confirmou
+# o encerramento: Fisioterapia e Fonoaudiologia têm ZERO capacidade ativa a
+# distância, com a oferta encerrada aparecendo em extinção. Aqui, não: o Censo
+# 2025 traz DOIS cursos a distância declarados EM ATIVIDADE, com 591 vagas, e o
+# único curso em extinção do recorte é presencial.
+#
+# As âncoras ficam como a fonte está. Se uma edição futura resolver a
+# contradição — em qualquer um dos dois sentidos —, estes números falham e a
+# mudança entra num commit que a explique, em vez de passar calada.
+REGISTROS_CENSO = 1319           # cursos, não mais curso × camada
 UFS_COM_PRESENCIAL = 27
-MUNICIPIOS_COM_OFERTA = 498
-CURSOS_PRESENCIAIS = 1256
-VAGAS_PRESENCIAL = 276250
-VAGAS_EAD = 549
-POLOS_REGISTROS = 114
-POLOS_MUNICIPIOS = 105
-MATRICULAS = 375574
-CONCLUINTES = 49065
-IES_DISTINTAS = 1032
+MUNICIPIOS_COM_OFERTA = 514
+CURSOS_PRESENCIAIS = 1316        # em atividade
+VAGAS_PRESENCIAL = 296638
+VAGAS_SEMIPRESENCIAL = 0         # categoria nova, e vazia neste curso
+VAGAS_EAD = 591                  # ATIVA, apesar do decreto — ver acima
+VAGAS_TOTAL_ATIVA = 297229
+CURSOS_EAD_ATIVOS = 2
+
+# Situação de curso, coluna que só existe de 2025 em diante. Um curso
+# presencial em extinção, com 200 vagas e 186 matrículas.
+VAGAS_EM_EXTINCAO = 200
+CURSOS_EM_EXTINCAO = 1
+MATRICULAS_EM_EXTINCAO = 186
+
+# Polos: a rede dos dois cursos a distância que restaram, contada por LOCAL
+# distinto. Em 2024 eram 114 registros em 105 municípios, e quatro UFs não
+# tinham nenhum; agora são 2.500 locais em 1.488 municípios e não há UF sem
+# polo. O salto é de MEDIDA, não de oferta: em 2025 o polo mora na tabela de
+# local de oferta, que lista o endereço de cada local por curso, enquanto o
+# cadastro de 2024 trazia uma linha agregada por camada.
+POLOS_REGISTROS = 2500
+POLOS_MUNICIPIOS = 1488
+POLOS_EM_EXTINCAO = 0
+# Polo que a fonte não localiza: contado e declarado, nunca atribuído a UF.
+POLOS_SEM_UF_ATIVOS = 11
+POLOS_SEM_UF_EM_EXTINCAO = 0
+
+MATRICULAS = 410621
+CONCLUINTES = 44301
+INGRESSOS = 145627
+IES_DISTINTAS = 1083            # soma por UF; distintas no país são 1.080
+
+# Uma linha de curso a distância vem sem local de oferta próprio e é atribuída
+# à UF-sede da mantenedora: 587 das 591 vagas a distância. Nenhuma linha
+# presencial é atribuída, e um teste garante isso.
+ATRIBUIDAS_PELA_SEDE_LINHAS = 1
+ATRIBUIDAS_PELA_SEDE_VAGAS = 587
 
 # A EaD como fato estrutural, medido em UFs e não em vagas.
 UFS_SEM_VAGA_EAD = 25
-UFS_SEM_POLO = ["AC", "AP", "RO", "RR"]
+# Em 2024 quatro UFs não tinham polo nenhum. Em 2025 todas têm, pelo motivo
+# explicado em POLOS_REGISTROS — a lista fica vazia, e vazia por medida.
+UFS_SEM_POLO = []
 PCT_EAD_MAXIMO = 1.0          # participação nacional da EaD, em %
 
 # --------------------------------------------------------- âncoras: CPC 2022
@@ -79,6 +129,21 @@ def _ler(nome):
         raise SystemExit(
             f"[ERRO] {caminho} ausente. Rode o pipeline antes dos testes.")
     return json.loads(caminho.read_text(encoding="utf-8"))
+
+
+def _esquema():
+    prov = _ler("_proveniencia.json").get("fontes", {}).get("censo", {})
+    return prov.get("esquema", "unico")
+
+
+def _fatia_de_curso():
+    import csv
+    csv.field_size_limit(1 << 24)
+    caminho = (DATA.parent / "etl" / "dados" / f"curso_psicologia_{CENSO}.csv")
+    if not caminho.exists():
+        return None
+    with caminho.open(encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f, delimiter=";"))
 
 
 def _soma(ufs, campo):
@@ -153,9 +218,30 @@ def test_cursos_e_ies():
 
 
 def test_polos_ead():
+    """
+    A rede dos dois cursos a distância que restaram, e o polo que a fonte não
+    localiza.
+
+    Em 2025 a bandeira de polo mora na tabela de local de oferta, e ela marca
+    como polo também o endereço de curso PRESENCIAL — 657 deles neste recorte.
+    Esses ficam fora: contá-los faria a Psicologia aparecer com uma rede de
+    oferta a distância que ela não tem.
+
+    E onze polos ativos vêm sem UF. O total nacional é a soma das UFs, então
+    descartá-los em silêncio deixaria o número publicado onze polos abaixo das
+    linhas da fonte, sem nada explicando a diferença. Eles são contados e
+    declarados, nunca atribuídos: um polo é por definição um endereço.
+    """
     ufs = _ler("nacional.json")["ufs"]
-    assert _soma(ufs, "ead_polos_registros") == POLOS_REGISTROS
+    assert _soma(ufs, "ead_polos_registros") == POLOS_REGISTROS, (
+        f"polos: esperado {POLOS_REGISTROS}, veio "
+        f"{_soma(ufs, 'ead_polos_registros')}")
     assert _soma(ufs, "ead_polos_municipios") == POLOS_MUNICIPIOS
+    assert _soma(ufs, "polos_em_extincao") == POLOS_EM_EXTINCAO
+    sem_uf = ((_ler("bruto.json")["metadados"].get("sem_localizacao") or {})
+              .get("polos_sem_uf") or {})
+    assert sem_uf.get("ativos") == POLOS_SEM_UF_ATIVOS
+    assert sem_uf.get("em_extincao") == POLOS_SEM_UF_EM_EXTINCAO
 
 
 def test_fluxo():
@@ -194,6 +280,86 @@ def test_ead_quase_nao_existe():
         f"participação da EaD em {pct:.2f}% — acima do teto de "
         f"{PCT_EAD_MAXIMO}%. Se a modalidade cresceu de verdade, é notícia e a "
         "âncora muda; se não, o tratamento sede/polo quebrou.")
+
+
+def test_o_esquema_declarado_bate_com_a_edicao():
+    """
+    Garante que as invariantes do esquema normalizado vão ACORDAR.
+
+    Sem isto, bastaria a proveniência trazer a chave errada para os testes que
+    dependem do esquema ficarem inertes para sempre — passando sem olhar nada,
+    inclusive depois de a edição nova entrar. Teste que se desliga sozinho e
+    continua verde é pior que teste ausente, porque dá a impressão de
+    cobertura.
+    """
+    esperado = "normalizado" if CENSO >= 2025 else "unico"
+    assert _esquema() == esperado, (
+        f"o Censo publicado é {CENSO} e a proveniência declara esquema "
+        f"{_esquema()!r}; esperado {esperado!r}.")
+
+
+def test_a_ead_ativa_apesar_do_decreto_continua_declarada():
+    """
+    A anomalia desta edição, fixada como âncora.
+
+    O Decreto 12.456/2025 encerrou a graduação em saúde inteiramente a
+    distância, e Psicologia é um curso de saúde. Nos observatórios irmãos a
+    medição confirmou o encerramento. Aqui o Censo 2025 traz dois cursos a
+    distância DECLARADOS EM ATIVIDADE.
+
+    Este teste não resolve a contradição — não é papel dele, e o Censo não
+    responde qual lado está desatualizado. Ele fixa o que a fonte diz, para que
+    uma edição futura que mude isso, em qualquer sentido, falhe aqui em vez de
+    passar calada. Um número anômalo que muda em silêncio é pior que o número
+    anômalo.
+    """
+    ufs = _ler("nacional.json")["ufs"]
+    assert _soma(ufs, "n_cursos_ead") == CURSOS_EAD_ATIVOS, (
+        f"cursos a distância em atividade: esperado {CURSOS_EAD_ATIVOS}, veio "
+        f"{_soma(ufs, 'n_cursos_ead')}. Se chegaram a zero, o decreto se "
+        "cumpriu no cadastro e a nota da página da série tem de mudar junto; "
+        "se cresceram, é notícia maior ainda.")
+    assert _soma(ufs, "vagas_ead") == VAGAS_EAD
+    assert _soma(ufs, "vagas_em_extincao") == VAGAS_EM_EXTINCAO, (
+        f"vagas em extinção: esperado {VAGAS_EM_EXTINCAO}, veio "
+        f"{_soma(ufs, 'vagas_em_extincao')}")
+    assert _soma(ufs, "vagas_semipresencial") == VAGAS_SEMIPRESENCIAL, (
+        "apareceu oferta semipresencial em Psicologia — categoria criada em "
+        "2025 e até agora vazia neste curso. É notícia, e as âncoras e as "
+        "seções do site mudam junto.")
+    assert (_soma(ufs, "vagas_presencial") + _soma(ufs, "vagas_ead")
+            + _soma(ufs, "vagas_semipresencial")) == VAGAS_TOTAL_ATIVA, (
+        "a capacidade ativa publicada não é a soma dos formatos ativos")
+
+
+def test_so_a_oferta_sem_endereco_e_atribuida_pela_sede():
+    """
+    Atribuir pela mantenedora é legítimo para um caso e proibido para o outro.
+
+    Até 2024 `TP_DIMENSAO` separava a SEDE de curso a distância — sem UF por
+    natureza, e atribuída pela mantenedora — da camada "sem localização", que
+    era a fonte dizendo que NÃO SABE onde aquilo está, e que não se atribui.
+    Sem essa coluna, o que separa os dois é o FORMATO DE OFERTA: curso
+    presencial tem endereço por definição, então presencial sem localização é
+    informação faltando, não oferta deslocalizada.
+    """
+    if _esquema() != "normalizado":
+        return
+    cursos = _fatia_de_curso()
+    if cursos is None:
+        return
+    sem_uf = [l for l in cursos if not (l.get("SG_UF_LO") or "").strip()]
+    presenciais = [l for l in sem_uf
+                   if (l.get("TP_MODALIDADE_ENSINO") or "").strip() == "1"]
+    meta = _ler("bruto.json")["metadados"]
+    por_ies = (meta.get("sem_localizacao") or {}).get(
+        "atribuidas_pela_sede_da_ies") or {}
+    assert por_ies.get("linhas", 0) == len(sem_uf) - len(presenciais), (
+        f"{len(sem_uf)} cursos sem local de oferta, {len(presenciais)} deles "
+        f"presenciais, e {por_ies.get('linhas')} atribuições pela sede. Os "
+        "presenciais não podem estar entre as atribuídas.")
+    assert por_ies.get("linhas") == ATRIBUIDAS_PELA_SEDE_LINHAS
+    assert por_ies.get("vagas") == ATRIBUIDAS_PELA_SEDE_VAGAS
 
 
 def test_zero_de_ead_e_medida_nao_ausencia():

@@ -10,19 +10,21 @@ Compartilha o método e o design system; não compartilha código, dados nem dep
 
 ## O que este observatório mede
 
-| | Psicologia | Fonoaudiologia, para comparar |
+| | Psicologia (Censo 2025) | Fonoaudiologia, para comparar |
 |---|---|---|
-| Registros no Censo (rótulo CINE exato) | 1.372 | 939 |
-| UFs com oferta presencial | **27** de 27 | 24 |
-| Municípios com oferta presencial | 498 | 83 |
-| Cursos presenciais | 1.256 | 125 |
-| Vagas presenciais | 276.250 | 17.028 |
-| Vagas EaD (atribuídas à UF-sede) | **549** | 12.876 |
-| Participação da EaD | **0,2%** | 43,1% |
-| Polos EaD | 114 registros em 105 municípios | 793 em 618 |
-| Matrículas | 375.574 | 22.996 |
-| Concluintes | 49.065 | 2.027 |
-| IES distintas | 1.032 | 129 |
+| Cursos no Censo (rótulo CINE exato) | 1.319 | 209 |
+| UFs com oferta presencial | **27** de 27 | 26 |
+| Municípios com oferta presencial | 514 | 119 |
+| Cursos presenciais em atividade | 1.316 | 175 |
+| Vagas presenciais | 296.638 | 23.429 |
+| Vagas **a distância em atividade** | **591** | **0** (encerradas por decreto) |
+| Vagas **semipresenciais** | **0** | 33.256 |
+| Participação da oferta não presencial | **0,2%** | 58,7% |
+| Polos | 2.500 locais em 1.488 municípios | 3.352 em 1.404 |
+| Vagas em cursos encerrados ou em extinção | 200 (1 curso) | 39.580 (24 cursos) |
+| Matrículas | 410.621 | 49.505 |
+| Concluintes | 44.301 | 2.463 |
+| IES distintas no país | 1.080 | 172 |
 | Cursos avaliados | 746, no **CPC 2022** | 74, no CPC 2023 |
 
 Fontes de cobertura assistencial, medidas no CNES 202609 e no CadSUAS 202608:
@@ -39,25 +41,54 @@ Fontes de cobertura assistencial, medidas no CNES 202609 e no CadSUAS 202608:
 
 ## O fato que define este observatório: Psicologia é presencial
 
-Das 276.799 vagas anuais, **549 são a distância** — 0,2%. Vinte e cinco das 27 unidades da
-federação não têm nenhuma vaga EaD, e quatro (AC, AP, RO, RR) não têm nenhum polo. No CPC
-2022, os 746 cursos avaliados são **todos** presenciais, sem uma única exceção.
+Das 297.229 vagas anuais em atividade, **591 são a distância** — 0,2%, em dois cursos.
+Vinte e cinco das 27 unidades da federação não têm nenhuma vaga a distância, e não há
+oferta semipresencial em Psicologia: a categoria criada pelo Marco Regulatório de 2025
+veio vazia aqui. No CPC 2022, os 746 cursos avaliados são **todos** presenciais, sem uma
+única exceção.
 
 E a modalidade está encolhendo, não crescendo:
 
-| Edição do Censo | Vagas EaD | Polos |
+| Edição do Censo | Vagas a distância | Polos |
 |---|---|---|
 | 2021 | 7.624 | 187 |
 | 2022 | 4.057 | 755 |
 | 2023 | 2.905 | 204 |
-| 2024 | **549** | 114 |
+| 2024 | 549 | 114 |
+| 2025 | **591** | 2.500 |
+
+O salto dos polos é de MEDIDA, não de oferta: em 2025 o polo mora na tabela de local de
+oferta, que lista o endereço de cada local por curso, enquanto o cadastro de 2024 trazia
+uma linha agregada por camada. Os dois cursos a distância que restaram são atendidos por
+2.500 locais distintos, em 1.488 municípios — e é por isso que a comparação da coluna de
+polos entre 2024 e 2025 não é comparação, e está dita como tal na página da série.
+
+### A anomalia que este observatório publica em vez de esconder
+
+O **Decreto 12.456/2025 encerrou a graduação em saúde inteiramente a distância**, e
+Psicologia é um curso de saúde. Nos observatórios irmãos a medição confirmou o
+encerramento: Fisioterapia e Fonoaudiologia têm **zero** capacidade ativa a distância, com
+a oferta encerrada aparecendo em extinção — 302.594 e 39.580 vagas, respectivamente.
+
+Aqui, não. O Censo 2025 traz **dois cursos a distância declarados em atividade**, com 591
+vagas e 116 matrículas, e o único curso em extinção do recorte é presencial.
+
+O observatório mede a fonte e não a corrige por expectativa. Os dois cursos aparecem, com
+as vagas que têm, e a página da série diz que o número contraria o que a regra geral faria
+esperar. Qual dos dois está desatualizado — o cadastro ou a expectativa — não é algo que o
+Censo responda. O que existe é um teste que fixa a anomalia: se uma edição futura a
+resolver, em qualquer sentido, ele falha e a mudança entra num commit que a explique, em
+vez de passar calada.
 
 Isso tem duas consequências no código, e as duas estão testadas.
 
-**O tratamento sede/polo continua obrigatório.** 549 vagas é pouco, mas é diferente de
-zero. Somar `QT_VG_TOTAL` por `SG_UF` sem separar as camadas de `TP_DIMENSAO` devolve as
-vagas EaD zeradas — e num campo pequeno o erro passa despercebido para sempre, porque
-ninguém confere números pequenos.
+**O tratamento da oferta sem endereço continua obrigatório.** 591 vagas é pouco, mas é
+diferente de zero — e 587 delas vêm de uma linha de curso sem local de oferta próprio,
+atribuída à UF-sede da mantenedora. Ignorar essa linha devolveria quatro vagas a distância
+no país inteiro, e num campo pequeno o erro passa despercebido para sempre, porque ninguém
+confere números pequenos. Só oferta **sem endereço por natureza** é atribuída assim:
+curso presencial sem localização seria informação faltando, e um teste impede que ele
+entre nessa conta.
 
 **Zero e ausência não são a mesma coisa.** Um estado sem nenhuma vaga a distância tem
 `vagas_ead = 0`: isso é uma medida, e uma medida forte. Um estado cujo dado não pôde ser
@@ -85,7 +116,7 @@ indicador de EaD acrescentado depois entra nela sozinho.
 
 | Indicador | Fonte | Acesso |
 |---|---|---|
-| Oferta, vagas, matrículas, polos | Censo da Educação Superior 2024 (INEP) | HTTPS, ZIP lido por `Range` |
+| Oferta, vagas, matrículas, polos | Censo da Educação Superior 2025 (INEP) | HTTPS, ZIP lido por `Range` |
 | CPC, IDD, ENADE, perfil docente | **CPC 2022** (INEP), área PSICOLOGIA | HTTPS |
 | Força de trabalho no SUS | CNES — vínculos com CBO `2515xx` | FTP DATASUS |
 | Rede psicossocial | CNES — serviço especializado `115` | FTP DATASUS |
@@ -230,7 +261,7 @@ Rodam como script ou sob `pytest`, se você o tiver instalado.
 
 ```bash
 python etl/pipeline.py --check-only          # só verifica se as fontes mudaram
-python etl/pipeline.py --ano 2024            # extrai, calcula, valida
+python etl/pipeline.py --ano 2025            # extrai, calcula, valida
 python etl/pipeline.py --so-riqueza          # só a guarda de riqueza
 python etl/serie.py --anos 2021 2022 2023 2024
 ```

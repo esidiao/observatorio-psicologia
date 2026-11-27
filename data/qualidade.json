@@ -1,7 +1,7 @@
 {
  "metadados": {
   "fonte": "Conceito Preliminar de Curso (INEP)",
-  "url": "https://download.inep.gov.br/educacao_superior/indicadores/resultados/2022/cpc_2022.xlsx",
+  "url": "https://download.inep.gov.br/educacao_superior/indicadores/resultados/2022/CPC_2022.xlsx",
   "ciclo": "2022",
   "area_avaliacao": "PSICOLOGIA",
   "match": "igualdade sobre o rótulo normalizado, nunca substring",
@@ -9,7 +9,7 @@
   "componente_q_do_iaf": "CPC (Faixa), escala 1 a 5",
   "cursos_avaliados": 746,
   "ufs_avaliadas": 27,
-  "extraido_em": "2026-09-09"
+  "extraido_em": "2026-11-26"
  },
  "ufs": {
   "AC": {
@@ -27,8 +27,11 @@
    "dim_didatico_pedagogica": 5.455,
    "dim_infraestrutura": 4.943,
    "dim_oportunidade_formacao": 4.683,
-   "vagas_avaliadas": 791,
+   "vagas_avaliadas": null,
    "cursos_sem_vagas_no_censo": [
+    "104063",
+    "1284935",
+    "5001343",
     "90665"
    ]
   },
@@ -47,8 +50,17 @@
    "dim_didatico_pedagogica": 5.201,
    "dim_infraestrutura": 4.869,
    "dim_oportunidade_formacao": 4.506,
-   "vagas_avaliadas": 1803,
-   "cursos_sem_vagas_no_censo": []
+   "vagas_avaliadas": null,
+   "cursos_sem_vagas_no_censo": [
+    "101900",
+    "102162",
+    "1166211",
+    "1185473",
+    "1299628",
+    "1321852",
+    "13222",
+    "24009"
+   ]
   },
   "AM": {
    "n_cursos_avaliados": 12,
@@ -65,8 +77,21 @@
    "dim_didatico_pedagogica": 5.566,
    "dim_infraestrutura": 5.373,
    "dim_oportunidade_formacao": 5.025,
-   "vagas_avaliadas": 4422,
-   "cursos_sem_vagas_no_censo": []
+   "vagas_avaliadas": null,
+   "cursos_sem_vagas_no_censo": [
+    "101457",
+    "1353321",
+    "1385544",
+    "1406113",
+    "1406114",
+    "18353",
+    "34096",
+    "43672",
+    "54735",
+    "66197",
+    "9431",
+    "99652"
+   ]
   },
   "AP": {
    "n_cursos_avaliados": 3,
@@ -83,8 +108,12 @@
    "dim_didatico_pedagogica": 5.375,
    "dim_infraestrutura": 5.138,
    "dim_oportunidade_formacao": 4.233,
-   "vagas_avaliadas": 391,
-   "cursos_sem_vagas_no_censo": []
+   "vagas_avaliadas": null,
+   "cursos_sem_vagas_no_censo": [
+    "104528",
+    "75676",
+    "85395"
+   ]
   },
   "BA": {
    "n_cursos_avaliados": 48,
@@ -101,8 +130,57 @@
    "dim_didatico_pedagogica": 5.327,
    "dim_infraestrutura": 5.059,
    "dim_oportunidade_formacao": 4.552,
-   "vagas_avaliadas": 10122,
-   "cursos_sem_vagas_no_censo": []
+   "vagas_avaliadas": null,
+   "cursos_sem_vagas_no_censo": [
+    "100433",
+    "102034",
+    "1054683",
+    "1078380",
+    "109057",
+    "110362",
+    "1108283",
+    "1110906",
+    "117566",
+    "117569",
+    "1179179",
+    "1183082",
+    "1188088",
+    "122792",
+    "122794",
+    "1279511",
+    "1280617",
+    "1283115",
+    "1283686",
+    "1300301",
+    "1300457",
+    "1304939",
+    "1321854",
+    "13299",
+    "1350396",
+    "1364140",
+    "1441848",
+    "18192",
+    "19570",
+    "27111",
+    "5000473",
+    "5000982",
+    "5000990",
+    "57562",
+    "58794",
+    "59565",
+    "80080",
+    "80082",
+    "82955",
+    "83850",
+    "87826",
+    "90481",
+    "91475",
+    "92038",
+    "95745",
+    "97609",
+    "99792",
+    "99794"
+   ]
   },
   "CE": {
    "n_cursos_avaliados": 27,
@@ -119,8 +197,36 @@
    "dim_didatico_pedagogica": 5.482,
    "dim_infraestrutura": 5.353,
    "dim_oportunidade_formacao": 4.84,
-   "vagas_avaliadas": 7010,
-   "cursos_sem_vagas_no_censo": []
+   "vagas_avaliadas": null,
+   "cursos_sem_vagas_no_censo": [
+    "101320",
+    "1069733",
+    "107472",
+    "1101258",
+    "1102225",
+    "1172230",
+    "1172553",
+    "1190430",
+    "122817",
+    "1279586",
+    "1279809",
+    "1280158",
+    "1280160",
+    "1284201",
+    "1284885",
+    "1285155",
+    "1285490",
+    "1300025",
+    "1321988",
+    "1324797",
+    "1325174",
+    "1332460",
+    "13986",
+    "35443",
+    "81518",
+    "97445",
+    "99310"
+   ]
   },
   "DF": {
    "n_cursos_avaliados": 14,
@@ -137,8 +243,23 @@
    "dim_didatico_pedagogica": 5.227,
    "dim_infraestrutura": 4.988,
    "dim_oportunidade_formacao": 4.4,
-   "vagas_avaliadas": 5973,
-   "cursos_sem_vagas_no_censo": []
+   "vagas_avaliadas": null,
+   "cursos_sem_vagas_no_censo": [
+    "1107335",
+    "1279434",
+    "1283876",
+    "1283953",
+    "1300276",
+    "1353116",
+    "1367567",
+    "18090",
+    "22844",
+    "26033",
+    "43631",
+    "5000583",
+    "65346",
+    "8306"
+   ]
   },
   "ES": {
    "n_cursos_avaliados": 18,
@@ -155,8 +276,27 @@
    "dim_didatico_pedagogica": 5.417,
    "dim_infraestrutura": 5.357,
    "dim_oportunidade_formacao": 4.665,
-   "vagas_avaliadas": 2655,
-   "cursos_sem_vagas_no_censo": []
+   "vagas_avaliadas": null,
+   "cursos_sem_vagas_no_censo": [
+    "100134",
+    "1148150",
+    "1171098",
+    "1279673",
+    "1280995",
+    "12829",
+    "1283818",
+    "1285021",
+    "1303398",
+    "1364491",
+    "49052",
+    "53367",
+    "54624",
+    "56720",
+    "58796",
+    "80642",
+    "88642",
+    "91999"
+   ]
   },
   "GO": {
    "n_cursos_avaliados": 28,
@@ -173,8 +313,37 @@
    "dim_didatico_pedagogica": 5.426,
    "dim_infraestrutura": 5.176,
    "dim_oportunidade_formacao": 4.706,
-   "vagas_avaliadas": 5729,
-   "cursos_sem_vagas_no_censo": []
+   "vagas_avaliadas": null,
+   "cursos_sem_vagas_no_censo": [
+    "103830",
+    "1057369",
+    "1059335",
+    "107894",
+    "10794",
+    "108986",
+    "1117245",
+    "1175062",
+    "1175729",
+    "1187276",
+    "121395",
+    "1304777",
+    "1305028",
+    "1321977",
+    "1322781",
+    "1330334",
+    "1330949",
+    "1332782",
+    "1353801",
+    "1364541",
+    "1365441",
+    "1405178",
+    "43653",
+    "5001229",
+    "58274",
+    "81042",
+    "85696",
+    "90042"
+   ]
   },
   "MA": {
    "n_cursos_avaliados": 11,
@@ -191,8 +360,20 @@
    "dim_didatico_pedagogica": 5.452,
    "dim_infraestrutura": 5.169,
    "dim_oportunidade_formacao": 4.75,
-   "vagas_avaliadas": 3129,
-   "cursos_sem_vagas_no_censo": []
+   "vagas_avaliadas": null,
+   "cursos_sem_vagas_no_censo": [
+    "11458",
+    "123363",
+    "1279429",
+    "1279650",
+    "1280539",
+    "1284950",
+    "1285133",
+    "1300030",
+    "1332196",
+    "1365207",
+    "18209"
+   ]
   },
   "MG": {
    "n_cursos_avaliados": 94,
@@ -209,11 +390,102 @@
    "dim_didatico_pedagogica": 5.349,
    "dim_infraestrutura": 5.156,
    "dim_oportunidade_formacao": 4.635,
-   "vagas_avaliadas": 17748,
+   "vagas_avaliadas": null,
    "cursos_sem_vagas_no_censo": [
+    "101112",
+    "102032",
+    "109130",
+    "109188",
+    "110296",
+    "110312",
+    "110394",
+    "112688",
+    "1139033",
     "116434",
+    "1164380",
+    "1164796",
+    "1179188",
+    "1184213",
+    "1184379",
+    "123379",
+    "1280544",
+    "1283738",
     "1284315",
-    "98153"
+    "1284322",
+    "1284668",
+    "1285224",
+    "1287255",
+    "1288776",
+    "12974",
+    "1299502",
+    "1299957",
+    "1303777",
+    "1303952",
+    "1303960",
+    "1304754",
+    "1304807",
+    "1305061",
+    "13113",
+    "1322652",
+    "1322849",
+    "1330346",
+    "1330482",
+    "1330540",
+    "1330708",
+    "1331012",
+    "1331736",
+    "1332212",
+    "1332445",
+    "1349480",
+    "1353149",
+    "1354605",
+    "1358416",
+    "1365027",
+    "1366927",
+    "1367045",
+    "1385486",
+    "1386558",
+    "17902",
+    "20012",
+    "20855",
+    "2174",
+    "2290",
+    "29980",
+    "31543",
+    "31662",
+    "32352",
+    "33632",
+    "36380",
+    "37279",
+    "38079",
+    "4197",
+    "45649",
+    "5000296",
+    "57856",
+    "59354",
+    "59561",
+    "64241",
+    "64489",
+    "64931",
+    "68123",
+    "71427",
+    "71449",
+    "73105",
+    "7588",
+    "81052",
+    "83269",
+    "85692",
+    "85738",
+    "86732",
+    "87818",
+    "92873",
+    "93413",
+    "95795",
+    "96849",
+    "97251",
+    "98153",
+    "99606",
+    "99847"
    ]
   },
   "MS": {
@@ -231,8 +503,19 @@
    "dim_didatico_pedagogica": 5.365,
    "dim_infraestrutura": 5.118,
    "dim_oportunidade_formacao": 4.712,
-   "vagas_avaliadas": 1664,
-   "cursos_sem_vagas_no_censo": []
+   "vagas_avaliadas": null,
+   "cursos_sem_vagas_no_censo": [
+    "105682",
+    "1109838",
+    "121403",
+    "15852",
+    "39461",
+    "42332",
+    "52125",
+    "52141",
+    "8161",
+    "91993"
+   ]
   },
   "MT": {
    "n_cursos_avaliados": 20,
@@ -249,8 +532,29 @@
    "dim_didatico_pedagogica": 5.262,
    "dim_infraestrutura": 4.893,
    "dim_oportunidade_formacao": 4.278,
-   "vagas_avaliadas": 4357,
-   "cursos_sem_vagas_no_censo": []
+   "vagas_avaliadas": null,
+   "cursos_sem_vagas_no_censo": [
+    "100880",
+    "117004",
+    "117488",
+    "117604",
+    "1182266",
+    "1185942",
+    "1199602",
+    "121036",
+    "123389",
+    "1262723",
+    "1299950",
+    "1303435",
+    "1305051",
+    "1322247",
+    "1332047",
+    "16824",
+    "5000750",
+    "63516",
+    "84854",
+    "95405"
+   ]
   },
   "PA": {
    "n_cursos_avaliados": 9,
@@ -267,8 +571,18 @@
    "dim_didatico_pedagogica": 5.526,
    "dim_infraestrutura": 5.309,
    "dim_oportunidade_formacao": 4.781,
-   "vagas_avaliadas": 1669,
-   "cursos_sem_vagas_no_censo": []
+   "vagas_avaliadas": null,
+   "cursos_sem_vagas_no_censo": [
+    "1049833",
+    "1279597",
+    "1280396",
+    "1285242",
+    "1288270",
+    "1383214",
+    "31850",
+    "8059",
+    "99855"
+   ]
   },
   "PB": {
    "n_cursos_avaliados": 12,
@@ -285,8 +599,21 @@
    "dim_didatico_pedagogica": 5.342,
    "dim_infraestrutura": 5.093,
    "dim_oportunidade_formacao": 4.624,
-   "vagas_avaliadas": 2946,
-   "cursos_sem_vagas_no_censo": []
+   "vagas_avaliadas": null,
+   "cursos_sem_vagas_no_censo": [
+    "1047527",
+    "1047531",
+    "1070620",
+    "1086436",
+    "1108087",
+    "11596",
+    "1192190",
+    "1304467",
+    "13413",
+    "1350002",
+    "1395900",
+    "7686"
+   ]
   },
   "PE": {
    "n_cursos_avaliados": 29,
@@ -303,9 +630,37 @@
    "dim_didatico_pedagogica": 5.394,
    "dim_infraestrutura": 5.167,
    "dim_oportunidade_formacao": 4.555,
-   "vagas_avaliadas": 15058,
+   "vagas_avaliadas": null,
    "cursos_sem_vagas_no_censo": [
-    "1322854"
+    "1070648",
+    "108956",
+    "115720",
+    "1279496",
+    "1280381",
+    "1280460",
+    "1304626",
+    "1322391",
+    "1322854",
+    "1325013",
+    "1330077",
+    "1331377",
+    "1332629",
+    "1349901",
+    "1353994",
+    "13608",
+    "1366538",
+    "29863",
+    "4851",
+    "5001082",
+    "54770",
+    "81046",
+    "84107",
+    "8473",
+    "85588",
+    "87824",
+    "88644",
+    "952",
+    "96347"
    ]
   },
   "PI": {
@@ -323,8 +678,20 @@
    "dim_didatico_pedagogica": 5.337,
    "dim_infraestrutura": 5.072,
    "dim_oportunidade_formacao": 4.728,
-   "vagas_avaliadas": 2920,
-   "cursos_sem_vagas_no_censo": []
+   "vagas_avaliadas": null,
+   "cursos_sem_vagas_no_censo": [
+    "102530",
+    "1085524",
+    "1104097",
+    "1165082",
+    "1180253",
+    "1280443",
+    "1280496",
+    "1353294",
+    "18147",
+    "19082",
+    "54620"
+   ]
   },
   "PR": {
    "n_cursos_avaliados": 49,
@@ -341,8 +708,56 @@
    "dim_didatico_pedagogica": 5.376,
    "dim_infraestrutura": 5.143,
    "dim_oportunidade_formacao": 4.725,
-   "vagas_avaliadas": 7636,
+   "vagas_avaliadas": null,
    "cursos_sem_vagas_no_censo": [
+    "100097",
+    "1045443",
+    "1047075",
+    "108140",
+    "1082313",
+    "110298",
+    "110373",
+    "1106919",
+    "1108691",
+    "1125449",
+    "1160739",
+    "1169711",
+    "117638",
+    "1284451",
+    "1304427",
+    "1322356",
+    "1322467",
+    "1322579",
+    "1330400",
+    "1330925",
+    "1332575",
+    "1353290",
+    "1365237",
+    "1366554",
+    "28757",
+    "3401",
+    "43561",
+    "47740",
+    "49326",
+    "5000162",
+    "52073",
+    "58342",
+    "59557",
+    "63494",
+    "64103",
+    "72903",
+    "7710",
+    "773",
+    "78268",
+    "83044",
+    "83141",
+    "866",
+    "86737",
+    "88640",
+    "8943",
+    "95577",
+    "96857",
+    "99623",
     "99788"
    ]
   },
@@ -361,9 +776,55 @@
    "dim_didatico_pedagogica": 5.254,
    "dim_infraestrutura": 4.923,
    "dim_oportunidade_formacao": 4.247,
-   "vagas_avaliadas": 22857,
+   "vagas_avaliadas": null,
    "cursos_sem_vagas_no_censo": [
-    "122776"
+    "10682",
+    "108740",
+    "1100005",
+    "1107692",
+    "11294",
+    "1159868",
+    "1163511",
+    "117092",
+    "119528",
+    "122776",
+    "123157",
+    "123169",
+    "1280204",
+    "1280291",
+    "1283911",
+    "1304529",
+    "1321477",
+    "1322789",
+    "1327",
+    "1331498",
+    "1331891",
+    "1385862",
+    "14356",
+    "15079",
+    "18596",
+    "20910",
+    "21919",
+    "21922",
+    "28910",
+    "30338",
+    "31012",
+    "312703",
+    "382876",
+    "4912",
+    "4933",
+    "4953",
+    "4965",
+    "5000006",
+    "5000478",
+    "5000992",
+    "50163",
+    "54437",
+    "59290",
+    "72399",
+    "74750",
+    "95747",
+    "99667"
    ]
   },
   "RN": {
@@ -381,8 +842,20 @@
    "dim_didatico_pedagogica": 5.363,
    "dim_infraestrutura": 5.175,
    "dim_oportunidade_formacao": 4.628,
-   "vagas_avaliadas": 2298,
-   "cursos_sem_vagas_no_censo": []
+   "vagas_avaliadas": null,
+   "cursos_sem_vagas_no_censo": [
+    "1107632",
+    "1151649",
+    "1188951",
+    "1189658",
+    "12316",
+    "1279922",
+    "1330429",
+    "1331143",
+    "35923",
+    "74902",
+    "88718"
+   ]
   },
   "RO": {
    "n_cursos_avaliados": 13,
@@ -399,8 +872,22 @@
    "dim_didatico_pedagogica": 5.33,
    "dim_infraestrutura": 5.078,
    "dim_oportunidade_formacao": 4.594,
-   "vagas_avaliadas": 2161,
-   "cursos_sem_vagas_no_censo": []
+   "vagas_avaliadas": null,
+   "cursos_sem_vagas_no_censo": [
+    "1108415",
+    "114539",
+    "1160248",
+    "117508",
+    "1300291",
+    "1351594",
+    "24087",
+    "74428",
+    "87170",
+    "90635",
+    "96110",
+    "98310",
+    "99596"
+   ]
   },
   "RR": {
    "n_cursos_avaliados": 2,
@@ -417,8 +904,11 @@
    "dim_didatico_pedagogica": 5.408,
    "dim_infraestrutura": 5.088,
    "dim_oportunidade_formacao": 4.642,
-   "vagas_avaliadas": 169,
-   "cursos_sem_vagas_no_censo": []
+   "vagas_avaliadas": null,
+   "cursos_sem_vagas_no_censo": [
+    "101121",
+    "81040"
+   ]
   },
   "RS": {
    "n_cursos_avaliados": 60,
@@ -435,8 +925,69 @@
    "dim_didatico_pedagogica": 5.449,
    "dim_infraestrutura": 5.369,
    "dim_oportunidade_formacao": 4.928,
-   "vagas_avaliadas": 10562,
-   "cursos_sem_vagas_no_censo": []
+   "vagas_avaliadas": null,
+   "cursos_sem_vagas_no_censo": [
+    "104028",
+    "106617",
+    "1069336",
+    "1077039",
+    "107856",
+    "1102064",
+    "110300",
+    "110366",
+    "110369",
+    "1107747",
+    "1158926",
+    "1159062",
+    "1193545",
+    "1199181",
+    "1199185",
+    "122798",
+    "1283943",
+    "1284117",
+    "1285270",
+    "1303502",
+    "1303522",
+    "1323255",
+    "1330472",
+    "1331046",
+    "1331071",
+    "1349447",
+    "1350439",
+    "1387304",
+    "1516",
+    "18391",
+    "1903",
+    "23361",
+    "26391",
+    "28140",
+    "29733",
+    "32224",
+    "38798",
+    "39034",
+    "39204",
+    "39351",
+    "39376",
+    "43262",
+    "45077",
+    "47663",
+    "49498",
+    "49505",
+    "49550",
+    "5000002",
+    "53370",
+    "53574",
+    "59423",
+    "65220",
+    "6757",
+    "73020",
+    "81050",
+    "96094",
+    "98065",
+    "99598",
+    "99604",
+    "99665"
+   ]
   },
   "SC": {
    "n_cursos_avaliados": 39,
@@ -453,8 +1004,48 @@
    "dim_didatico_pedagogica": 5.336,
    "dim_infraestrutura": 5.131,
    "dim_oportunidade_formacao": 4.72,
-   "vagas_avaliadas": 6362,
-   "cursos_sem_vagas_no_censo": []
+   "vagas_avaliadas": null,
+   "cursos_sem_vagas_no_censo": [
+    "101324",
+    "109248",
+    "111334",
+    "117490",
+    "1175166",
+    "121183",
+    "121360",
+    "123149",
+    "1298914",
+    "1303507",
+    "1303698",
+    "1315428",
+    "1353734",
+    "1357954",
+    "1364799",
+    "1405036",
+    "1405422",
+    "1441341",
+    "150073",
+    "17999",
+    "20318",
+    "21030",
+    "21031",
+    "23639",
+    "303931",
+    "314238",
+    "36243",
+    "3685",
+    "37895",
+    "3860",
+    "39103",
+    "53628",
+    "63880",
+    "6732",
+    "84317",
+    "85694",
+    "87820",
+    "92245",
+    "97607"
+   ]
   },
   "SE": {
    "n_cursos_avaliados": 5,
@@ -471,8 +1062,14 @@
    "dim_didatico_pedagogica": 5.229,
    "dim_infraestrutura": 5.12,
    "dim_oportunidade_formacao": 4.449,
-   "vagas_avaliadas": 2014,
-   "cursos_sem_vagas_no_censo": []
+   "vagas_avaliadas": null,
+   "cursos_sem_vagas_no_censo": [
+    "110360",
+    "1280521",
+    "18736",
+    "34213",
+    "52852"
+   ]
   },
   "SP": {
    "n_cursos_avaliados": 156,
@@ -489,10 +1086,164 @@
    "dim_didatico_pedagogica": 5.262,
    "dim_infraestrutura": 4.972,
    "dim_oportunidade_formacao": 4.393,
-   "vagas_avaliadas": 45130,
+   "vagas_avaliadas": null,
    "cursos_sem_vagas_no_censo": [
+    "102173",
+    "1030522",
+    "105276",
+    "1071309",
+    "107226",
+    "10727",
+    "109478",
+    "109608",
+    "109874",
+    "1117477",
+    "11230",
+    "1148921",
+    "1152368",
+    "1154620",
+    "115832",
+    "1167598",
+    "1171205",
+    "117302",
+    "117539",
+    "117552",
+    "117554",
+    "117595",
+    "1183432",
+    "1192019",
+    "120064",
+    "120991",
+    "121329",
     "121578",
-    "14826"
+    "122532",
+    "123171",
+    "1278853",
+    "1279369",
+    "1279711",
+    "1279804",
+    "1280348",
+    "1280494",
+    "1283944",
+    "1283945",
+    "1283947",
+    "1283948",
+    "1283949",
+    "1283951",
+    "1283955",
+    "1283957",
+    "1303464",
+    "1303554",
+    "1303648",
+    "1303680",
+    "1303685",
+    "1304913",
+    "1305247",
+    "1313220",
+    "1321645",
+    "1322383",
+    "1322410",
+    "1322798",
+    "1330363",
+    "1330852",
+    "1330937",
+    "1331424",
+    "1353175",
+    "1353551",
+    "1364732",
+    "1366280",
+    "1388535",
+    "1388808",
+    "1396245",
+    "14826",
+    "15346",
+    "17288",
+    "17345",
+    "18772",
+    "18773",
+    "18774",
+    "18829",
+    "18836",
+    "18843",
+    "19526",
+    "19537",
+    "19545",
+    "21097",
+    "21336",
+    "21707",
+    "23387",
+    "23672",
+    "2500096",
+    "25155",
+    "26101",
+    "28489",
+    "305484",
+    "32884",
+    "33549",
+    "38065",
+    "38369",
+    "38820",
+    "38841",
+    "4403",
+    "44512",
+    "44514",
+    "44940",
+    "47662",
+    "47677",
+    "48199",
+    "49306",
+    "5001268",
+    "5001269",
+    "5001397",
+    "50538",
+    "50584",
+    "50596",
+    "50611",
+    "5118",
+    "51382",
+    "55109",
+    "57200",
+    "5727",
+    "57804",
+    "57858",
+    "5836",
+    "5952",
+    "6160",
+    "63412",
+    "63492",
+    "6396",
+    "6498",
+    "69804",
+    "69861",
+    "70428",
+    "7290",
+    "7306",
+    "74426",
+    "74698",
+    "75082",
+    "75138",
+    "7776",
+    "79288",
+    "7942",
+    "79719",
+    "80066",
+    "80808",
+    "81125",
+    "82462",
+    "88792",
+    "89118",
+    "91890",
+    "91941",
+    "92040",
+    "94095",
+    "96091",
+    "97865",
+    "98045",
+    "9817",
+    "98206",
+    "99513",
+    "99663",
+    "99790"
    ]
   },
   "TO": {
@@ -510,8 +1261,15 @@
    "dim_didatico_pedagogica": 5.478,
    "dim_infraestrutura": 5.197,
    "dim_oportunidade_formacao": 4.657,
-   "vagas_avaliadas": 1317,
-   "cursos_sem_vagas_no_censo": []
+   "vagas_avaliadas": null,
+   "cursos_sem_vagas_no_censo": [
+    "113064",
+    "1300503",
+    "1304789",
+    "1322095",
+    "27402",
+    "81054"
+   ]
   }
  },
  "cursos": [
@@ -530,7 +1288,7 @@
    "CPC_cont": 3.197,
    "ENADE_cont": 3.628,
    "IDD": 2.647,
-   "vagas": 150
+   "vagas": null
   },
   {
    "cod_curso": "22844",
@@ -547,7 +1305,7 @@
    "CPC_cont": 3.591,
    "ENADE_cont": 3.578,
    "IDD": 0.0,
-   "vagas": 0
+   "vagas": null
   },
   {
    "cod_curso": "26033",
@@ -564,7 +1322,7 @@
    "CPC_cont": 3.69,
    "ENADE_cont": 4.271,
    "IDD": 2.908,
-   "vagas": 13
+   "vagas": null
   },
   {
    "cod_curso": "52852",
@@ -581,7 +1339,7 @@
    "CPC_cont": 2.824,
    "ENADE_cont": 3.352,
    "IDD": 1.139,
-   "vagas": 48
+   "vagas": null
   },
   {
    "cod_curso": "18353",
@@ -598,7 +1356,7 @@
    "CPC_cont": 3.477,
    "ENADE_cont": 3.676,
    "IDD": 2.981,
-   "vagas": 56
+   "vagas": null
   },
   {
    "cod_curso": "109478",
@@ -615,7 +1373,7 @@
    "CPC_cont": 3.192,
    "ENADE_cont": 4.367,
    "IDD": 1.378,
-   "vagas": 46
+   "vagas": null
   },
   {
    "cod_curso": "773",
@@ -632,7 +1390,7 @@
    "CPC_cont": 3.815,
    "ENADE_cont": 4.667,
    "IDD": 3.415,
-   "vagas": 104
+   "vagas": null
   },
   {
    "cod_curso": "866",
@@ -649,7 +1407,7 @@
    "CPC_cont": 3.6,
    "ENADE_cont": 3.588,
    "IDD": 3.207,
-   "vagas": 320
+   "vagas": null
   },
   {
    "cod_curso": "100097",
@@ -666,7 +1424,7 @@
    "CPC_cont": 4.057,
    "ENADE_cont": 3.502,
    "IDD": 4.443,
-   "vagas": 72
+   "vagas": null
   },
   {
    "cod_curso": "1082313",
@@ -683,7 +1441,7 @@
    "CPC_cont": 3.169,
    "ENADE_cont": 3.022,
    "IDD": 2.65,
-   "vagas": 119
+   "vagas": null
   },
   {
    "cod_curso": "952",
@@ -700,7 +1458,7 @@
    "CPC_cont": 2.489,
    "ENADE_cont": 2.888,
    "IDD": 1.011,
-   "vagas": 345
+   "vagas": null
   },
   {
    "cod_curso": "99665",
@@ -717,7 +1475,7 @@
    "CPC_cont": 2.994,
    "ENADE_cont": 3.471,
    "IDD": 2.172,
-   "vagas": 52
+   "vagas": null
   },
   {
    "cod_curso": "29733",
@@ -734,7 +1492,7 @@
    "CPC_cont": 2.86,
    "ENADE_cont": 2.242,
    "IDD": 2.097,
-   "vagas": 291
+   "vagas": null
   },
   {
    "cod_curso": "1284117",
@@ -751,7 +1509,7 @@
    "CPC_cont": 3.061,
    "ENADE_cont": 2.51,
    "IDD": 2.456,
-   "vagas": 96
+   "vagas": null
   },
   {
    "cod_curso": "106617",
@@ -768,7 +1526,7 @@
    "CPC_cont": 4.29,
    "ENADE_cont": 3.922,
    "IDD": 4.81,
-   "vagas": 555
+   "vagas": null
   },
   {
    "cod_curso": "1158926",
@@ -785,7 +1543,7 @@
    "CPC_cont": 3.844,
    "ENADE_cont": 3.74,
    "IDD": 3.417,
-   "vagas": 345
+   "vagas": null
   },
   {
    "cod_curso": "1327",
@@ -802,7 +1560,7 @@
    "CPC_cont": 2.794,
    "ENADE_cont": 2.132,
    "IDD": 1.911,
-   "vagas": 250
+   "vagas": null
   },
   {
    "cod_curso": "68123",
@@ -819,7 +1577,7 @@
    "CPC_cont": 3.616,
    "ENADE_cont": 4.246,
    "IDD": 2.789,
-   "vagas": 118
+   "vagas": null
   },
   {
    "cod_curso": "1516",
@@ -836,7 +1594,7 @@
    "CPC_cont": 3.102,
    "ENADE_cont": 2.37,
    "IDD": 2.704,
-   "vagas": 218
+   "vagas": null
   },
   {
    "cod_curso": "47662",
@@ -853,7 +1611,7 @@
    "CPC_cont": 2.963,
    "ENADE_cont": 2.891,
    "IDD": 1.939,
-   "vagas": 309
+   "vagas": null
   },
   {
    "cod_curso": "47663",
@@ -870,7 +1628,7 @@
    "CPC_cont": 3.069,
    "ENADE_cont": 2.325,
    "IDD": 2.856,
-   "vagas": 119
+   "vagas": null
   },
   {
    "cod_curso": "1903",
@@ -887,7 +1645,7 @@
    "CPC_cont": 3.799,
    "ENADE_cont": 3.34,
    "IDD": 3.512,
-   "vagas": 763
+   "vagas": null
   },
   {
    "cod_curso": "26101",
@@ -904,7 +1662,7 @@
    "CPC_cont": 2.699,
    "ENADE_cont": 2.995,
    "IDD": 1.23,
-   "vagas": 605
+   "vagas": null
   },
   {
    "cod_curso": "53370",
@@ -921,7 +1679,7 @@
    "CPC_cont": 3.7,
    "ENADE_cont": 2.788,
    "IDD": 4.02,
-   "vagas": 274
+   "vagas": null
   },
   {
    "cod_curso": "17902",
@@ -938,7 +1696,7 @@
    "CPC_cont": 3.101,
    "ENADE_cont": 2.937,
    "IDD": 3.776,
-   "vagas": 100
+   "vagas": null
   },
   {
    "cod_curso": "107472",
@@ -955,7 +1713,7 @@
    "CPC_cont": 3.325,
    "ENADE_cont": 4.189,
    "IDD": 2.805,
-   "vagas": 53
+   "vagas": null
   },
   {
    "cod_curso": "2290",
@@ -972,7 +1730,7 @@
    "CPC_cont": 2.849,
    "ENADE_cont": 2.175,
    "IDD": 2.481,
-   "vagas": 326
+   "vagas": null
   },
   {
    "cod_curso": "64931",
@@ -989,7 +1747,7 @@
    "CPC_cont": 3.813,
    "ENADE_cont": 2.969,
    "IDD": 3.661,
-   "vagas": 161
+   "vagas": null
   },
   {
    "cod_curso": "5000473",
@@ -1006,7 +1764,7 @@
    "CPC_cont": 3.305,
    "ENADE_cont": 3.877,
    "IDD": 3.081,
-   "vagas": 53
+   "vagas": null
   },
   {
    "cod_curso": "25155",
@@ -1023,7 +1781,7 @@
    "CPC_cont": 3.379,
    "ENADE_cont": 3.99,
    "IDD": 2.415,
-   "vagas": 112
+   "vagas": null
   },
   {
    "cod_curso": "1278853",
@@ -1040,7 +1798,7 @@
    "CPC_cont": 3.935,
    "ENADE_cont": 4.936,
    "IDD": 3.042,
-   "vagas": 70
+   "vagas": null
   },
   {
    "cod_curso": "3401",
@@ -1057,7 +1815,7 @@
    "CPC_cont": 4.207,
    "ENADE_cont": 4.753,
    "IDD": 4.427,
-   "vagas": 80
+   "vagas": null
   },
   {
    "cod_curso": "82462",
@@ -1074,7 +1832,7 @@
    "CPC_cont": 2.938,
    "ENADE_cont": 2.277,
    "IDD": 2.313,
-   "vagas": 80
+   "vagas": null
   },
   {
    "cod_curso": "91890",
@@ -1091,7 +1849,7 @@
    "CPC_cont": 2.894,
    "ENADE_cont": 1.661,
    "IDD": 2.817,
-   "vagas": 50
+   "vagas": null
   },
   {
    "cod_curso": "3685",
@@ -1108,7 +1866,7 @@
    "CPC_cont": 2.581,
    "ENADE_cont": 2.366,
    "IDD": 2.096,
-   "vagas": 150
+   "vagas": null
   },
   {
    "cod_curso": "91999",
@@ -1125,7 +1883,7 @@
    "CPC_cont": 2.056,
    "ENADE_cont": 2.016,
    "IDD": 2.252,
-   "vagas": 80
+   "vagas": null
   },
   {
    "cod_curso": "105276",
@@ -1142,7 +1900,7 @@
    "CPC_cont": 2.662,
    "ENADE_cont": 2.296,
    "IDD": 3.483,
-   "vagas": 50
+   "vagas": null
   },
   {
    "cod_curso": "37895",
@@ -1159,7 +1917,7 @@
    "CPC_cont": 3.225,
    "ENADE_cont": 2.319,
    "IDD": 3.5,
-   "vagas": 125
+   "vagas": null
   },
   {
    "cod_curso": "92245",
@@ -1176,7 +1934,7 @@
    "CPC_cont": 2.788,
    "ENADE_cont": 2.629,
    "IDD": 2.429,
-   "vagas": 346
+   "vagas": null
   },
   {
    "cod_curso": "3860",
@@ -1193,7 +1951,7 @@
    "CPC_cont": 3.426,
    "ENADE_cont": 2.573,
    "IDD": 2.86,
-   "vagas": 137
+   "vagas": null
   },
   {
    "cod_curso": "63880",
@@ -1210,7 +1968,7 @@
    "CPC_cont": 3.879,
    "ENADE_cont": 2.681,
    "IDD": 4.117,
-   "vagas": 96
+   "vagas": null
   },
   {
    "cod_curso": "121183",
@@ -1227,7 +1985,7 @@
    "CPC_cont": 3.226,
    "ENADE_cont": 1.78,
    "IDD": 2.914,
-   "vagas": 153
+   "vagas": null
   },
   {
    "cod_curso": "121360",
@@ -1244,7 +2002,7 @@
    "CPC_cont": 3.072,
    "ENADE_cont": 1.69,
    "IDD": 2.856,
-   "vagas": 47
+   "vagas": null
   },
   {
    "cod_curso": "150073",
@@ -1261,7 +2019,7 @@
    "CPC_cont": 3.654,
    "ENADE_cont": 2.356,
    "IDD": 3.737,
-   "vagas": 47
+   "vagas": null
   },
   {
    "cod_curso": "1298914",
@@ -1278,7 +2036,7 @@
    "CPC_cont": 3.463,
    "ENADE_cont": 2.797,
    "IDD": 3.295,
-   "vagas": 70
+   "vagas": null
   },
   {
    "cod_curso": "303931",
@@ -1295,7 +2053,7 @@
    "CPC_cont": 3.111,
    "ENADE_cont": 2.749,
    "IDD": 3.239,
-   "vagas": 997
+   "vagas": null
   },
   {
    "cod_curso": "1175166",
@@ -1312,7 +2070,7 @@
    "CPC_cont": 3.417,
    "ENADE_cont": 2.115,
    "IDD": 3.182,
-   "vagas": 130
+   "vagas": null
   },
   {
    "cod_curso": "4197",
@@ -1329,7 +2087,7 @@
    "CPC_cont": 3.694,
    "ENADE_cont": 4.403,
    "IDD": 2.267,
-   "vagas": 70
+   "vagas": null
   },
   {
    "cod_curso": "57200",
@@ -1346,7 +2104,7 @@
    "CPC_cont": 2.881,
    "ENADE_cont": 2.386,
    "IDD": 2.596,
-   "vagas": 235
+   "vagas": null
   },
   {
    "cod_curso": "4403",
@@ -1363,7 +2121,7 @@
    "CPC_cont": 3.124,
    "ENADE_cont": 2.885,
    "IDD": 2.62,
-   "vagas": 225
+   "vagas": null
   },
   {
    "cod_curso": "117552",
@@ -1380,7 +2138,7 @@
    "CPC_cont": 3.678,
    "ENADE_cont": 3.115,
    "IDD": 3.852,
-   "vagas": 267
+   "vagas": null
   },
   {
    "cod_curso": "54437",
@@ -1397,7 +2155,7 @@
    "CPC_cont": 3.054,
    "ENADE_cont": 2.473,
    "IDD": 3.465,
-   "vagas": 302
+   "vagas": null
   },
   {
    "cod_curso": "20012",
@@ -1414,7 +2172,7 @@
    "CPC_cont": 2.542,
    "ENADE_cont": 2.131,
    "IDD": 1.805,
-   "vagas": 300
+   "vagas": null
   },
   {
    "cod_curso": "31543",
@@ -1431,7 +2189,7 @@
    "CPC_cont": 3.105,
    "ENADE_cont": 2.45,
    "IDD": 3.54,
-   "vagas": 359
+   "vagas": null
   },
   {
    "cod_curso": "29863",
@@ -1448,7 +2206,7 @@
    "CPC_cont": 2.588,
    "ENADE_cont": 1.667,
    "IDD": 2.682,
-   "vagas": 0
+   "vagas": null
   },
   {
    "cod_curso": "1167598",
@@ -1465,7 +2223,7 @@
    "CPC_cont": 2.474,
    "ENADE_cont": 2.015,
    "IDD": 2.074,
-   "vagas": 540
+   "vagas": null
   },
   {
    "cod_curso": "1396245",
@@ -1482,7 +2240,7 @@
    "CPC_cont": 3.684,
    "ENADE_cont": 4.509,
    "IDD": 2.819,
-   "vagas": 20
+   "vagas": null
   },
   {
    "cod_curso": "1154620",
@@ -1499,7 +2257,7 @@
    "CPC_cont": 3.349,
    "ENADE_cont": 3.005,
    "IDD": 3.422,
-   "vagas": 176
+   "vagas": null
   },
   {
    "cod_curso": "4851",
@@ -1516,7 +2274,7 @@
    "CPC_cont": 2.683,
    "ENADE_cont": 2.797,
    "IDD": 2.632,
-   "vagas": 531
+   "vagas": null
   },
   {
    "cod_curso": "4912",
@@ -1533,7 +2291,7 @@
    "CPC_cont": 1.839,
    "ENADE_cont": 1.373,
    "IDD": 0.151,
-   "vagas": 616
+   "vagas": null
   },
   {
    "cod_curso": "4933",
@@ -1550,7 +2308,7 @@
    "CPC_cont": 2.196,
    "ENADE_cont": 1.85,
    "IDD": 1.029,
-   "vagas": 886
+   "vagas": null
   },
   {
    "cod_curso": "4953",
@@ -1567,7 +2325,7 @@
    "CPC_cont": 1.852,
    "ENADE_cont": 1.63,
    "IDD": 1.002,
-   "vagas": 804
+   "vagas": null
   },
   {
    "cod_curso": "4965",
@@ -1584,7 +2342,7 @@
    "CPC_cont": 3.083,
    "ENADE_cont": 3.226,
    "IDD": 3.568,
-   "vagas": 494
+   "vagas": null
   },
   {
    "cod_curso": "20910",
@@ -1601,7 +2359,7 @@
    "CPC_cont": 2.538,
    "ENADE_cont": 1.244,
    "IDD": 1.629,
-   "vagas": 1188
+   "vagas": null
   },
   {
    "cod_curso": "21919",
@@ -1618,7 +2376,7 @@
    "CPC_cont": 2.078,
    "ENADE_cont": 1.307,
    "IDD": 1.086,
-   "vagas": 1384
+   "vagas": null
   },
   {
    "cod_curso": "21922",
@@ -1635,7 +2393,7 @@
    "CPC_cont": 2.201,
    "ENADE_cont": 1.704,
    "IDD": 2.052,
-   "vagas": 962
+   "vagas": null
   },
   {
    "cod_curso": "50163",
@@ -1652,7 +2410,7 @@
    "CPC_cont": 2.122,
    "ENADE_cont": 1.22,
    "IDD": 1.285,
-   "vagas": 1226
+   "vagas": null
   },
   {
    "cod_curso": "59290",
@@ -1669,7 +2427,7 @@
    "CPC_cont": 2.083,
    "ENADE_cont": 1.301,
    "IDD": 1.115,
-   "vagas": 1026
+   "vagas": null
   },
   {
    "cod_curso": "74750",
@@ -1686,7 +2444,7 @@
    "CPC_cont": 2.419,
    "ENADE_cont": 1.783,
    "IDD": 1.565,
-   "vagas": 444
+   "vagas": null
   },
   {
    "cod_curso": "108740",
@@ -1703,7 +2461,7 @@
    "CPC_cont": 2.242,
    "ENADE_cont": 1.476,
    "IDD": 1.394,
-   "vagas": 1480
+   "vagas": null
   },
   {
    "cod_curso": "117092",
@@ -1720,7 +2478,7 @@
    "CPC_cont": 2.086,
    "ENADE_cont": 1.25,
    "IDD": 1.044,
-   "vagas": 297
+   "vagas": null
   },
   {
    "cod_curso": "123169",
@@ -1737,7 +2495,7 @@
    "CPC_cont": 2.5,
    "ENADE_cont": 1.507,
    "IDD": 1.969,
-   "vagas": 1284
+   "vagas": null
   },
   {
    "cod_curso": "1163511",
@@ -1754,7 +2512,7 @@
    "CPC_cont": 2.144,
    "ENADE_cont": 1.292,
    "IDD": 0.95,
-   "vagas": 1300
+   "vagas": null
   },
   {
    "cod_curso": "1385862",
@@ -1771,7 +2529,7 @@
    "CPC_cont": null,
    "ENADE_cont": 0.0,
    "IDD": 0.0,
-   "vagas": 98
+   "vagas": null
   },
   {
    "cod_curso": "18596",
@@ -1788,7 +2546,7 @@
    "CPC_cont": 2.943,
    "ENADE_cont": 2.763,
    "IDD": 2.299,
-   "vagas": 485
+   "vagas": null
   },
   {
    "cod_curso": "119528",
@@ -1805,7 +2563,7 @@
    "CPC_cont": 3.775,
    "ENADE_cont": 3.287,
    "IDD": 3.967,
-   "vagas": 274
+   "vagas": null
   },
   {
    "cod_curso": "5118",
@@ -1822,7 +2580,7 @@
    "CPC_cont": 2.599,
    "ENADE_cont": 2.296,
    "IDD": 2.085,
-   "vagas": 180
+   "vagas": null
   },
   {
    "cod_curso": "305484",
@@ -1839,7 +2597,7 @@
    "CPC_cont": 2.399,
    "ENADE_cont": 1.857,
    "IDD": 1.288,
-   "vagas": 241
+   "vagas": null
   },
   {
    "cod_curso": "1388808",
@@ -1856,7 +2614,7 @@
    "CPC_cont": 1.94,
    "ENADE_cont": 1.451,
    "IDD": 0.287,
-   "vagas": 236
+   "vagas": null
   },
   {
    "cod_curso": "49306",
@@ -1873,7 +2631,7 @@
    "CPC_cont": 3.526,
    "ENADE_cont": 3.316,
    "IDD": 3.17,
-   "vagas": 168
+   "vagas": null
   },
   {
    "cod_curso": "21336",
@@ -1890,7 +2648,7 @@
    "CPC_cont": 2.454,
    "ENADE_cont": 1.341,
    "IDD": 1.054,
-   "vagas": 75
+   "vagas": null
   },
   {
    "cod_curso": "5836",
@@ -1907,7 +2665,7 @@
    "CPC_cont": 3.048,
    "ENADE_cont": 1.754,
    "IDD": 2.328,
-   "vagas": 1053
+   "vagas": null
   },
   {
    "cod_curso": "70428",
@@ -1924,7 +2682,7 @@
    "CPC_cont": 3.412,
    "ENADE_cont": 2.411,
    "IDD": 3.179,
-   "vagas": 598
+   "vagas": null
   },
   {
    "cod_curso": "81125",
@@ -1941,7 +2699,7 @@
    "CPC_cont": 2.925,
    "ENADE_cont": 1.956,
    "IDD": 2.288,
-   "vagas": 691
+   "vagas": null
   },
   {
    "cod_curso": "97865",
@@ -1958,7 +2716,7 @@
    "CPC_cont": 2.749,
    "ENADE_cont": 2.164,
    "IDD": 2.961,
-   "vagas": 130
+   "vagas": null
   },
   {
    "cod_curso": "5952",
@@ -1975,7 +2733,7 @@
    "CPC_cont": 2.93,
    "ENADE_cont": 2.216,
    "IDD": 2.13,
-   "vagas": 140
+   "vagas": null
   },
   {
    "cod_curso": "6160",
@@ -1992,7 +2750,7 @@
    "CPC_cont": 2.628,
    "ENADE_cont": 1.444,
    "IDD": 2.958,
-   "vagas": 250
+   "vagas": null
   },
   {
    "cod_curso": "92040",
@@ -2009,7 +2767,7 @@
    "CPC_cont": 3.123,
    "ENADE_cont": 2.593,
    "IDD": 3.327,
-   "vagas": 167
+   "vagas": null
   },
   {
    "cod_curso": "6396",
@@ -2026,7 +2784,7 @@
    "CPC_cont": 2.293,
    "ENADE_cont": 2.252,
    "IDD": 2.33,
-   "vagas": 0
+   "vagas": null
   },
   {
    "cod_curso": "6498",
@@ -2043,7 +2801,7 @@
    "CPC_cont": 3.242,
    "ENADE_cont": 2.432,
    "IDD": 2.958,
-   "vagas": 217
+   "vagas": null
   },
   {
    "cod_curso": "1321645",
@@ -2060,7 +2818,7 @@
    "CPC_cont": 2.874,
    "ENADE_cont": 2.817,
    "IDD": 2.281,
-   "vagas": 148
+   "vagas": null
   },
   {
    "cod_curso": "123157",
@@ -2077,7 +2835,7 @@
    "CPC_cont": 1.932,
    "ENADE_cont": 1.523,
    "IDD": 1.34,
-   "vagas": 470
+   "vagas": null
   },
   {
    "cod_curso": "104028",
@@ -2094,7 +2852,7 @@
    "CPC_cont": 2.148,
    "ENADE_cont": 1.973,
    "IDD": 2.1,
-   "vagas": 52
+   "vagas": null
   },
   {
    "cod_curso": "6757",
@@ -2111,7 +2869,7 @@
    "CPC_cont": 3.981,
    "ENADE_cont": 4.003,
    "IDD": 4.109,
-   "vagas": 112
+   "vagas": null
   },
   {
    "cod_curso": "28140",
@@ -2128,7 +2886,7 @@
    "CPC_cont": 3.714,
    "ENADE_cont": 3.155,
    "IDD": 3.664,
-   "vagas": 102
+   "vagas": null
   },
   {
    "cod_curso": "23361",
@@ -2145,7 +2903,7 @@
    "CPC_cont": 2.456,
    "ENADE_cont": 2.542,
    "IDD": 3.005,
-   "vagas": 55
+   "vagas": null
   },
   {
    "cod_curso": "1106919",
@@ -2162,7 +2920,7 @@
    "CPC_cont": 2.866,
    "ENADE_cont": 2.17,
    "IDD": 3.053,
-   "vagas": 159
+   "vagas": null
   },
   {
    "cod_curso": "99788",
@@ -2196,7 +2954,7 @@
    "CPC_cont": 4.047,
    "ENADE_cont": 3.617,
    "IDD": 5.0,
-   "vagas": 133
+   "vagas": null
   },
   {
    "cod_curso": "102173",
@@ -2213,7 +2971,7 @@
    "CPC_cont": 1.746,
    "ENADE_cont": 0.664,
    "IDD": 0.0,
-   "vagas": 1286
+   "vagas": null
   },
   {
    "cod_curso": "5001268",
@@ -2230,7 +2988,7 @@
    "CPC_cont": 1.978,
    "ENADE_cont": 0.909,
    "IDD": 0.546,
-   "vagas": 1126
+   "vagas": null
   },
   {
    "cod_curso": "5001269",
@@ -2247,7 +3005,7 @@
    "CPC_cont": 2.24,
    "ENADE_cont": 1.175,
    "IDD": 1.02,
-   "vagas": 1182
+   "vagas": null
   },
   {
    "cod_curso": "5001397",
@@ -2264,7 +3022,7 @@
    "CPC_cont": 1.704,
    "ENADE_cont": 0.572,
    "IDD": 0.195,
-   "vagas": 1103
+   "vagas": null
   },
   {
    "cod_curso": "21707",
@@ -2281,7 +3039,7 @@
    "CPC_cont": 1.531,
    "ENADE_cont": 1.491,
    "IDD": 1.389,
-   "vagas": 569
+   "vagas": null
   },
   {
    "cod_curso": "23387",
@@ -2298,7 +3056,7 @@
    "CPC_cont": 1.903,
    "ENADE_cont": 1.06,
    "IDD": 2.226,
-   "vagas": 894
+   "vagas": null
   },
   {
    "cod_curso": "7290",
@@ -2315,7 +3073,7 @@
    "CPC_cont": 2.902,
    "ENADE_cont": 2.759,
    "IDD": 2.734,
-   "vagas": 358
+   "vagas": null
   },
   {
    "cod_curso": "7306",
@@ -2332,7 +3090,7 @@
    "CPC_cont": 2.561,
    "ENADE_cont": 1.824,
    "IDD": 2.012,
-   "vagas": 246
+   "vagas": null
   },
   {
    "cod_curso": "17288",
@@ -2349,7 +3107,7 @@
    "CPC_cont": 2.513,
    "ENADE_cont": 2.489,
    "IDD": 2.484,
-   "vagas": 498
+   "vagas": null
   },
   {
    "cod_curso": "18772",
@@ -2366,7 +3124,7 @@
    "CPC_cont": 2.06,
    "ENADE_cont": 1.873,
    "IDD": 2.569,
-   "vagas": 200
+   "vagas": null
   },
   {
    "cod_curso": "18773",
@@ -2383,7 +3141,7 @@
    "CPC_cont": 2.725,
    "ENADE_cont": 2.636,
    "IDD": 3.235,
-   "vagas": 356
+   "vagas": null
   },
   {
    "cod_curso": "18774",
@@ -2400,7 +3158,7 @@
    "CPC_cont": 2.281,
    "ENADE_cont": 1.591,
    "IDD": 1.551,
-   "vagas": 409
+   "vagas": null
   },
   {
    "cod_curso": "18829",
@@ -2417,7 +3175,7 @@
    "CPC_cont": 2.664,
    "ENADE_cont": 2.271,
    "IDD": 2.695,
-   "vagas": 251
+   "vagas": null
   },
   {
    "cod_curso": "18836",
@@ -2434,7 +3192,7 @@
    "CPC_cont": 2.805,
    "ENADE_cont": 2.192,
    "IDD": 2.65,
-   "vagas": 387
+   "vagas": null
   },
   {
    "cod_curso": "18843",
@@ -2451,7 +3209,7 @@
    "CPC_cont": 2.767,
    "ENADE_cont": 2.965,
    "IDD": 3.227,
-   "vagas": 328
+   "vagas": null
   },
   {
    "cod_curso": "19526",
@@ -2468,7 +3226,7 @@
    "CPC_cont": 1.876,
    "ENADE_cont": 1.614,
    "IDD": 1.212,
-   "vagas": 275
+   "vagas": null
   },
   {
    "cod_curso": "19537",
@@ -2485,7 +3243,7 @@
    "CPC_cont": 1.689,
    "ENADE_cont": 1.633,
    "IDD": 1.084,
-   "vagas": 575
+   "vagas": null
   },
   {
    "cod_curso": "19545",
@@ -2502,7 +3260,7 @@
    "CPC_cont": 1.559,
    "ENADE_cont": 1.539,
    "IDD": 0.637,
-   "vagas": 568
+   "vagas": null
   },
   {
    "cod_curso": "38820",
@@ -2519,7 +3277,7 @@
    "CPC_cont": 2.238,
    "ENADE_cont": 2.189,
    "IDD": 2.283,
-   "vagas": 312
+   "vagas": null
   },
   {
    "cod_curso": "38841",
@@ -2536,7 +3294,7 @@
    "CPC_cont": 1.773,
    "ENADE_cont": 1.835,
    "IDD": 1.629,
-   "vagas": 582
+   "vagas": null
   },
   {
    "cod_curso": "43631",
@@ -2553,7 +3311,7 @@
    "CPC_cont": 2.205,
    "ENADE_cont": 2.045,
    "IDD": 2.814,
-   "vagas": 393
+   "vagas": null
   },
   {
    "cod_curso": "43653",
@@ -2570,7 +3328,7 @@
    "CPC_cont": 2.521,
    "ENADE_cont": 2.36,
    "IDD": 3.164,
-   "vagas": 497
+   "vagas": null
   },
   {
    "cod_curso": "43672",
@@ -2587,7 +3345,7 @@
    "CPC_cont": 2.28,
    "ENADE_cont": 1.23,
    "IDD": 2.112,
-   "vagas": 462
+   "vagas": null
   },
   {
    "cod_curso": "50584",
@@ -2604,7 +3362,7 @@
    "CPC_cont": 3.138,
    "ENADE_cont": 2.623,
    "IDD": 3.315,
-   "vagas": 259
+   "vagas": null
   },
   {
    "cod_curso": "50596",
@@ -2621,7 +3379,7 @@
    "CPC_cont": 2.849,
    "ENADE_cont": 2.661,
    "IDD": 3.287,
-   "vagas": 130
+   "vagas": null
   },
   {
    "cod_curso": "50611",
@@ -2638,7 +3396,7 @@
    "CPC_cont": 3.386,
    "ENADE_cont": 3.214,
    "IDD": 3.787,
-   "vagas": 240
+   "vagas": null
   },
   {
    "cod_curso": "51382",
@@ -2655,7 +3413,7 @@
    "CPC_cont": 2.134,
    "ENADE_cont": 1.755,
    "IDD": 1.852,
-   "vagas": 246
+   "vagas": null
   },
   {
    "cod_curso": "69804",
@@ -2672,7 +3430,7 @@
    "CPC_cont": 2.319,
    "ENADE_cont": 2.251,
    "IDD": 2.438,
-   "vagas": 414
+   "vagas": null
   },
   {
    "cod_curso": "69861",
@@ -2689,7 +3447,7 @@
    "CPC_cont": 2.43,
    "ENADE_cont": 2.158,
    "IDD": 2.497,
-   "vagas": 274
+   "vagas": null
   },
   {
    "cod_curso": "75082",
@@ -2706,7 +3464,7 @@
    "CPC_cont": 2.424,
    "ENADE_cont": 2.251,
    "IDD": 2.129,
-   "vagas": 272
+   "vagas": null
   },
   {
    "cod_curso": "75138",
@@ -2723,7 +3481,7 @@
    "CPC_cont": 2.469,
    "ENADE_cont": 2.404,
    "IDD": 2.596,
-   "vagas": 679
+   "vagas": null
   },
   {
    "cod_curso": "116434",
@@ -2757,7 +3515,7 @@
    "CPC_cont": 2.893,
    "ENADE_cont": 2.938,
    "IDD": 2.81,
-   "vagas": 353
+   "vagas": null
   },
   {
    "cod_curso": "31662",
@@ -2774,7 +3532,7 @@
    "CPC_cont": 2.441,
    "ENADE_cont": 2.74,
    "IDD": 1.114,
-   "vagas": 355
+   "vagas": null
   },
   {
    "cod_curso": "36380",
@@ -2791,7 +3549,7 @@
    "CPC_cont": 3.273,
    "ENADE_cont": 2.738,
    "IDD": 2.846,
-   "vagas": 387
+   "vagas": null
   },
   {
    "cod_curso": "45649",
@@ -2808,7 +3566,7 @@
    "CPC_cont": 3.2,
    "ENADE_cont": 2.747,
    "IDD": 3.07,
-   "vagas": 166
+   "vagas": null
   },
   {
    "cod_curso": "64241",
@@ -2825,7 +3583,7 @@
    "CPC_cont": 3.677,
    "ENADE_cont": 3.42,
    "IDD": 3.42,
-   "vagas": 151
+   "vagas": null
   },
   {
    "cod_curso": "1366927",
@@ -2842,7 +3600,7 @@
    "CPC_cont": 3.665,
    "ENADE_cont": 4.27,
    "IDD": 2.676,
-   "vagas": 394
+   "vagas": null
   },
   {
    "cod_curso": "7588",
@@ -2859,7 +3617,7 @@
    "CPC_cont": 2.647,
    "ENADE_cont": 2.747,
    "IDD": 2.331,
-   "vagas": 1321
+   "vagas": null
   },
   {
    "cod_curso": "99847",
@@ -2876,7 +3634,7 @@
    "CPC_cont": 2.612,
    "ENADE_cont": 1.883,
    "IDD": 1.53,
-   "vagas": 180
+   "vagas": null
   },
   {
    "cod_curso": "1303952",
@@ -2893,7 +3651,7 @@
    "CPC_cont": 2.522,
    "ENADE_cont": 1.722,
    "IDD": 1.532,
-   "vagas": 86
+   "vagas": null
   },
   {
    "cod_curso": "1164380",
@@ -2910,7 +3668,7 @@
    "CPC_cont": 2.613,
    "ENADE_cont": 2.023,
    "IDD": 1.405,
-   "vagas": 153
+   "vagas": null
   },
   {
    "cod_curso": "110312",
@@ -2927,7 +3685,7 @@
    "CPC_cont": 3.635,
    "ENADE_cont": 3.723,
    "IDD": 3.329,
-   "vagas": 110
+   "vagas": null
   },
   {
    "cod_curso": "7686",
@@ -2944,7 +3702,7 @@
    "CPC_cont": 2.748,
    "ENADE_cont": 2.261,
    "IDD": 1.881,
-   "vagas": 492
+   "vagas": null
   },
   {
    "cod_curso": "7710",
@@ -2961,7 +3719,7 @@
    "CPC_cont": 3.083,
    "ENADE_cont": 2.28,
    "IDD": 2.613,
-   "vagas": 350
+   "vagas": null
   },
   {
    "cod_curso": "7776",
@@ -2978,7 +3736,7 @@
    "CPC_cont": 1.881,
    "ENADE_cont": 1.368,
    "IDD": 0.923,
-   "vagas": 280
+   "vagas": null
   },
   {
    "cod_curso": "7942",
@@ -2995,7 +3753,7 @@
    "CPC_cont": 1.967,
    "ENADE_cont": 1.629,
    "IDD": 0.601,
-   "vagas": 892
+   "vagas": null
   },
   {
    "cod_curso": "74698",
@@ -3012,7 +3770,7 @@
    "CPC_cont": 2.139,
    "ENADE_cont": 1.53,
    "IDD": 1.706,
-   "vagas": 531
+   "vagas": null
   },
   {
    "cod_curso": "1303680",
@@ -3029,7 +3787,7 @@
    "CPC_cont": 1.882,
    "ENADE_cont": 0.747,
    "IDD": 0.0,
-   "vagas": 238
+   "vagas": null
   },
   {
    "cod_curso": "8059",
@@ -3046,7 +3804,7 @@
    "CPC_cont": 3.046,
    "ENADE_cont": 3.037,
    "IDD": 3.142,
-   "vagas": 261
+   "vagas": null
   },
   {
    "cod_curso": "1187276",
@@ -3063,7 +3821,7 @@
    "CPC_cont": 3.742,
    "ENADE_cont": 2.713,
    "IDD": 3.71,
-   "vagas": 375
+   "vagas": null
   },
   {
    "cod_curso": "27111",
@@ -3080,7 +3838,7 @@
    "CPC_cont": 2.986,
    "ENADE_cont": 2.69,
    "IDD": 2.841,
-   "vagas": 295
+   "vagas": null
   },
   {
    "cod_curso": "1054683",
@@ -3097,7 +3855,7 @@
    "CPC_cont": 3.475,
    "ENADE_cont": 2.588,
    "IDD": 3.664,
-   "vagas": 44
+   "vagas": null
   },
   {
    "cod_curso": "8161",
@@ -3114,7 +3872,7 @@
    "CPC_cont": 2.71,
    "ENADE_cont": 2.335,
    "IDD": 1.768,
-   "vagas": 182
+   "vagas": null
   },
   {
    "cod_curso": "18192",
@@ -3131,7 +3889,7 @@
    "CPC_cont": 2.737,
    "ENADE_cont": 2.955,
    "IDD": 3.447,
-   "vagas": 1040
+   "vagas": null
   },
   {
    "cod_curso": "34213",
@@ -3148,7 +3906,7 @@
    "CPC_cont": 2.918,
    "ENADE_cont": 2.661,
    "IDD": 2.876,
-   "vagas": 308
+   "vagas": null
   },
   {
    "cod_curso": "8306",
@@ -3165,7 +3923,7 @@
    "CPC_cont": 3.016,
    "ENADE_cont": 3.183,
    "IDD": 2.632,
-   "vagas": 1080
+   "vagas": null
   },
   {
    "cod_curso": "18090",
@@ -3182,7 +3940,7 @@
    "CPC_cont": 3.695,
    "ENADE_cont": 2.887,
    "IDD": 3.595,
-   "vagas": 439
+   "vagas": null
   },
   {
    "cod_curso": "96347",
@@ -3199,7 +3957,7 @@
    "CPC_cont": 3.241,
    "ENADE_cont": 3.118,
    "IDD": 2.632,
-   "vagas": 50
+   "vagas": null
   },
   {
    "cod_curso": "8473",
@@ -3216,7 +3974,7 @@
    "CPC_cont": 3.017,
    "ENADE_cont": 2.011,
    "IDD": 2.447,
-   "vagas": 6961
+   "vagas": null
   },
   {
    "cod_curso": "1279369",
@@ -3233,7 +3991,7 @@
    "CPC_cont": 2.827,
    "ENADE_cont": 1.514,
    "IDD": 1.845,
-   "vagas": 1440
+   "vagas": null
   },
   {
    "cod_curso": "115832",
@@ -3250,7 +4008,7 @@
    "CPC_cont": 3.348,
    "ENADE_cont": 2.946,
    "IDD": 3.328,
-   "vagas": 119
+   "vagas": null
   },
   {
    "cod_curso": "49498",
@@ -3267,7 +4025,7 @@
    "CPC_cont": 2.352,
    "ENADE_cont": 2.308,
    "IDD": 1.589,
-   "vagas": 86
+   "vagas": null
   },
   {
    "cod_curso": "49505",
@@ -3284,7 +4042,7 @@
    "CPC_cont": 3.394,
    "ENADE_cont": 3.816,
    "IDD": 3.892,
-   "vagas": 40
+   "vagas": null
   },
   {
    "cod_curso": "49550",
@@ -3301,7 +4059,7 @@
    "CPC_cont": 2.444,
    "ENADE_cont": 2.519,
    "IDD": 2.721,
-   "vagas": 65
+   "vagas": null
   },
   {
    "cod_curso": "73020",
@@ -3318,7 +4076,7 @@
    "CPC_cont": 2.472,
    "ENADE_cont": 2.389,
    "IDD": 2.259,
-   "vagas": 51
+   "vagas": null
   },
   {
    "cod_curso": "43262",
@@ -3335,7 +4093,7 @@
    "CPC_cont": 3.043,
    "ENADE_cont": 2.965,
    "IDD": 2.504,
-   "vagas": 124
+   "vagas": null
   },
   {
    "cod_curso": "8943",
@@ -3352,7 +4110,7 @@
    "CPC_cont": 2.03,
    "ENADE_cont": 2.327,
    "IDD": 1.862,
-   "vagas": 246
+   "vagas": null
   },
   {
    "cod_curso": "72903",
@@ -3369,7 +4127,7 @@
    "CPC_cont": 3.364,
    "ENADE_cont": 2.479,
    "IDD": 4.453,
-   "vagas": 221
+   "vagas": null
   },
   {
    "cod_curso": "83141",
@@ -3386,7 +4144,7 @@
    "CPC_cont": 3.259,
    "ENADE_cont": 2.82,
    "IDD": 4.002,
-   "vagas": 199
+   "vagas": null
   },
   {
    "cod_curso": "1125449",
@@ -3403,7 +4161,7 @@
    "CPC_cont": 3.574,
    "ENADE_cont": 3.309,
    "IDD": 4.715,
-   "vagas": 204
+   "vagas": null
   },
   {
    "cod_curso": "21031",
@@ -3420,7 +4178,7 @@
    "CPC_cont": 2.382,
    "ENADE_cont": 2.142,
    "IDD": 2.634,
-   "vagas": 55
+   "vagas": null
   },
   {
    "cod_curso": "39103",
@@ -3437,7 +4195,7 @@
    "CPC_cont": 2.113,
    "ENADE_cont": 2.064,
    "IDD": 2.152,
-   "vagas": 0
+   "vagas": null
   },
   {
    "cod_curso": "1357954",
@@ -3454,7 +4212,7 @@
    "CPC_cont": 1.845,
    "ENADE_cont": 0.482,
    "IDD": 2.275,
-   "vagas": 0
+   "vagas": null
   },
   {
    "cod_curso": "1107747",
@@ -3471,7 +4229,7 @@
    "CPC_cont": 2.758,
    "ENADE_cont": 2.85,
    "IDD": 2.372,
-   "vagas": 77
+   "vagas": null
   },
   {
    "cod_curso": "1331046",
@@ -3488,7 +4246,7 @@
    "CPC_cont": 2.948,
    "ENADE_cont": 2.482,
    "IDD": 2.776,
-   "vagas": 117
+   "vagas": null
   },
   {
    "cod_curso": "1331071",
@@ -3505,7 +4263,7 @@
    "CPC_cont": 2.883,
    "ENADE_cont": 2.539,
    "IDD": 2.503,
-   "vagas": 55
+   "vagas": null
   },
   {
    "cod_curso": "26391",
@@ -3522,7 +4280,7 @@
    "CPC_cont": 2.734,
    "ENADE_cont": 2.162,
    "IDD": 2.329,
-   "vagas": 258
+   "vagas": null
   },
   {
    "cod_curso": "38798",
@@ -3539,7 +4297,7 @@
    "CPC_cont": 3.273,
    "ENADE_cont": 2.962,
    "IDD": 2.84,
-   "vagas": 200
+   "vagas": null
   },
   {
    "cod_curso": "39034",
@@ -3556,7 +4314,7 @@
    "CPC_cont": 3.834,
    "ENADE_cont": 3.344,
    "IDD": 4.438,
-   "vagas": 260
+   "vagas": null
   },
   {
    "cod_curso": "39204",
@@ -3573,7 +4331,7 @@
    "CPC_cont": 3.354,
    "ENADE_cont": 2.716,
    "IDD": 3.5,
-   "vagas": 231
+   "vagas": null
   },
   {
    "cod_curso": "39351",
@@ -3590,7 +4348,7 @@
    "CPC_cont": 2.508,
    "ENADE_cont": 1.252,
    "IDD": 2.275,
-   "vagas": 231
+   "vagas": null
   },
   {
    "cod_curso": "39376",
@@ -3607,7 +4365,7 @@
    "CPC_cont": 3.324,
    "ENADE_cont": 2.851,
    "IDD": 3.285,
-   "vagas": 231
+   "vagas": null
   },
   {
    "cod_curso": "59423",
@@ -3624,7 +4382,7 @@
    "CPC_cont": 2.411,
    "ENADE_cont": 1.828,
    "IDD": 1.553,
-   "vagas": 201
+   "vagas": null
   },
   {
    "cod_curso": "9431",
@@ -3641,7 +4399,7 @@
    "CPC_cont": 2.546,
    "ENADE_cont": 1.735,
    "IDD": 2.529,
-   "vagas": 150
+   "vagas": null
   },
   {
    "cod_curso": "27402",
@@ -3658,7 +4416,7 @@
    "CPC_cont": 3.894,
    "ENADE_cont": 2.993,
    "IDD": 4.249,
-   "vagas": 360
+   "vagas": null
   },
   {
    "cod_curso": "5727",
@@ -3675,7 +4433,7 @@
    "CPC_cont": 2.013,
    "ENADE_cont": 1.52,
    "IDD": 1.394,
-   "vagas": 126
+   "vagas": null
   },
   {
    "cod_curso": "44512",
@@ -3692,7 +4450,7 @@
    "CPC_cont": 2.408,
    "ENADE_cont": 0.8,
    "IDD": 1.899,
-   "vagas": 51
+   "vagas": null
   },
   {
    "cod_curso": "44514",
@@ -3709,7 +4467,7 @@
    "CPC_cont": 1.596,
    "ENADE_cont": 0.703,
    "IDD": 0.809,
-   "vagas": 446
+   "vagas": null
   },
   {
    "cod_curso": "44940",
@@ -3726,7 +4484,7 @@
    "CPC_cont": 1.982,
    "ENADE_cont": 0.17,
    "IDD": 1.111,
-   "vagas": 147
+   "vagas": null
   },
   {
    "cod_curso": "55109",
@@ -3743,7 +4501,7 @@
    "CPC_cont": null,
    "ENADE_cont": 0.0,
    "IDD": 0.0,
-   "vagas": 234
+   "vagas": null
   },
   {
    "cod_curso": "89118",
@@ -3760,7 +4518,7 @@
    "CPC_cont": 1.987,
    "ENADE_cont": 1.001,
    "IDD": 1.139,
-   "vagas": 294
+   "vagas": null
   },
   {
    "cod_curso": "107226",
@@ -3777,7 +4535,7 @@
    "CPC_cont": 2.379,
    "ENADE_cont": 1.296,
    "IDD": 1.913,
-   "vagas": 188
+   "vagas": null
   },
   {
    "cod_curso": "88792",
@@ -3794,7 +4552,7 @@
    "CPC_cont": 2.156,
    "ENADE_cont": 0.41,
    "IDD": 0.62,
-   "vagas": 240
+   "vagas": null
   },
   {
    "cod_curso": "80066",
@@ -3811,7 +4569,7 @@
    "CPC_cont": 3.011,
    "ENADE_cont": 2.785,
    "IDD": 2.642,
-   "vagas": 141
+   "vagas": null
   },
   {
    "cod_curso": "98206",
@@ -3828,7 +4586,7 @@
    "CPC_cont": 3.039,
    "ENADE_cont": 2.912,
    "IDD": 2.753,
-   "vagas": 114
+   "vagas": null
   },
   {
    "cod_curso": "1280204",
@@ -3845,7 +4603,7 @@
    "CPC_cont": 3.295,
    "ENADE_cont": 2.553,
    "IDD": 3.325,
-   "vagas": 659
+   "vagas": null
   },
   {
    "cod_curso": "1331498",
@@ -3862,7 +4620,7 @@
    "CPC_cont": 2.63,
    "ENADE_cont": 1.956,
    "IDD": 2.308,
-   "vagas": 414
+   "vagas": null
   },
   {
    "cod_curso": "1331891",
@@ -3879,7 +4637,7 @@
    "CPC_cont": 2.66,
    "ENADE_cont": 1.734,
    "IDD": 2.234,
-   "vagas": 732
+   "vagas": null
   },
   {
    "cod_curso": "9817",
@@ -3896,7 +4654,7 @@
    "CPC_cont": 1.686,
    "ENADE_cont": 0.757,
    "IDD": 1.049,
-   "vagas": 899
+   "vagas": null
   },
   {
    "cod_curso": "20318",
@@ -3913,7 +4671,7 @@
    "CPC_cont": 2.553,
    "ENADE_cont": 2.137,
    "IDD": 2.969,
-   "vagas": 481
+   "vagas": null
   },
   {
    "cod_curso": "1321477",
@@ -3930,7 +4688,7 @@
    "CPC_cont": 4.192,
    "ENADE_cont": 3.395,
    "IDD": 4.78,
-   "vagas": 132
+   "vagas": null
   },
   {
    "cod_curso": "23639",
@@ -3947,7 +4705,7 @@
    "CPC_cont": 2.615,
    "ENADE_cont": 2.131,
    "IDD": 2.503,
-   "vagas": 49
+   "vagas": null
   },
   {
    "cod_curso": "36243",
@@ -3964,7 +4722,7 @@
    "CPC_cont": 3.129,
    "ENADE_cont": 3.277,
    "IDD": 3.059,
-   "vagas": 129
+   "vagas": null
   },
   {
    "cod_curso": "1315428",
@@ -3981,7 +4739,7 @@
    "CPC_cont": 3.4,
    "ENADE_cont": 3.662,
    "IDD": 0.0,
-   "vagas": 107
+   "vagas": null
   },
   {
    "cod_curso": "38369",
@@ -3998,7 +4756,7 @@
    "CPC_cont": 2.714,
    "ENADE_cont": 1.741,
    "IDD": 1.692,
-   "vagas": 393
+   "vagas": null
   },
   {
    "cod_curso": "1322410",
@@ -4015,7 +4773,7 @@
    "CPC_cont": 1.966,
    "ENADE_cont": 1.817,
    "IDD": 1.293,
-   "vagas": 105
+   "vagas": null
   },
   {
    "cod_curso": "33632",
@@ -4032,7 +4790,7 @@
    "CPC_cont": 2.644,
    "ENADE_cont": 2.524,
    "IDD": 3.415,
-   "vagas": 96
+   "vagas": null
   },
   {
    "cod_curso": "99667",
@@ -4049,7 +4807,7 @@
    "CPC_cont": 2.771,
    "ENADE_cont": 2.94,
    "IDD": 0.0,
-   "vagas": 108
+   "vagas": null
   },
   {
    "cod_curso": "1304529",
@@ -4066,7 +4824,7 @@
    "CPC_cont": 2.331,
    "ENADE_cont": 1.189,
    "IDD": 1.725,
-   "vagas": 194
+   "vagas": null
   },
   {
    "cod_curso": "1107335",
@@ -4083,7 +4841,7 @@
    "CPC_cont": 2.281,
    "ENADE_cont": 1.594,
    "IDD": 0.992,
-   "vagas": 886
+   "vagas": null
   },
   {
    "cod_curso": "1304939",
@@ -4100,7 +4858,7 @@
    "CPC_cont": 3.53,
    "ENADE_cont": 2.78,
    "IDD": 3.411,
-   "vagas": 340
+   "vagas": null
   },
   {
    "cod_curso": "23672",
@@ -4117,7 +4875,7 @@
    "CPC_cont": 2.726,
    "ENADE_cont": 2.679,
    "IDD": 2.982,
-   "vagas": 968
+   "vagas": null
   },
   {
    "cod_curso": "10682",
@@ -4134,7 +4892,7 @@
    "CPC_cont": 1.586,
    "ENADE_cont": 0.673,
    "IDD": 0.0,
-   "vagas": 1200
+   "vagas": null
   },
   {
    "cod_curso": "10727",
@@ -4151,7 +4909,7 @@
    "CPC_cont": 2.702,
    "ENADE_cont": 1.864,
    "IDD": 2.898,
-   "vagas": 636
+   "vagas": null
   },
   {
    "cod_curso": "10794",
@@ -4168,7 +4926,7 @@
    "CPC_cont": 3.009,
    "ENADE_cont": 3.046,
    "IDD": 2.24,
-   "vagas": 420
+   "vagas": null
   },
   {
    "cod_curso": "28910",
@@ -4185,7 +4943,7 @@
    "CPC_cont": 2.63,
    "ENADE_cont": 3.188,
    "IDD": 1.027,
-   "vagas": 278
+   "vagas": null
   },
   {
    "cod_curso": "32224",
@@ -4202,7 +4960,7 @@
    "CPC_cont": 3.334,
    "ENADE_cont": 2.804,
    "IDD": 3.43,
-   "vagas": 171
+   "vagas": null
   },
   {
    "cod_curso": "65220",
@@ -4219,7 +4977,7 @@
    "CPC_cont": 3.187,
    "ENADE_cont": 2.067,
    "IDD": 3.246,
-   "vagas": 190
+   "vagas": null
   },
   {
    "cod_curso": "19570",
@@ -4236,7 +4994,7 @@
    "CPC_cont": 3.224,
    "ENADE_cont": 3.115,
    "IDD": 2.463,
-   "vagas": 167
+   "vagas": null
   },
   {
    "cod_curso": "11230",
@@ -4253,7 +5011,7 @@
    "CPC_cont": 3.121,
    "ENADE_cont": 3.913,
    "IDD": 1.739,
-   "vagas": 218
+   "vagas": null
   },
   {
    "cod_curso": "11294",
@@ -4270,7 +5028,7 @@
    "CPC_cont": 2.697,
    "ENADE_cont": 3.224,
    "IDD": 1.251,
-   "vagas": 96
+   "vagas": null
   },
   {
    "cod_curso": "11458",
@@ -4287,7 +5045,7 @@
    "CPC_cont": 3.5,
    "ENADE_cont": 4.08,
    "IDD": 3.049,
-   "vagas": 81
+   "vagas": null
   },
   {
    "cod_curso": "5001343",
@@ -4304,7 +5062,7 @@
    "CPC_cont": 2.927,
    "ENADE_cont": 2.944,
    "IDD": 2.816,
-   "vagas": 58
+   "vagas": null
   },
   {
    "cod_curso": "11596",
@@ -4321,7 +5079,7 @@
    "CPC_cont": 3.202,
    "ENADE_cont": 3.375,
    "IDD": 3.009,
-   "vagas": 103
+   "vagas": null
   },
   {
    "cod_curso": "35443",
@@ -4338,7 +5096,7 @@
    "CPC_cont": 3.162,
    "ENADE_cont": 2.673,
    "IDD": 2.454,
-   "vagas": 520
+   "vagas": null
   },
   {
    "cod_curso": "31850",
@@ -4355,7 +5113,7 @@
    "CPC_cont": 3.651,
    "ENADE_cont": 4.184,
    "IDD": 2.861,
-   "vagas": 71
+   "vagas": null
   },
   {
    "cod_curso": "12316",
@@ -4372,7 +5130,7 @@
    "CPC_cont": 3.546,
    "ENADE_cont": 4.417,
    "IDD": 2.419,
-   "vagas": 50
+   "vagas": null
   },
   {
    "cod_curso": "1279922",
@@ -4389,7 +5147,7 @@
    "CPC_cont": 3.743,
    "ENADE_cont": 3.701,
    "IDD": 3.254,
-   "vagas": 49
+   "vagas": null
   },
   {
    "cod_curso": "47740",
@@ -4406,7 +5164,7 @@
    "CPC_cont": 3.505,
    "ENADE_cont": 4.303,
    "IDD": 2.224,
-   "vagas": 85
+   "vagas": null
   },
   {
    "cod_curso": "312703",
@@ -4423,7 +5181,7 @@
    "CPC_cont": 3.089,
    "ENADE_cont": 3.894,
    "IDD": 1.55,
-   "vagas": 97
+   "vagas": null
   },
   {
    "cod_curso": "382876",
@@ -4440,7 +5198,7 @@
    "CPC_cont": 3.239,
    "ENADE_cont": 3.652,
    "IDD": 2.001,
-   "vagas": 92
+   "vagas": null
   },
   {
    "cod_curso": "1100005",
@@ -4457,7 +5215,7 @@
    "CPC_cont": 3.33,
    "ENADE_cont": 3.323,
    "IDD": 2.485,
-   "vagas": 126
+   "vagas": null
   },
   {
    "cod_curso": "5000478",
@@ -4474,7 +5232,7 @@
    "CPC_cont": 3.504,
    "ENADE_cont": 4.06,
    "IDD": 2.355,
-   "vagas": 87
+   "vagas": null
   },
   {
    "cod_curso": "12829",
@@ -4491,7 +5249,7 @@
    "CPC_cont": 3.547,
    "ENADE_cont": 4.632,
    "IDD": 2.408,
-   "vagas": 61
+   "vagas": null
   },
   {
    "cod_curso": "1107692",
@@ -4508,7 +5266,7 @@
    "CPC_cont": 3.113,
    "ENADE_cont": 3.719,
    "IDD": 2.017,
-   "vagas": 62
+   "vagas": null
   },
   {
    "cod_curso": "12974",
@@ -4525,7 +5283,7 @@
    "CPC_cont": 3.376,
    "ENADE_cont": 4.543,
    "IDD": 1.58,
-   "vagas": 163
+   "vagas": null
   },
   {
    "cod_curso": "13113",
@@ -4542,7 +5300,7 @@
    "CPC_cont": 3.713,
    "ENADE_cont": 4.534,
    "IDD": 3.073,
-   "vagas": 50
+   "vagas": null
   },
   {
    "cod_curso": "13222",
@@ -4559,7 +5317,7 @@
    "CPC_cont": 3.256,
    "ENADE_cont": 3.566,
    "IDD": 2.288,
-   "vagas": 80
+   "vagas": null
   },
   {
    "cod_curso": "102162",
@@ -4576,7 +5334,7 @@
    "CPC_cont": 2.576,
    "ENADE_cont": 2.708,
    "IDD": 2.036,
-   "vagas": 61
+   "vagas": null
   },
   {
    "cod_curso": "13299",
@@ -4593,7 +5351,7 @@
    "CPC_cont": 3.246,
    "ENADE_cont": 4.188,
    "IDD": 2.476,
-   "vagas": 91
+   "vagas": null
   },
   {
    "cod_curso": "1110906",
@@ -4610,7 +5368,7 @@
    "CPC_cont": 3.324,
    "ENADE_cont": 4.061,
    "IDD": 2.988,
-   "vagas": 57
+   "vagas": null
   },
   {
    "cod_curso": "13413",
@@ -4627,7 +5385,7 @@
    "CPC_cont": 3.548,
    "ENADE_cont": 3.96,
    "IDD": 3.036,
-   "vagas": 116
+   "vagas": null
   },
   {
    "cod_curso": "13608",
@@ -4644,7 +5402,7 @@
    "CPC_cont": 3.003,
    "ENADE_cont": 3.713,
    "IDD": 1.777,
-   "vagas": 80
+   "vagas": null
   },
   {
    "cod_curso": "45077",
@@ -4661,7 +5419,7 @@
    "CPC_cont": 3.691,
    "ENADE_cont": 4.307,
    "IDD": 2.853,
-   "vagas": 107
+   "vagas": null
   },
   {
    "cod_curso": "18391",
@@ -4678,7 +5436,7 @@
    "CPC_cont": 3.38,
    "ENADE_cont": 3.699,
    "IDD": 2.037,
-   "vagas": 39
+   "vagas": null
   },
   {
    "cod_curso": "13986",
@@ -4695,7 +5453,7 @@
    "CPC_cont": 2.905,
    "ENADE_cont": 3.823,
    "IDD": 1.563,
-   "vagas": 90
+   "vagas": null
   },
   {
    "cod_curso": "99310",
@@ -4712,7 +5470,7 @@
    "CPC_cont": 3.741,
    "ENADE_cont": 4.153,
    "IDD": 2.919,
-   "vagas": 52
+   "vagas": null
   },
   {
    "cod_curso": "90042",
@@ -4729,7 +5487,7 @@
    "CPC_cont": 3.312,
    "ENADE_cont": 4.101,
    "IDD": 1.975,
-   "vagas": 37
+   "vagas": null
   },
   {
    "cod_curso": "314238",
@@ -4746,7 +5504,7 @@
    "CPC_cont": 3.616,
    "ENADE_cont": 3.84,
    "IDD": 2.906,
-   "vagas": 91
+   "vagas": null
   },
   {
    "cod_curso": "14356",
@@ -4763,7 +5521,7 @@
    "CPC_cont": 3.223,
    "ENADE_cont": 4.122,
    "IDD": 2.023,
-   "vagas": 182
+   "vagas": null
   },
   {
    "cod_curso": "94095",
@@ -4780,7 +5538,7 @@
    "CPC_cont": 3.239,
    "ENADE_cont": 3.89,
    "IDD": 1.653,
-   "vagas": 58
+   "vagas": null
   },
   {
    "cod_curso": "112688",
@@ -4797,7 +5555,7 @@
    "CPC_cont": 3.699,
    "ENADE_cont": 4.284,
    "IDD": 2.89,
-   "vagas": 62
+   "vagas": null
   },
   {
    "cod_curso": "1313220",
@@ -4814,7 +5572,7 @@
    "CPC_cont": 2.561,
    "ENADE_cont": 2.126,
    "IDD": 2.159,
-   "vagas": 320
+   "vagas": null
   },
   {
    "cod_curso": "24009",
@@ -4831,7 +5589,7 @@
    "CPC_cont": 2.993,
    "ENADE_cont": 2.203,
    "IDD": 3.538,
-   "vagas": 255
+   "vagas": null
   },
   {
    "cod_curso": "1069336",
@@ -4848,7 +5606,7 @@
    "CPC_cont": 2.661,
    "ENADE_cont": 1.829,
    "IDD": 2.78,
-   "vagas": 107
+   "vagas": null
   },
   {
    "cod_curso": "1102064",
@@ -4865,7 +5623,7 @@
    "CPC_cont": 3.36,
    "ENADE_cont": 3.289,
    "IDD": 2.483,
-   "vagas": 55
+   "vagas": null
   },
   {
    "cod_curso": "15079",
@@ -4882,7 +5640,7 @@
    "CPC_cont": 1.71,
    "ENADE_cont": 1.584,
    "IDD": 0.259,
-   "vagas": 531
+   "vagas": null
   },
   {
    "cod_curso": "122798",
@@ -4899,7 +5657,7 @@
    "CPC_cont": 3.482,
    "ENADE_cont": 2.247,
    "IDD": 3.044,
-   "vagas": 1263
+   "vagas": null
   },
   {
    "cod_curso": "18736",
@@ -4916,7 +5674,7 @@
    "CPC_cont": 2.587,
    "ENADE_cont": 1.854,
    "IDD": 2.215,
-   "vagas": 160
+   "vagas": null
   },
   {
    "cod_curso": "31012",
@@ -4933,7 +5691,7 @@
    "CPC_cont": 1.673,
    "ENADE_cont": 0.806,
    "IDD": 0.304,
-   "vagas": 487
+   "vagas": null
   },
   {
    "cod_curso": "72399",
@@ -4950,7 +5708,7 @@
    "CPC_cont": 2.142,
    "ENADE_cont": 0.801,
    "IDD": 1.379,
-   "vagas": 450
+   "vagas": null
   },
   {
    "cod_curso": "108956",
@@ -4967,7 +5725,7 @@
    "CPC_cont": 2.633,
    "ENADE_cont": 1.258,
    "IDD": 2.274,
-   "vagas": 410
+   "vagas": null
   },
   {
    "cod_curso": "108986",
@@ -4984,7 +5742,7 @@
    "CPC_cont": 2.279,
    "ENADE_cont": 1.766,
    "IDD": 1.516,
-   "vagas": 477
+   "vagas": null
   },
   {
    "cod_curso": "109057",
@@ -5001,7 +5759,7 @@
    "CPC_cont": 2.194,
    "ENADE_cont": 1.041,
    "IDD": 2.011,
-   "vagas": 429
+   "vagas": null
   },
   {
    "cod_curso": "109130",
@@ -5018,7 +5776,7 @@
    "CPC_cont": 2.651,
    "ENADE_cont": 1.619,
    "IDD": 1.595,
-   "vagas": 457
+   "vagas": null
   },
   {
    "cod_curso": "109188",
@@ -5035,7 +5793,7 @@
    "CPC_cont": 2.28,
    "ENADE_cont": 1.013,
    "IDD": 1.226,
-   "vagas": 214
+   "vagas": null
   },
   {
    "cod_curso": "49052",
@@ -5052,7 +5810,7 @@
    "CPC_cont": 3.864,
    "ENADE_cont": 3.976,
    "IDD": 4.199,
-   "vagas": 200
+   "vagas": null
   },
   {
    "cod_curso": "15346",
@@ -5069,7 +5827,7 @@
    "CPC_cont": 2.622,
    "ENADE_cont": 2.473,
    "IDD": 1.867,
-   "vagas": 235
+   "vagas": null
   },
   {
    "cod_curso": "1183082",
@@ -5086,7 +5844,7 @@
    "CPC_cont": 3.352,
    "ENADE_cont": 3.936,
    "IDD": 3.351,
-   "vagas": 92
+   "vagas": null
   },
   {
    "cod_curso": "54735",
@@ -5103,7 +5861,7 @@
    "CPC_cont": 2.335,
    "ENADE_cont": 1.72,
    "IDD": 2.202,
-   "vagas": 230
+   "vagas": null
   },
   {
    "cod_curso": "28489",
@@ -5120,7 +5878,7 @@
    "CPC_cont": 2.703,
    "ENADE_cont": 2.021,
    "IDD": 2.211,
-   "vagas": 225
+   "vagas": null
   },
   {
    "cod_curso": "120991",
@@ -5137,7 +5895,7 @@
    "CPC_cont": 2.758,
    "ENADE_cont": 2.722,
    "IDD": 2.258,
-   "vagas": 604
+   "vagas": null
   },
   {
    "cod_curso": "1279711",
@@ -5154,7 +5912,7 @@
    "CPC_cont": 2.348,
    "ENADE_cont": 2.245,
    "IDD": 1.928,
-   "vagas": 418
+   "vagas": null
   },
   {
    "cod_curso": "39461",
@@ -5171,7 +5929,7 @@
    "CPC_cont": 2.32,
    "ENADE_cont": 1.701,
    "IDD": 1.198,
-   "vagas": 417
+   "vagas": null
   },
   {
    "cod_curso": "42332",
@@ -5188,7 +5946,7 @@
    "CPC_cont": 3.816,
    "ENADE_cont": 2.658,
    "IDD": 3.599,
-   "vagas": 227
+   "vagas": null
   },
   {
    "cod_curso": "1330077",
@@ -5205,7 +5963,7 @@
    "CPC_cont": 1.627,
    "ENADE_cont": 0.954,
    "IDD": 1.9,
-   "vagas": 120
+   "vagas": null
   },
   {
    "cod_curso": "1188088",
@@ -5222,7 +5980,7 @@
    "CPC_cont": 3.335,
    "ENADE_cont": 3.425,
    "IDD": 3.028,
-   "vagas": 71
+   "vagas": null
   },
   {
    "cod_curso": "15852",
@@ -5239,7 +5997,7 @@
    "CPC_cont": 2.935,
    "ENADE_cont": 1.974,
    "IDD": 2.088,
-   "vagas": 50
+   "vagas": null
   },
   {
    "cod_curso": "52125",
@@ -5256,7 +6014,7 @@
    "CPC_cont": 3.204,
    "ENADE_cont": 3.629,
    "IDD": 2.161,
-   "vagas": 67
+   "vagas": null
   },
   {
    "cod_curso": "52141",
@@ -5273,7 +6031,7 @@
    "CPC_cont": 3.541,
    "ENADE_cont": 2.838,
    "IDD": 2.653,
-   "vagas": 50
+   "vagas": null
   },
   {
    "cod_curso": "24087",
@@ -5290,7 +6048,7 @@
    "CPC_cont": 3.35,
    "ENADE_cont": 3.635,
    "IDD": 2.697,
-   "vagas": 30
+   "vagas": null
   },
   {
    "cod_curso": "117554",
@@ -5307,7 +6065,7 @@
    "CPC_cont": 3.192,
    "ENADE_cont": 2.905,
    "IDD": 2.862,
-   "vagas": 120
+   "vagas": null
   },
   {
    "cod_curso": "30338",
@@ -5324,7 +6082,7 @@
    "CPC_cont": 2.931,
    "ENADE_cont": 3.123,
    "IDD": 2.546,
-   "vagas": 217
+   "vagas": null
   },
   {
    "cod_curso": "1159868",
@@ -5341,7 +6099,7 @@
    "CPC_cont": 2.215,
    "ENADE_cont": 2.005,
    "IDD": 0.82,
-   "vagas": 237
+   "vagas": null
   },
   {
    "cod_curso": "110298",
@@ -5358,7 +6116,7 @@
    "CPC_cont": 3.628,
    "ENADE_cont": 3.593,
    "IDD": 3.488,
-   "vagas": 174
+   "vagas": null
   },
   {
    "cod_curso": "107856",
@@ -5375,7 +6133,7 @@
    "CPC_cont": 3.769,
    "ENADE_cont": 4.799,
    "IDD": 2.399,
-   "vagas": 40
+   "vagas": null
   },
   {
    "cod_curso": "35923",
@@ -5392,7 +6150,7 @@
    "CPC_cont": 2.922,
    "ENADE_cont": 2.03,
    "IDD": 2.595,
-   "vagas": 369
+   "vagas": null
   },
   {
    "cod_curso": "1151649",
@@ -5409,7 +6167,7 @@
    "CPC_cont": 2.573,
    "ENADE_cont": 1.67,
    "IDD": 1.923,
-   "vagas": 64
+   "vagas": null
   },
   {
    "cod_curso": "88718",
@@ -5426,7 +6184,7 @@
    "CPC_cont": 2.217,
    "ENADE_cont": 2.15,
    "IDD": 2.608,
-   "vagas": 137
+   "vagas": null
   },
   {
    "cod_curso": "58796",
@@ -5443,7 +6201,7 @@
    "CPC_cont": 2.309,
    "ENADE_cont": 1.871,
    "IDD": 1.241,
-   "vagas": 111
+   "vagas": null
   },
   {
    "cod_curso": "99663",
@@ -5460,7 +6218,7 @@
    "CPC_cont": 3.409,
    "ENADE_cont": 3.11,
    "IDD": 2.456,
-   "vagas": 414
+   "vagas": null
   },
   {
    "cod_curso": "100134",
@@ -5477,7 +6235,7 @@
    "CPC_cont": 3.269,
    "ENADE_cont": 2.681,
    "IDD": 2.752,
-   "vagas": 150
+   "vagas": null
   },
   {
    "cod_curso": "121578",
@@ -5511,7 +6269,7 @@
    "CPC_cont": 1.318,
    "ENADE_cont": 0.506,
    "IDD": 0.966,
-   "vagas": 200
+   "vagas": null
   },
   {
    "cod_curso": "1184213",
@@ -5528,7 +6286,7 @@
    "CPC_cont": 2.907,
    "ENADE_cont": 3.047,
    "IDD": 4.091,
-   "vagas": 105
+   "vagas": null
   },
   {
    "cod_curso": "19082",
@@ -5545,7 +6303,7 @@
    "CPC_cont": 3.271,
    "ENADE_cont": 4.573,
    "IDD": 3.202,
-   "vagas": 60
+   "vagas": null
   },
   {
    "cod_curso": "16824",
@@ -5562,7 +6320,7 @@
    "CPC_cont": 2.071,
    "ENADE_cont": 1.417,
    "IDD": 1.193,
-   "vagas": 454
+   "vagas": null
   },
   {
    "cod_curso": "100880",
@@ -5579,7 +6337,7 @@
    "CPC_cont": 2.283,
    "ENADE_cont": 1.1,
    "IDD": 1.648,
-   "vagas": 157
+   "vagas": null
   },
   {
    "cod_curso": "101121",
@@ -5596,7 +6354,7 @@
    "CPC_cont": 3.245,
    "ENADE_cont": 2.818,
    "IDD": 2.719,
-   "vagas": 41
+   "vagas": null
   },
   {
    "cod_curso": "63516",
@@ -5613,7 +6371,7 @@
    "CPC_cont": 3.656,
    "ENADE_cont": 2.315,
    "IDD": 3.827,
-   "vagas": 470
+   "vagas": null
   },
   {
    "cod_curso": "18209",
@@ -5630,7 +6388,7 @@
    "CPC_cont": 3.596,
    "ENADE_cont": 2.489,
    "IDD": 4.029,
-   "vagas": 192
+   "vagas": null
   },
   {
    "cod_curso": "1279429",
@@ -5647,7 +6405,7 @@
    "CPC_cont": 3.135,
    "ENADE_cont": 1.975,
    "IDD": 3.022,
-   "vagas": 98
+   "vagas": null
   },
   {
    "cod_curso": "1283738",
@@ -5664,7 +6422,7 @@
    "CPC_cont": 3.167,
    "ENADE_cont": 3.49,
    "IDD": 3.527,
-   "vagas": 50
+   "vagas": null
   },
   {
    "cod_curso": "109874",
@@ -5681,7 +6439,7 @@
    "CPC_cont": 2.375,
    "ENADE_cont": 2.064,
    "IDD": 2.886,
-   "vagas": 140
+   "vagas": null
   },
   {
    "cod_curso": "57856",
@@ -5698,7 +6456,7 @@
    "CPC_cont": 3.198,
    "ENADE_cont": 2.738,
    "IDD": 2.625,
-   "vagas": 200
+   "vagas": null
   },
   {
    "cod_curso": "1353294",
@@ -5715,7 +6473,7 @@
    "CPC_cont": 2.238,
    "ENADE_cont": 2.04,
    "IDD": 2.049,
-   "vagas": 940
+   "vagas": null
   },
   {
    "cod_curso": "1304913",
@@ -5732,7 +6490,7 @@
    "CPC_cont": 2.408,
    "ENADE_cont": 1.166,
    "IDD": 1.328,
-   "vagas": 134
+   "vagas": null
   },
   {
    "cod_curso": "1353551",
@@ -5749,7 +6507,7 @@
    "CPC_cont": 2.324,
    "ENADE_cont": 1.62,
    "IDD": 2.185,
-   "vagas": 162
+   "vagas": null
   },
   {
    "cod_curso": "17345",
@@ -5766,7 +6524,7 @@
    "CPC_cont": 2.541,
    "ENADE_cont": 2.501,
    "IDD": 2.667,
-   "vagas": 63
+   "vagas": null
   },
   {
    "cod_curso": "80808",
@@ -5783,7 +6541,7 @@
    "CPC_cont": 3.288,
    "ENADE_cont": 2.615,
    "IDD": 3.096,
-   "vagas": 93
+   "vagas": null
   },
   {
    "cod_curso": "1183432",
@@ -5800,7 +6558,7 @@
    "CPC_cont": 2.48,
    "ENADE_cont": 2.379,
    "IDD": 2.243,
-   "vagas": 87
+   "vagas": null
   },
   {
    "cod_curso": "2174",
@@ -5817,7 +6575,7 @@
    "CPC_cont": 2.993,
    "ENADE_cont": 3.356,
    "IDD": 2.668,
-   "vagas": 80
+   "vagas": null
   },
   {
    "cod_curso": "20855",
@@ -5834,7 +6592,7 @@
    "CPC_cont": 2.757,
    "ENADE_cont": 3.095,
    "IDD": 2.946,
-   "vagas": 48
+   "vagas": null
   },
   {
    "cod_curso": "105682",
@@ -5851,7 +6609,7 @@
    "CPC_cont": 2.636,
    "ENADE_cont": 1.286,
    "IDD": 1.989,
-   "vagas": 200
+   "vagas": null
   },
   {
    "cod_curso": "99598",
@@ -5868,7 +6626,7 @@
    "CPC_cont": 4.226,
    "ENADE_cont": 3.294,
    "IDD": 4.571,
-   "vagas": 89
+   "vagas": null
   },
   {
    "cod_curso": "43561",
@@ -5885,7 +6643,7 @@
    "CPC_cont": 3.002,
    "ENADE_cont": 2.605,
    "IDD": 2.307,
-   "vagas": 304
+   "vagas": null
   },
   {
    "cod_curso": "21097",
@@ -5902,7 +6660,7 @@
    "CPC_cont": 3.105,
    "ENADE_cont": 2.938,
    "IDD": 3.53,
-   "vagas": 249
+   "vagas": null
   },
   {
    "cod_curso": "96091",
@@ -5919,7 +6677,7 @@
    "CPC_cont": 2.91,
    "ENADE_cont": 2.708,
    "IDD": 2.502,
-   "vagas": 117
+   "vagas": null
   },
   {
    "cod_curso": "117595",
@@ -5936,7 +6694,7 @@
    "CPC_cont": 3.485,
    "ENADE_cont": 2.512,
    "IDD": 3.373,
-   "vagas": 160
+   "vagas": null
   },
   {
    "cod_curso": "80080",
@@ -5953,7 +6711,7 @@
    "CPC_cont": 2.838,
    "ENADE_cont": 1.774,
    "IDD": 1.597,
-   "vagas": 386
+   "vagas": null
   },
   {
    "cod_curso": "1108283",
@@ -5970,7 +6728,7 @@
    "CPC_cont": 2.228,
    "ENADE_cont": 1.707,
    "IDD": 1.423,
-   "vagas": 407
+   "vagas": null
   },
   {
    "cod_curso": "1300301",
@@ -5987,7 +6745,7 @@
    "CPC_cont": 3.109,
    "ENADE_cont": 2.151,
    "IDD": 3.907,
-   "vagas": 150
+   "vagas": null
   },
   {
    "cod_curso": "102034",
@@ -6004,7 +6762,7 @@
    "CPC_cont": 2.393,
    "ENADE_cont": 1.79,
    "IDD": 2.552,
-   "vagas": 400
+   "vagas": null
   },
   {
    "cod_curso": "65346",
@@ -6021,7 +6779,7 @@
    "CPC_cont": 2.429,
    "ENADE_cont": 2.292,
    "IDD": 1.571,
-   "vagas": 760
+   "vagas": null
   },
   {
    "cod_curso": "5000583",
@@ -6038,7 +6796,7 @@
    "CPC_cont": 2.455,
    "ENADE_cont": 1.434,
    "IDD": 2.251,
-   "vagas": 626
+   "vagas": null
   },
   {
    "cod_curso": "1299502",
@@ -6055,7 +6813,7 @@
    "CPC_cont": 2.815,
    "ENADE_cont": 1.3,
    "IDD": 2.52,
-   "vagas": 80
+   "vagas": null
   },
   {
    "cod_curso": "1304467",
@@ -6072,7 +6830,7 @@
    "CPC_cont": 3.119,
    "ENADE_cont": 2.303,
    "IDD": 2.991,
-   "vagas": 235
+   "vagas": null
   },
   {
    "cod_curso": "54770",
@@ -6089,7 +6847,7 @@
    "CPC_cont": 2.166,
    "ENADE_cont": 1.775,
    "IDD": 2.197,
-   "vagas": 1360
+   "vagas": null
   },
   {
    "cod_curso": "1169711",
@@ -6106,7 +6864,7 @@
    "CPC_cont": 3.718,
    "ENADE_cont": 3.304,
    "IDD": 3.552,
-   "vagas": 95
+   "vagas": null
   },
   {
    "cod_curso": "1283911",
@@ -6123,7 +6881,7 @@
    "CPC_cont": 3.45,
    "ENADE_cont": 3.238,
    "IDD": 3.325,
-   "vagas": 133
+   "vagas": null
   },
   {
    "cod_curso": "114539",
@@ -6140,7 +6898,7 @@
    "CPC_cont": 2.837,
    "ENADE_cont": 2.693,
    "IDD": 3.442,
-   "vagas": 130
+   "vagas": null
   },
   {
    "cod_curso": "1192019",
@@ -6157,7 +6915,7 @@
    "CPC_cont": 3.075,
    "ENADE_cont": 3.121,
    "IDD": 3.012,
-   "vagas": 81
+   "vagas": null
   },
   {
    "cod_curso": "1069733",
@@ -6174,7 +6932,7 @@
    "CPC_cont": 2.152,
    "ENADE_cont": 1.809,
    "IDD": 1.754,
-   "vagas": 568
+   "vagas": null
   },
   {
    "cod_curso": "1279434",
@@ -6191,7 +6949,7 @@
    "CPC_cont": 3.548,
    "ENADE_cont": 3.048,
    "IDD": 4.242,
-   "vagas": 105
+   "vagas": null
   },
   {
    "cod_curso": "64103",
@@ -6208,7 +6966,7 @@
    "CPC_cont": 3.683,
    "ENADE_cont": 4.454,
    "IDD": 3.01,
-   "vagas": 40
+   "vagas": null
   },
   {
    "cod_curso": "32884",
@@ -6225,7 +6983,7 @@
    "CPC_cont": 2.751,
    "ENADE_cont": 1.994,
    "IDD": 2.242,
-   "vagas": 106
+   "vagas": null
   },
   {
    "cod_curso": "18147",
@@ -6242,7 +7000,7 @@
    "CPC_cont": 2.525,
    "ENADE_cont": 1.592,
    "IDD": 1.957,
-   "vagas": 216
+   "vagas": null
   },
   {
    "cod_curso": "123171",
@@ -6259,7 +7017,7 @@
    "CPC_cont": 2.973,
    "ENADE_cont": 2.029,
    "IDD": 2.467,
-   "vagas": 396
+   "vagas": null
   },
   {
    "cod_curso": "92038",
@@ -6276,7 +7034,7 @@
    "CPC_cont": 2.57,
    "ENADE_cont": 1.701,
    "IDD": 2.534,
-   "vagas": 55
+   "vagas": null
   },
   {
    "cod_curso": "1283953",
@@ -6293,7 +7051,7 @@
    "CPC_cont": 2.334,
    "ENADE_cont": 1.465,
    "IDD": 1.777,
-   "vagas": 287
+   "vagas": null
   },
   {
    "cod_curso": "82955",
@@ -6310,7 +7068,7 @@
    "CPC_cont": 3.819,
    "ENADE_cont": 2.975,
    "IDD": 3.872,
-   "vagas": 716
+   "vagas": null
   },
   {
    "cod_curso": "111334",
@@ -6327,7 +7085,7 @@
    "CPC_cont": 2.89,
    "ENADE_cont": 1.854,
    "IDD": 3.847,
-   "vagas": 96
+   "vagas": null
   },
   {
    "cod_curso": "28757",
@@ -6344,7 +7102,7 @@
    "CPC_cont": 3.566,
    "ENADE_cont": 2.612,
    "IDD": 3.18,
-   "vagas": 303
+   "vagas": null
   },
   {
    "cod_curso": "1331424",
@@ -6361,7 +7119,7 @@
    "CPC_cont": 3.094,
    "ENADE_cont": 2.752,
    "IDD": 3.575,
-   "vagas": 60
+   "vagas": null
   },
   {
    "cod_curso": "59565",
@@ -6378,7 +7136,7 @@
    "CPC_cont": 2.299,
    "ENADE_cont": 1.181,
    "IDD": 2.493,
-   "vagas": 204
+   "vagas": null
   },
   {
    "cod_curso": "110373",
@@ -6395,7 +7153,7 @@
    "CPC_cont": 2.529,
    "ENADE_cont": 1.557,
    "IDD": 1.351,
-   "vagas": 240
+   "vagas": null
   },
   {
    "cod_curso": "1171098",
@@ -6412,7 +7170,7 @@
    "CPC_cont": 2.923,
    "ENADE_cont": 1.863,
    "IDD": 2.441,
-   "vagas": 74
+   "vagas": null
   },
   {
    "cod_curso": "56720",
@@ -6429,7 +7187,7 @@
    "CPC_cont": 3.551,
    "ENADE_cont": 3.852,
    "IDD": 3.812,
-   "vagas": 222
+   "vagas": null
   },
   {
    "cod_curso": "1322652",
@@ -6446,7 +7204,7 @@
    "CPC_cont": 2.617,
    "ENADE_cont": 2.385,
    "IDD": 2.395,
-   "vagas": 160
+   "vagas": null
   },
   {
    "cod_curso": "88644",
@@ -6463,7 +7221,7 @@
    "CPC_cont": 2.574,
    "ENADE_cont": 2.245,
    "IDD": 1.682,
-   "vagas": 544
+   "vagas": null
   },
   {
    "cod_curso": "49326",
@@ -6480,7 +7238,7 @@
    "CPC_cont": 1.536,
    "ENADE_cont": 0.342,
    "IDD": 0.292,
-   "vagas": 84
+   "vagas": null
   },
   {
    "cod_curso": "74902",
@@ -6497,7 +7255,7 @@
    "CPC_cont": 3.205,
    "ENADE_cont": 2.939,
    "IDD": 2.357,
-   "vagas": 430
+   "vagas": null
   },
   {
    "cod_curso": "1322798",
@@ -6514,7 +7272,7 @@
    "CPC_cont": 2.154,
    "ENADE_cont": 1.24,
    "IDD": 1.901,
-   "vagas": 63
+   "vagas": null
   },
   {
    "cod_curso": "1171205",
@@ -6531,7 +7289,7 @@
    "CPC_cont": 2.014,
    "ENADE_cont": 1.016,
    "IDD": 0.922,
-   "vagas": 840
+   "vagas": null
   },
   {
    "cod_curso": "1322383",
@@ -6548,7 +7306,7 @@
    "CPC_cont": 1.159,
    "ENADE_cont": 0.515,
    "IDD": 0.522,
-   "vagas": 56
+   "vagas": null
   },
   {
    "cod_curso": "1330937",
@@ -6565,7 +7323,7 @@
    "CPC_cont": 1.984,
    "ENADE_cont": 2.375,
    "IDD": 2.295,
-   "vagas": 122
+   "vagas": null
   },
   {
    "cod_curso": "50538",
@@ -6582,7 +7340,7 @@
    "CPC_cont": 3.522,
    "ENADE_cont": 2.243,
    "IDD": 3.973,
-   "vagas": 102
+   "vagas": null
   },
   {
    "cod_curso": "1030522",
@@ -6599,7 +7357,7 @@
    "CPC_cont": 2.364,
    "ENADE_cont": 1.767,
    "IDD": 1.777,
-   "vagas": 640
+   "vagas": null
   },
   {
    "cod_curso": "1166211",
@@ -6616,7 +7374,7 @@
    "CPC_cont": 1.453,
    "ENADE_cont": 1.047,
    "IDD": 1.302,
-   "vagas": 640
+   "vagas": null
   },
   {
    "cod_curso": "47677",
@@ -6633,7 +7391,7 @@
    "CPC_cont": 3.066,
    "ENADE_cont": 2.004,
    "IDD": 3.223,
-   "vagas": 100
+   "vagas": null
   },
   {
    "cod_curso": "38065",
@@ -6650,7 +7408,7 @@
    "CPC_cont": 1.935,
    "ENADE_cont": 2.104,
    "IDD": 1.92,
-   "vagas": 76
+   "vagas": null
   },
   {
    "cod_curso": "48199",
@@ -6667,7 +7425,7 @@
    "CPC_cont": 2.188,
    "ENADE_cont": 1.066,
    "IDD": 2.529,
-   "vagas": 50
+   "vagas": null
   },
   {
    "cod_curso": "57804",
@@ -6684,7 +7442,7 @@
    "CPC_cont": 3.265,
    "ENADE_cont": 2.291,
    "IDD": 3.282,
-   "vagas": 130
+   "vagas": null
   },
   {
    "cod_curso": "99790",
@@ -6701,7 +7459,7 @@
    "CPC_cont": 2.676,
    "ENADE_cont": 3.035,
    "IDD": 3.376,
-   "vagas": 100
+   "vagas": null
   },
   {
    "cod_curso": "1280348",
@@ -6718,7 +7476,7 @@
    "CPC_cont": 3.108,
    "ENADE_cont": 2.337,
    "IDD": 3.221,
-   "vagas": 60
+   "vagas": null
   },
   {
    "cod_curso": "83850",
@@ -6735,7 +7493,7 @@
    "CPC_cont": 2.618,
    "ENADE_cont": 1.599,
    "IDD": 2.461,
-   "vagas": 156
+   "vagas": null
   },
   {
    "cod_curso": "1108691",
@@ -6752,7 +7510,7 @@
    "CPC_cont": 2.426,
    "ENADE_cont": 2.591,
    "IDD": 3.306,
-   "vagas": 130
+   "vagas": null
   },
   {
    "cod_curso": "1280995",
@@ -6769,7 +7527,7 @@
    "CPC_cont": 3.053,
    "ENADE_cont": 2.892,
    "IDD": 2.695,
-   "vagas": 199
+   "vagas": null
   },
   {
    "cod_curso": "52073",
@@ -6786,7 +7544,7 @@
    "CPC_cont": 2.127,
    "ENADE_cont": 2.115,
    "IDD": 2.131,
-   "vagas": 140
+   "vagas": null
   },
   {
    "cod_curso": "1321988",
@@ -6803,7 +7561,7 @@
    "CPC_cont": 2.639,
    "ENADE_cont": 2.428,
    "IDD": 2.112,
-   "vagas": 100
+   "vagas": null
   },
   {
    "cod_curso": "1353734",
@@ -6820,7 +7578,7 @@
    "CPC_cont": 2.1,
    "ENADE_cont": 1.271,
    "IDD": 1.052,
-   "vagas": 64
+   "vagas": null
   },
   {
    "cod_curso": "121329",
@@ -6837,7 +7595,7 @@
    "CPC_cont": 2.931,
    "ENADE_cont": 2.36,
    "IDD": 2.682,
-   "vagas": 80
+   "vagas": null
   },
   {
    "cod_curso": "120064",
@@ -6854,7 +7612,7 @@
    "CPC_cont": 2.477,
    "ENADE_cont": 1.558,
    "IDD": 2.551,
-   "vagas": 100
+   "vagas": null
   },
   {
    "cod_curso": "1148150",
@@ -6871,7 +7629,7 @@
    "CPC_cont": 4.008,
    "ENADE_cont": 3.956,
    "IDD": 4.437,
-   "vagas": 120
+   "vagas": null
   },
   {
    "cod_curso": "1179188",
@@ -6888,7 +7646,7 @@
    "CPC_cont": 3.684,
    "ENADE_cont": 2.721,
    "IDD": 3.372,
-   "vagas": 285
+   "vagas": null
   },
   {
    "cod_curso": "1300457",
@@ -6905,7 +7663,7 @@
    "CPC_cont": 2.493,
    "ENADE_cont": 1.557,
    "IDD": 1.742,
-   "vagas": 326
+   "vagas": null
   },
   {
    "cod_curso": "58794",
@@ -6922,7 +7680,7 @@
    "CPC_cont": 2.723,
    "ENADE_cont": 1.887,
    "IDD": 1.82,
-   "vagas": 390
+   "vagas": null
   },
   {
    "cod_curso": "57858",
@@ -6939,7 +7697,7 @@
    "CPC_cont": 2.983,
    "ENADE_cont": 1.979,
    "IDD": 2.751,
-   "vagas": 120
+   "vagas": null
   },
   {
    "cod_curso": "1305051",
@@ -6956,7 +7714,7 @@
    "CPC_cont": 1.662,
    "ENADE_cont": 0.49,
    "IDD": 1.161,
-   "vagas": 89
+   "vagas": null
   },
   {
    "cod_curso": "53367",
@@ -6973,7 +7731,7 @@
    "CPC_cont": 3.492,
    "ENADE_cont": 3.467,
    "IDD": 3.503,
-   "vagas": 200
+   "vagas": null
   },
   {
    "cod_curso": "66197",
@@ -6990,7 +7748,7 @@
    "CPC_cont": 2.903,
    "ENADE_cont": 2.166,
    "IDD": 3.167,
-   "vagas": 726
+   "vagas": null
   },
   {
    "cod_curso": "97609",
@@ -7007,7 +7765,7 @@
    "CPC_cont": 1.445,
    "ENADE_cont": 0.105,
    "IDD": 0.0,
-   "vagas": 20
+   "vagas": null
   },
   {
    "cod_curso": "95577",
@@ -7024,7 +7782,7 @@
    "CPC_cont": 2.785,
    "ENADE_cont": 1.81,
    "IDD": 2.038,
-   "vagas": 121
+   "vagas": null
   },
   {
    "cod_curso": "1108415",
@@ -7041,7 +7799,7 @@
    "CPC_cont": 2.187,
    "ENADE_cont": 1.991,
    "IDD": 2.426,
-   "vagas": 557
+   "vagas": null
   },
   {
    "cod_curso": "63492",
@@ -7058,7 +7816,7 @@
    "CPC_cont": 2.855,
    "ENADE_cont": 1.813,
    "IDD": 2.947,
-   "vagas": 198
+   "vagas": null
   },
   {
    "cod_curso": "74428",
@@ -7075,7 +7833,7 @@
    "CPC_cont": 2.278,
    "ENADE_cont": 1.77,
    "IDD": 2.014,
-   "vagas": 226
+   "vagas": null
   },
   {
    "cod_curso": "1330852",
@@ -7092,7 +7850,7 @@
    "CPC_cont": 2.738,
    "ENADE_cont": 2.072,
    "IDD": 2.724,
-   "vagas": 520
+   "vagas": null
   },
   {
    "cod_curso": "1353290",
@@ -7109,7 +7867,7 @@
    "CPC_cont": 2.309,
    "ENADE_cont": 2.27,
    "IDD": 1.104,
-   "vagas": 2
+   "vagas": null
   },
   {
    "cod_curso": "91941",
@@ -7126,7 +7884,7 @@
    "CPC_cont": 2.718,
    "ENADE_cont": 2.358,
    "IDD": 3.558,
-   "vagas": 100
+   "vagas": null
   },
   {
    "cod_curso": "34096",
@@ -7143,7 +7901,7 @@
    "CPC_cont": 2.632,
    "ENADE_cont": 1.733,
    "IDD": 2.367,
-   "vagas": 902
+   "vagas": null
   },
   {
    "cod_curso": "1406113",
@@ -7160,7 +7918,7 @@
    "CPC_cont": 2.592,
    "ENADE_cont": 1.191,
    "IDD": 2.106,
-   "vagas": 361
+   "vagas": null
   },
   {
    "cod_curso": "1406114",
@@ -7177,7 +7935,7 @@
    "CPC_cont": 3.233,
    "ENADE_cont": 2.242,
    "IDD": 3.591,
-   "vagas": 295
+   "vagas": null
   },
   {
    "cod_curso": "85696",
@@ -7194,7 +7952,7 @@
    "CPC_cont": 2.676,
    "ENADE_cont": 1.628,
    "IDD": 1.94,
-   "vagas": 128
+   "vagas": null
   },
   {
    "cod_curso": "81050",
@@ -7211,7 +7969,7 @@
    "CPC_cont": 3.069,
    "ENADE_cont": 2.277,
    "IDD": 2.803,
-   "vagas": 249
+   "vagas": null
   },
   {
    "cod_curso": "58342",
@@ -7228,7 +7986,7 @@
    "CPC_cont": 2.819,
    "ENADE_cont": 2.113,
    "IDD": 3.024,
-   "vagas": 283
+   "vagas": null
   },
   {
    "cod_curso": "101457",
@@ -7245,7 +8003,7 @@
    "CPC_cont": 1.717,
    "ENADE_cont": 0.536,
    "IDD": 0.547,
-   "vagas": 201
+   "vagas": null
   },
   {
    "cod_curso": "79719",
@@ -7262,7 +8020,7 @@
    "CPC_cont": 2.808,
    "ENADE_cont": 3.231,
    "IDD": 2.744,
-   "vagas": 205
+   "vagas": null
   },
   {
    "cod_curso": "110296",
@@ -7279,7 +8037,7 @@
    "CPC_cont": 2.681,
    "ENADE_cont": 2.35,
    "IDD": 3.312,
-   "vagas": 108
+   "vagas": null
   },
   {
    "cod_curso": "110362",
@@ -7296,7 +8054,7 @@
    "CPC_cont": 2.361,
    "ENADE_cont": 1.798,
    "IDD": 1.579,
-   "vagas": 130
+   "vagas": null
   },
   {
    "cod_curso": "1304807",
@@ -7313,7 +8071,7 @@
    "CPC_cont": 2.041,
    "ENADE_cont": 1.024,
    "IDD": 1.428,
-   "vagas": 66
+   "vagas": null
   },
   {
    "cod_curso": "87820",
@@ -7330,7 +8088,7 @@
    "CPC_cont": 3.55,
    "ENADE_cont": 3.274,
    "IDD": 3.769,
-   "vagas": 400
+   "vagas": null
   },
   {
    "cod_curso": "117539",
@@ -7347,7 +8105,7 @@
    "CPC_cont": 2.421,
    "ENADE_cont": 1.279,
    "IDD": 1.665,
-   "vagas": 354
+   "vagas": null
   },
   {
    "cod_curso": "63494",
@@ -7364,7 +8122,7 @@
    "CPC_cont": 2.291,
    "ENADE_cont": 1.774,
    "IDD": 2.376,
-   "vagas": 540
+   "vagas": null
   },
   {
    "cod_curso": "79288",
@@ -7381,7 +8139,7 @@
    "CPC_cont": 2.89,
    "ENADE_cont": 3.005,
    "IDD": 3.648,
-   "vagas": 220
+   "vagas": null
   },
   {
    "cod_curso": "83269",
@@ -7398,7 +8156,7 @@
    "CPC_cont": 2.009,
    "ENADE_cont": 1.799,
    "IDD": 1.188,
-   "vagas": 226
+   "vagas": null
   },
   {
    "cod_curso": "103830",
@@ -7415,7 +8173,7 @@
    "CPC_cont": 2.602,
    "ENADE_cont": 2.849,
    "IDD": 3.351,
-   "vagas": 250
+   "vagas": null
   },
   {
    "cod_curso": "5001229",
@@ -7432,7 +8190,7 @@
    "CPC_cont": 2.283,
    "ENADE_cont": 2.617,
    "IDD": 2.491,
-   "vagas": 247
+   "vagas": null
   },
   {
    "cod_curso": "80642",
@@ -7449,7 +8207,7 @@
    "CPC_cont": 3.372,
    "ENADE_cont": 2.608,
    "IDD": 3.622,
-   "vagas": 212
+   "vagas": null
   },
   {
    "cod_curso": "54624",
@@ -7466,7 +8224,7 @@
    "CPC_cont": 2.717,
    "ENADE_cont": 2.324,
    "IDD": 3.127,
-   "vagas": 109
+   "vagas": null
   },
   {
    "cod_curso": "1303685",
@@ -7483,7 +8241,7 @@
    "CPC_cont": 2.366,
    "ENADE_cont": 1.22,
    "IDD": 2.175,
-   "vagas": 194
+   "vagas": null
   },
   {
    "cod_curso": "5000162",
@@ -7500,7 +8258,7 @@
    "CPC_cont": 2.471,
    "ENADE_cont": 2.35,
    "IDD": 2.369,
-   "vagas": 107
+   "vagas": null
   },
   {
    "cod_curso": "109248",
@@ -7517,7 +8275,7 @@
    "CPC_cont": 1.96,
    "ENADE_cont": 1.737,
    "IDD": 0.839,
-   "vagas": 470
+   "vagas": null
   },
   {
    "cod_curso": "1364491",
@@ -7534,7 +8292,7 @@
    "CPC_cont": 2.842,
    "ENADE_cont": 2.064,
    "IDD": 2.659,
-   "vagas": 1
+   "vagas": null
   },
   {
    "cod_curso": "1351594",
@@ -7551,7 +8309,7 @@
    "CPC_cont": 1.793,
    "ENADE_cont": 1.462,
    "IDD": 2.336,
-   "vagas": 300
+   "vagas": null
   },
   {
    "cod_curso": "78268",
@@ -7568,7 +8326,7 @@
    "CPC_cont": 2.792,
    "ENADE_cont": 2.2,
    "IDD": 3.171,
-   "vagas": 110
+   "vagas": null
   },
   {
    "cod_curso": "1330925",
@@ -7585,7 +8343,7 @@
    "CPC_cont": 1.731,
    "ENADE_cont": 1.712,
    "IDD": 1.967,
-   "vagas": 70
+   "vagas": null
   },
   {
    "cod_curso": "1367567",
@@ -7602,7 +8360,7 @@
    "CPC_cont": 2.992,
    "ENADE_cont": 1.726,
    "IDD": 2.147,
-   "vagas": 180
+   "vagas": null
   },
   {
    "cod_curso": "96110",
@@ -7619,7 +8377,7 @@
    "CPC_cont": 1.993,
    "ENADE_cont": 0.939,
    "IDD": 2.014,
-   "vagas": 70
+   "vagas": null
   },
   {
    "cod_curso": "1085524",
@@ -7636,7 +8394,7 @@
    "CPC_cont": 2.204,
    "ENADE_cont": 1.124,
    "IDD": 1.14,
-   "vagas": 153
+   "vagas": null
   },
   {
    "cod_curso": "1148921",
@@ -7653,7 +8411,7 @@
    "CPC_cont": 2.252,
    "ENADE_cont": 2.185,
    "IDD": 2.294,
-   "vagas": 70
+   "vagas": null
   },
   {
    "cod_curso": "1280158",
@@ -7670,7 +8428,7 @@
    "CPC_cont": 2.612,
    "ENADE_cont": 2.32,
    "IDD": 2.228,
-   "vagas": 325
+   "vagas": null
   },
   {
    "cod_curso": "37279",
@@ -7687,7 +8445,7 @@
    "CPC_cont": 2.623,
    "ENADE_cont": 2.826,
    "IDD": 2.076,
-   "vagas": 702
+   "vagas": null
   },
   {
    "cod_curso": "5000992",
@@ -7704,7 +8462,7 @@
    "CPC_cont": 1.476,
    "ENADE_cont": 1.285,
    "IDD": 1.4,
-   "vagas": 420
+   "vagas": null
   },
   {
    "cod_curso": "1322781",
@@ -7721,7 +8479,7 @@
    "CPC_cont": 3.261,
    "ENADE_cont": 2.263,
    "IDD": 3.562,
-   "vagas": 140
+   "vagas": null
   },
   {
    "cod_curso": "1349480",
@@ -7738,7 +8496,7 @@
    "CPC_cont": 2.857,
    "ENADE_cont": 2.053,
    "IDD": 2.658,
-   "vagas": 110
+   "vagas": null
   },
   {
    "cod_curso": "38079",
@@ -7755,7 +8513,7 @@
    "CPC_cont": 2.528,
    "ENADE_cont": 2.718,
    "IDD": 2.343,
-   "vagas": 127
+   "vagas": null
   },
   {
    "cod_curso": "1182266",
@@ -7772,7 +8530,7 @@
    "CPC_cont": 2.212,
    "ENADE_cont": 0.615,
    "IDD": 1.471,
-   "vagas": 64
+   "vagas": null
   },
   {
    "cod_curso": "1332196",
@@ -7789,7 +8547,7 @@
    "CPC_cont": 2.967,
    "ENADE_cont": 2.591,
    "IDD": 3.065,
-   "vagas": 988
+   "vagas": null
   },
   {
    "cod_curso": "85395",
@@ -7806,7 +8564,7 @@
    "CPC_cont": 2.358,
    "ENADE_cont": 2.441,
    "IDD": 2.979,
-   "vagas": 146
+   "vagas": null
   },
   {
    "cod_curso": "1331012",
@@ -7823,7 +8581,7 @@
    "CPC_cont": 3.701,
    "ENADE_cont": 3.393,
    "IDD": 3.844,
-   "vagas": 150
+   "vagas": null
   },
   {
    "cod_curso": "1304754",
@@ -7840,7 +8598,7 @@
    "CPC_cont": 2.206,
    "ENADE_cont": 1.497,
    "IDD": 2.443,
-   "vagas": 100
+   "vagas": null
   },
   {
    "cod_curso": "1332575",
@@ -7857,7 +8615,7 @@
    "CPC_cont": 3.575,
    "ENADE_cont": 2.95,
    "IDD": 3.515,
-   "vagas": 68
+   "vagas": null
   },
   {
    "cod_curso": "97607",
@@ -7874,7 +8632,7 @@
    "CPC_cont": 2.468,
    "ENADE_cont": 2.122,
    "IDD": 1.607,
-   "vagas": 58
+   "vagas": null
   },
   {
    "cod_curso": "86737",
@@ -7891,7 +8649,7 @@
    "CPC_cont": 2.323,
    "ENADE_cont": 1.351,
    "IDD": 1.511,
-   "vagas": 274
+   "vagas": null
   },
   {
    "cod_curso": "117569",
@@ -7908,7 +8666,7 @@
    "CPC_cont": 3.013,
    "ENADE_cont": 1.912,
    "IDD": 2.76,
-   "vagas": 70
+   "vagas": null
   },
   {
    "cod_curso": "57562",
@@ -7925,7 +8683,7 @@
    "CPC_cont": 3.054,
    "ENADE_cont": 1.698,
    "IDD": 2.929,
-   "vagas": 221
+   "vagas": null
   },
   {
    "cod_curso": "122792",
@@ -7942,7 +8700,7 @@
    "CPC_cont": 3.637,
    "ENADE_cont": 3.252,
    "IDD": 4.226,
-   "vagas": 265
+   "vagas": null
   },
   {
    "cod_curso": "91475",
@@ -7959,7 +8717,7 @@
    "CPC_cont": 3.367,
    "ENADE_cont": 2.199,
    "IDD": 3.123,
-   "vagas": 243
+   "vagas": null
   },
   {
    "cod_curso": "1388535",
@@ -7976,7 +8734,7 @@
    "CPC_cont": 3.293,
    "ENADE_cont": 2.941,
    "IDD": 0.0,
-   "vagas": 490
+   "vagas": null
   },
   {
    "cod_curso": "99855",
@@ -7993,7 +8751,7 @@
    "CPC_cont": 2.704,
    "ENADE_cont": 2.536,
    "IDD": 4.095,
-   "vagas": 135
+   "vagas": null
   },
   {
    "cod_curso": "1304626",
@@ -8010,7 +8768,7 @@
    "CPC_cont": 2.219,
    "ENADE_cont": 1.699,
    "IDD": 2.273,
-   "vagas": 100
+   "vagas": null
   },
   {
    "cod_curso": "1165082",
@@ -8027,7 +8785,7 @@
    "CPC_cont": 1.765,
    "ENADE_cont": 0.932,
    "IDD": 1.417,
-   "vagas": 169
+   "vagas": null
   },
   {
    "cod_curso": "122776",
@@ -8061,7 +8819,7 @@
    "CPC_cont": 2.396,
    "ENADE_cont": 1.541,
    "IDD": 1.858,
-   "vagas": 418
+   "vagas": null
   },
   {
    "cod_curso": "123149",
@@ -8078,7 +8836,7 @@
    "CPC_cont": 2.256,
    "ENADE_cont": 1.933,
    "IDD": 2.677,
-   "vagas": 200
+   "vagas": null
   },
   {
    "cod_curso": "1353149",
@@ -8095,7 +8853,7 @@
    "CPC_cont": 2.768,
    "ENADE_cont": 4.218,
    "IDD": 3.889,
-   "vagas": 100
+   "vagas": null
   },
   {
    "cod_curso": "1353801",
@@ -8112,7 +8870,7 @@
    "CPC_cont": 2.054,
    "ENADE_cont": 0.939,
    "IDD": 1.656,
-   "vagas": 135
+   "vagas": null
   },
   {
    "cod_curso": "1366538",
@@ -8129,7 +8887,7 @@
    "CPC_cont": 2.923,
    "ENADE_cont": 1.766,
    "IDD": 2.399,
-   "vagas": 85
+   "vagas": null
   },
   {
    "cod_curso": "1152368",
@@ -8146,7 +8904,7 @@
    "CPC_cont": 1.836,
    "ENADE_cont": 0.9,
    "IDD": 1.139,
-   "vagas": 275
+   "vagas": null
   },
   {
    "cod_curso": "59557",
@@ -8163,7 +8921,7 @@
    "CPC_cont": 3.002,
    "ENADE_cont": 2.425,
    "IDD": 2.626,
-   "vagas": 130
+   "vagas": null
   },
   {
    "cod_curso": "99792",
@@ -8180,7 +8938,7 @@
    "CPC_cont": 3.784,
    "ENADE_cont": 3.77,
    "IDD": 3.611,
-   "vagas": 160
+   "vagas": null
   },
   {
    "cod_curso": "54620",
@@ -8197,7 +8955,7 @@
    "CPC_cont": 2.617,
    "ENADE_cont": 1.987,
    "IDD": 2.746,
-   "vagas": 350
+   "vagas": null
   },
   {
    "cod_curso": "97445",
@@ -8214,7 +8972,7 @@
    "CPC_cont": 4.194,
    "ENADE_cont": 3.234,
    "IDD": 4.763,
-   "vagas": 535
+   "vagas": null
   },
   {
    "cod_curso": "122817",
@@ -8231,7 +8989,7 @@
    "CPC_cont": 2.881,
    "ENADE_cont": 2.366,
    "IDD": 2.455,
-   "vagas": 1140
+   "vagas": null
   },
   {
    "cod_curso": "84107",
@@ -8248,7 +9006,7 @@
    "CPC_cont": 2.925,
    "ENADE_cont": 2.105,
    "IDD": 3.426,
-   "vagas": 680
+   "vagas": null
   },
   {
    "cod_curso": "101324",
@@ -8265,7 +9023,7 @@
    "CPC_cont": 2.703,
    "ENADE_cont": 1.436,
    "IDD": 2.142,
-   "vagas": 72
+   "vagas": null
   },
   {
    "cod_curso": "115720",
@@ -8282,7 +9040,7 @@
    "CPC_cont": 2.195,
    "ENADE_cont": 1.694,
    "IDD": 1.994,
-   "vagas": 130
+   "vagas": null
   },
   {
    "cod_curso": "1322391",
@@ -8299,7 +9057,7 @@
    "CPC_cont": 2.093,
    "ENADE_cont": 1.339,
    "IDD": 1.736,
-   "vagas": 66
+   "vagas": null
   },
   {
    "cod_curso": "85738",
@@ -8316,7 +9074,7 @@
    "CPC_cont": 3.004,
    "ENADE_cont": 2.49,
    "IDD": 2.854,
-   "vagas": 283
+   "vagas": null
   },
   {
    "cod_curso": "1299957",
@@ -8333,7 +9091,7 @@
    "CPC_cont": 2.889,
    "ENADE_cont": 1.789,
    "IDD": 2.33,
-   "vagas": 216
+   "vagas": null
   },
   {
    "cod_curso": "1330708",
@@ -8350,7 +9108,7 @@
    "CPC_cont": 1.975,
    "ENADE_cont": 0.909,
    "IDD": 0.953,
-   "vagas": 108
+   "vagas": null
   },
   {
    "cod_curso": "1279586",
@@ -8367,7 +9125,7 @@
    "CPC_cont": 2.77,
    "ENADE_cont": 2.051,
    "IDD": 1.974,
-   "vagas": 168
+   "vagas": null
   },
   {
    "cod_curso": "1330472",
@@ -8384,7 +9142,7 @@
    "CPC_cont": 2.573,
    "ENADE_cont": 2.115,
    "IDD": 2.086,
-   "vagas": 135
+   "vagas": null
   },
   {
    "cod_curso": "113064",
@@ -8401,7 +9159,7 @@
    "CPC_cont": 1.272,
    "ENADE_cont": 0.324,
    "IDD": 1.745,
-   "vagas": 200
+   "vagas": null
   },
   {
    "cod_curso": "32352",
@@ -8418,7 +9176,7 @@
    "CPC_cont": 3.147,
    "ENADE_cont": 2.512,
    "IDD": 2.933,
-   "vagas": 60
+   "vagas": null
   },
   {
    "cod_curso": "122532",
@@ -8435,7 +9193,7 @@
    "CPC_cont": 1.915,
    "ENADE_cont": 1.595,
    "IDD": 1.946,
-   "vagas": 80
+   "vagas": null
   },
   {
    "cod_curso": "117566",
@@ -8452,7 +9210,7 @@
    "CPC_cont": 2.499,
    "ENADE_cont": 1.453,
    "IDD": 1.602,
-   "vagas": 474
+   "vagas": null
   },
   {
    "cod_curso": "1284950",
@@ -8469,7 +9227,7 @@
    "CPC_cont": 4.088,
    "ENADE_cont": 3.8,
    "IDD": 4.991,
-   "vagas": 260
+   "vagas": null
   },
   {
    "cod_curso": "1366280",
@@ -8486,7 +9244,7 @@
    "CPC_cont": 2.664,
    "ENADE_cont": 1.291,
    "IDD": 0.0,
-   "vagas": 289
+   "vagas": null
   },
   {
    "cod_curso": "1280160",
@@ -8503,7 +9261,7 @@
    "CPC_cont": 4.051,
    "ENADE_cont": 3.681,
    "IDD": 3.918,
-   "vagas": 250
+   "vagas": null
   },
   {
    "cod_curso": "1365237",
@@ -8520,7 +9278,7 @@
    "CPC_cont": 2.255,
    "ENADE_cont": 0.478,
    "IDD": 1.311,
-   "vagas": 165
+   "vagas": null
   },
   {
    "cod_curso": "86732",
@@ -8537,7 +9295,7 @@
    "CPC_cont": 3.2,
    "ENADE_cont": 2.555,
    "IDD": 3.182,
-   "vagas": 127
+   "vagas": null
   },
   {
    "cod_curso": "99596",
@@ -8554,7 +9312,7 @@
    "CPC_cont": 2.611,
    "ENADE_cont": 1.783,
    "IDD": 2.721,
-   "vagas": 148
+   "vagas": null
   },
   {
    "cod_curso": "1441341",
@@ -8571,7 +9329,7 @@
    "CPC_cont": 2.461,
    "ENADE_cont": 1.912,
    "IDD": 0.0,
-   "vagas": 155
+   "vagas": null
   },
   {
    "cod_curso": "87818",
@@ -8588,7 +9346,7 @@
    "CPC_cont": 2.844,
    "ENADE_cont": 2.376,
    "IDD": 3.813,
-   "vagas": 580
+   "vagas": null
   },
   {
    "cod_curso": "1160739",
@@ -8605,7 +9363,7 @@
    "CPC_cont": 3.087,
    "ENADE_cont": 2.153,
    "IDD": 3.151,
-   "vagas": 108
+   "vagas": null
   },
   {
    "cod_curso": "117638",
@@ -8622,7 +9380,7 @@
    "CPC_cont": 1.76,
    "ENADE_cont": 0.912,
    "IDD": 2.376,
-   "vagas": 100
+   "vagas": null
   },
   {
    "cod_curso": "1280544",
@@ -8639,7 +9397,7 @@
    "CPC_cont": 2.402,
    "ENADE_cont": 2.396,
    "IDD": 0.0,
-   "vagas": 80
+   "vagas": null
   },
   {
    "cod_curso": "117604",
@@ -8656,7 +9414,7 @@
    "CPC_cont": 1.72,
    "ENADE_cont": 0.285,
    "IDD": 1.55,
-   "vagas": 220
+   "vagas": null
   },
   {
    "cod_curso": "1299950",
@@ -8673,7 +9431,7 @@
    "CPC_cont": 2.363,
    "ENADE_cont": 1.375,
    "IDD": 2.101,
-   "vagas": 88
+   "vagas": null
   },
   {
    "cod_curso": "1305247",
@@ -8690,7 +9448,7 @@
    "CPC_cont": 1.727,
    "ENADE_cont": 0.811,
    "IDD": 0.861,
-   "vagas": 100
+   "vagas": null
   },
   {
    "cod_curso": "95747",
@@ -8707,7 +9465,7 @@
    "CPC_cont": 2.693,
    "ENADE_cont": 2.931,
    "IDD": 2.39,
-   "vagas": 140
+   "vagas": null
   },
   {
    "cod_curso": "1185473",
@@ -8724,7 +9482,7 @@
    "CPC_cont": 2.856,
    "ENADE_cont": 2.214,
    "IDD": 2.395,
-   "vagas": 154
+   "vagas": null
   },
   {
    "cod_curso": "88642",
@@ -8741,7 +9499,7 @@
    "CPC_cont": 3.594,
    "ENADE_cont": 3.924,
    "IDD": 3.544,
-   "vagas": 279
+   "vagas": null
   },
   {
    "cod_curso": "1190430",
@@ -8758,7 +9516,7 @@
    "CPC_cont": 3.955,
    "ENADE_cont": 3.151,
    "IDD": 3.317,
-   "vagas": 151
+   "vagas": null
   },
   {
    "cod_curso": "1322849",
@@ -8775,7 +9533,7 @@
    "CPC_cont": 3.087,
    "ENADE_cont": 2.482,
    "IDD": 3.365,
-   "vagas": 110
+   "vagas": null
   },
   {
    "cod_curso": "1139033",
@@ -8792,7 +9550,7 @@
    "CPC_cont": 2.458,
    "ENADE_cont": 2.146,
    "IDD": 1.993,
-   "vagas": 840
+   "vagas": null
   },
   {
    "cod_curso": "117490",
@@ -8809,7 +9567,7 @@
    "CPC_cont": 2.299,
    "ENADE_cont": 1.516,
    "IDD": 2.381,
-   "vagas": 250
+   "vagas": null
   },
   {
    "cod_curso": "123389",
@@ -8826,7 +9584,7 @@
    "CPC_cont": 3.519,
    "ENADE_cont": 2.917,
    "IDD": 3.86,
-   "vagas": 81
+   "vagas": null
   },
   {
    "cod_curso": "98310",
@@ -8843,7 +9601,7 @@
    "CPC_cont": 0.88,
    "ENADE_cont": 0.514,
    "IDD": 0.768,
-   "vagas": 121
+   "vagas": null
   },
   {
    "cod_curso": "1078380",
@@ -8860,7 +9618,7 @@
    "CPC_cont": 2.655,
    "ENADE_cont": 1.441,
    "IDD": 2.771,
-   "vagas": 105
+   "vagas": null
   },
   {
    "cod_curso": "1164796",
@@ -8877,7 +9635,7 @@
    "CPC_cont": 1.986,
    "ENADE_cont": 2.164,
    "IDD": 2.678,
-   "vagas": 130
+   "vagas": null
   },
   {
    "cod_curso": "1386558",
@@ -8894,7 +9652,7 @@
    "CPC_cont": 2.1,
    "ENADE_cont": 2.138,
    "IDD": 2.104,
-   "vagas": 80
+   "vagas": null
   },
   {
    "cod_curso": "1172553",
@@ -8911,7 +9669,7 @@
    "CPC_cont": 3.898,
    "ENADE_cont": 2.844,
    "IDD": 4.061,
-   "vagas": 130
+   "vagas": null
   },
   {
    "cod_curso": "63412",
@@ -8928,7 +9686,7 @@
    "CPC_cont": 2.861,
    "ENADE_cont": 2.266,
    "IDD": 3.441,
-   "vagas": 81
+   "vagas": null
   },
   {
    "cod_curso": "90481",
@@ -8945,7 +9703,7 @@
    "CPC_cont": 2.861,
    "ENADE_cont": 2.492,
    "IDD": 2.665,
-   "vagas": 40
+   "vagas": null
   },
   {
    "cod_curso": "83044",
@@ -8962,7 +9720,7 @@
    "CPC_cont": 1.789,
    "ENADE_cont": 2.31,
    "IDD": 2.142,
-   "vagas": 110
+   "vagas": null
   },
   {
    "cod_curso": "1284885",
@@ -8979,7 +9737,7 @@
    "CPC_cont": 2.675,
    "ENADE_cont": 1.419,
    "IDD": 2.298,
-   "vagas": 275
+   "vagas": null
   },
   {
    "cod_curso": "110360",
@@ -8996,7 +9754,7 @@
    "CPC_cont": 2.279,
    "ENADE_cont": 1.845,
    "IDD": 1.836,
-   "vagas": 1100
+   "vagas": null
   },
   {
    "cod_curso": "104063",
@@ -9013,7 +9771,7 @@
    "CPC_cont": 1.403,
    "ENADE_cont": 0.633,
    "IDD": 1.833,
-   "vagas": 337
+   "vagas": null
   },
   {
    "cod_curso": "81518",
@@ -9030,7 +9788,7 @@
    "CPC_cont": 3.242,
    "ENADE_cont": 2.383,
    "IDD": 2.937,
-   "vagas": 141
+   "vagas": null
   },
   {
    "cod_curso": "99652",
@@ -9047,7 +9805,7 @@
    "CPC_cont": 3.227,
    "ENADE_cont": 1.325,
    "IDD": 2.544,
-   "vagas": 359
+   "vagas": null
   },
   {
    "cod_curso": "1086436",
@@ -9064,7 +9822,7 @@
    "CPC_cont": 3.059,
    "ENADE_cont": 1.912,
    "IDD": 3.353,
-   "vagas": 104
+   "vagas": null
   },
   {
    "cod_curso": "88640",
@@ -9081,7 +9839,7 @@
    "CPC_cont": 2.461,
    "ENADE_cont": 1.879,
    "IDD": 2.318,
-   "vagas": 100
+   "vagas": null
   },
   {
    "cod_curso": "85694",
@@ -9098,7 +9856,7 @@
    "CPC_cont": 2.848,
    "ENADE_cont": 2.395,
    "IDD": 3.009,
-   "vagas": 170
+   "vagas": null
   },
   {
    "cod_curso": "2500096",
@@ -9115,7 +9873,7 @@
    "CPC_cont": 3.113,
    "ENADE_cont": 3.348,
    "IDD": 2.516,
-   "vagas": 289
+   "vagas": null
   },
   {
    "cod_curso": "1365207",
@@ -9132,7 +9890,7 @@
    "CPC_cont": 1.59,
    "ENADE_cont": 0.226,
    "IDD": 1.196,
-   "vagas": 90
+   "vagas": null
   },
   {
    "cod_curso": "1283943",
@@ -9149,7 +9907,7 @@
    "CPC_cont": 2.643,
    "ENADE_cont": 1.509,
    "IDD": 1.624,
-   "vagas": 244
+   "vagas": null
   },
   {
    "cod_curso": "99604",
@@ -9166,7 +9924,7 @@
    "CPC_cont": 2.718,
    "ENADE_cont": 1.771,
    "IDD": 1.755,
-   "vagas": 206
+   "vagas": null
   },
   {
    "cod_curso": "1279511",
@@ -9183,7 +9941,7 @@
    "CPC_cont": 2.796,
    "ENADE_cont": 2.162,
    "IDD": 2.692,
-   "vagas": 148
+   "vagas": null
   },
   {
    "cod_curso": "1385486",
@@ -9200,7 +9958,7 @@
    "CPC_cont": 2.144,
    "ENADE_cont": 1.751,
    "IDD": 0.0,
-   "vagas": 70
+   "vagas": null
   },
   {
    "cod_curso": "95795",
@@ -9217,7 +9975,7 @@
    "CPC_cont": 2.057,
    "ENADE_cont": 0.853,
    "IDD": 0.589,
-   "vagas": 219
+   "vagas": null
   },
   {
    "cod_curso": "1284315",
@@ -9251,7 +10009,7 @@
    "CPC_cont": 1.455,
    "ENADE_cont": 0.837,
    "IDD": 2.437,
-   "vagas": 200
+   "vagas": null
   },
   {
    "cod_curso": "1303698",
@@ -9268,7 +10026,7 @@
    "CPC_cont": 2.624,
    "ENADE_cont": 1.864,
    "IDD": 1.977,
-   "vagas": 168
+   "vagas": null
   },
   {
    "cod_curso": "1321977",
@@ -9285,7 +10043,7 @@
    "CPC_cont": 1.295,
    "ENADE_cont": 1.467,
    "IDD": 1.795,
-   "vagas": 120
+   "vagas": null
   },
   {
    "cod_curso": "90665",
@@ -9319,7 +10077,7 @@
    "CPC_cont": 2.197,
    "ENADE_cont": 0.184,
    "IDD": 1.042,
-   "vagas": 123
+   "vagas": null
   },
   {
    "cod_curso": "98065",
@@ -9336,7 +10094,7 @@
    "CPC_cont": 3.331,
    "ENADE_cont": 2.221,
    "IDD": 2.718,
-   "vagas": 133
+   "vagas": null
   },
   {
    "cod_curso": "87826",
@@ -9353,7 +10111,7 @@
    "CPC_cont": 3.226,
    "ENADE_cont": 1.943,
    "IDD": 3.094,
-   "vagas": 393
+   "vagas": null
   },
   {
    "cod_curso": "5000990",
@@ -9370,7 +10128,7 @@
    "CPC_cont": 2.115,
    "ENADE_cont": 1.431,
    "IDD": 1.231,
-   "vagas": 117
+   "vagas": null
   },
   {
    "cod_curso": "1321854",
@@ -9387,7 +10145,7 @@
    "CPC_cont": 2.298,
    "ENADE_cont": 0.678,
    "IDD": 1.81,
-   "vagas": 100
+   "vagas": null
   },
   {
    "cod_curso": "1332212",
@@ -9404,7 +10162,7 @@
    "CPC_cont": 2.476,
    "ENADE_cont": 1.825,
    "IDD": 1.866,
-   "vagas": 290
+   "vagas": null
   },
   {
    "cod_curso": "1284201",
@@ -9421,7 +10179,7 @@
    "CPC_cont": 3.232,
    "ENADE_cont": 3.008,
    "IDD": 3.444,
-   "vagas": 130
+   "vagas": null
   },
   {
    "cod_curso": "75676",
@@ -9438,7 +10196,7 @@
    "CPC_cont": 2.494,
    "ENADE_cont": 2.387,
    "IDD": 3.356,
-   "vagas": 100
+   "vagas": null
   },
   {
    "cod_curso": "1285155",
@@ -9455,7 +10213,7 @@
    "CPC_cont": 2.368,
    "ENADE_cont": 1.745,
    "IDD": 1.983,
-   "vagas": 135
+   "vagas": null
   },
   {
    "cod_curso": "1285490",
@@ -9472,7 +10230,7 @@
    "CPC_cont": 2.608,
    "ENADE_cont": 2.075,
    "IDD": 2.636,
-   "vagas": 195
+   "vagas": null
   },
   {
    "cod_curso": "1057369",
@@ -9489,7 +10247,7 @@
    "CPC_cont": 2.481,
    "ENADE_cont": 1.818,
    "IDD": 2.7,
-   "vagas": 370
+   "vagas": null
   },
   {
    "cod_curso": "1285021",
@@ -9506,7 +10264,7 @@
    "CPC_cont": 2.366,
    "ENADE_cont": 1.904,
    "IDD": 1.962,
-   "vagas": 172
+   "vagas": null
   },
   {
    "cod_curso": "1300030",
@@ -9523,7 +10281,7 @@
    "CPC_cont": 0.887,
    "ENADE_cont": 0.662,
    "IDD": 0.165,
-   "vagas": 440
+   "vagas": null
   },
   {
    "cod_curso": "1108087",
@@ -9540,7 +10298,7 @@
    "CPC_cont": 3.56,
    "ENADE_cont": 3.91,
    "IDD": 3.065,
-   "vagas": 115
+   "vagas": null
   },
   {
    "cod_curso": "5000006",
@@ -9557,7 +10315,7 @@
    "CPC_cont": 1.538,
    "ENADE_cont": 0.686,
    "IDD": 0.079,
-   "vagas": 280
+   "vagas": null
   },
   {
    "cod_curso": "1322789",
@@ -9574,7 +10332,7 @@
    "CPC_cont": 2.633,
    "ENADE_cont": 2.706,
    "IDD": 2.814,
-   "vagas": 143
+   "vagas": null
   },
   {
    "cod_curso": "1303398",
@@ -9591,7 +10349,7 @@
    "CPC_cont": 3.341,
    "ENADE_cont": 2.081,
    "IDD": 2.743,
-   "vagas": 156
+   "vagas": null
   },
   {
    "cod_curso": "1285224",
@@ -9608,7 +10366,7 @@
    "CPC_cont": 3.182,
    "ENADE_cont": 2.382,
    "IDD": 3.275,
-   "vagas": 203
+   "vagas": null
   },
   {
    "cod_curso": "1284935",
@@ -9625,7 +10383,7 @@
    "CPC_cont": 2.057,
    "ENADE_cont": 0.24,
    "IDD": 1.671,
-   "vagas": 396
+   "vagas": null
   },
   {
    "cod_curso": "1280291",
@@ -9642,7 +10400,7 @@
    "CPC_cont": 1.755,
    "ENADE_cont": 0.637,
    "IDD": 0.702,
-   "vagas": 90
+   "vagas": null
   },
   {
    "cod_curso": "121036",
@@ -9659,7 +10417,7 @@
    "CPC_cont": 2.205,
    "ENADE_cont": 1.759,
    "IDD": 2.845,
-   "vagas": 100
+   "vagas": null
   },
   {
    "cod_curso": "96094",
@@ -9676,7 +10434,7 @@
    "CPC_cont": 2.478,
    "ENADE_cont": 2.285,
    "IDD": 3.058,
-   "vagas": 240
+   "vagas": null
   },
   {
    "cod_curso": "1285133",
@@ -9693,7 +10451,7 @@
    "CPC_cont": 2.134,
    "ENADE_cont": 1.618,
    "IDD": 2.512,
-   "vagas": 147
+   "vagas": null
   },
   {
    "cod_curso": "1304789",
@@ -9710,7 +10468,7 @@
    "CPC_cont": 2.489,
    "ENADE_cont": 2.161,
    "IDD": 3.49,
-   "vagas": 250
+   "vagas": null
   },
   {
    "cod_curso": "1049833",
@@ -9727,7 +10485,7 @@
    "CPC_cont": 2.468,
    "ENADE_cont": 1.828,
    "IDD": 1.925,
-   "vagas": 160
+   "vagas": null
   },
   {
    "cod_curso": "1330334",
@@ -9744,7 +10502,7 @@
    "CPC_cont": 2.575,
    "ENADE_cont": 1.026,
    "IDD": 2.578,
-   "vagas": 236
+   "vagas": null
   },
   {
    "cod_curso": "1405178",
@@ -9761,7 +10519,7 @@
    "CPC_cont": 3.238,
    "ENADE_cont": 1.942,
    "IDD": 3.147,
-   "vagas": 210
+   "vagas": null
   },
   {
    "cod_curso": "5000982",
@@ -9778,7 +10536,7 @@
    "CPC_cont": 2.338,
    "ENADE_cont": 2.035,
    "IDD": 2.623,
-   "vagas": 282
+   "vagas": null
   },
   {
    "cod_curso": "104528",
@@ -9795,7 +10553,7 @@
    "CPC_cont": 2.35,
    "ENADE_cont": 1.177,
    "IDD": 1.569,
-   "vagas": 145
+   "vagas": null
   },
   {
    "cod_curso": "74426",
@@ -9812,7 +10570,7 @@
    "CPC_cont": 3.086,
    "ENADE_cont": 2.603,
    "IDD": 3.186,
-   "vagas": 120
+   "vagas": null
   },
   {
    "cod_curso": "1300291",
@@ -9829,7 +10587,7 @@
    "CPC_cont": 1.577,
    "ENADE_cont": 0.38,
    "IDD": 1.781,
-   "vagas": 95
+   "vagas": null
   },
   {
    "cod_curso": "1045443",
@@ -9846,7 +10604,7 @@
    "CPC_cont": 2.443,
    "ENADE_cont": 2.396,
    "IDD": 2.071,
-   "vagas": 235
+   "vagas": null
   },
   {
    "cod_curso": "1304777",
@@ -9863,7 +10621,7 @@
    "CPC_cont": 1.919,
    "ENADE_cont": 0.67,
    "IDD": 2.269,
-   "vagas": 200
+   "vagas": null
   },
   {
    "cod_curso": "81046",
@@ -9880,7 +10638,7 @@
    "CPC_cont": 2.612,
    "ENADE_cont": 1.961,
    "IDD": 2.594,
-   "vagas": 722
+   "vagas": null
   },
   {
    "cod_curso": "1332629",
@@ -9897,7 +10655,7 @@
    "CPC_cont": 3.234,
    "ENADE_cont": 3.161,
    "IDD": 3.493,
-   "vagas": 384
+   "vagas": null
   },
   {
    "cod_curso": "102032",
@@ -9914,7 +10672,7 @@
    "CPC_cont": 2.53,
    "ENADE_cont": 0.927,
    "IDD": 2.123,
-   "vagas": 117
+   "vagas": null
   },
   {
    "cod_curso": "80082",
@@ -9931,7 +10689,7 @@
    "CPC_cont": 2.47,
    "ENADE_cont": 0.817,
    "IDD": 2.044,
-   "vagas": 146
+   "vagas": null
   },
   {
    "cod_curso": "110366",
@@ -9948,7 +10706,7 @@
    "CPC_cont": 2.724,
    "ENADE_cont": 2.592,
    "IDD": 3.086,
-   "vagas": 115
+   "vagas": null
   },
   {
    "cod_curso": "117488",
@@ -9965,7 +10723,7 @@
    "CPC_cont": 1.792,
    "ENADE_cont": 1.346,
    "IDD": 2.139,
-   "vagas": 1040
+   "vagas": null
   },
   {
    "cod_curso": "1279804",
@@ -9982,7 +10740,7 @@
    "CPC_cont": 2.961,
    "ENADE_cont": 2.563,
    "IDD": 3.37,
-   "vagas": 180
+   "vagas": null
   },
   {
    "cod_curso": "1303435",
@@ -9999,7 +10757,7 @@
    "CPC_cont": 1.9,
    "ENADE_cont": 0.816,
    "IDD": 1.259,
-   "vagas": 119
+   "vagas": null
   },
   {
    "cod_curso": "1332782",
@@ -10016,7 +10774,7 @@
    "CPC_cont": 2.365,
    "ENADE_cont": 2.304,
    "IDD": 2.675,
-   "vagas": 30
+   "vagas": null
   },
   {
    "cod_curso": "1285242",
@@ -10033,7 +10791,7 @@
    "CPC_cont": 2.094,
    "ENADE_cont": 1.985,
    "IDD": 2.96,
-   "vagas": 180
+   "vagas": null
   },
   {
    "cod_curso": "95745",
@@ -10050,7 +10808,7 @@
    "CPC_cont": 2.581,
    "ENADE_cont": 1.847,
    "IDD": 2.396,
-   "vagas": 326
+   "vagas": null
   },
   {
    "cod_curso": "1192190",
@@ -10067,7 +10825,7 @@
    "CPC_cont": 2.141,
    "ENADE_cont": 1.44,
    "IDD": 2.176,
-   "vagas": 124
+   "vagas": null
   },
   {
    "cod_curso": "5000296",
@@ -10084,7 +10842,7 @@
    "CPC_cont": 3.247,
    "ENADE_cont": 2.324,
    "IDD": 3.238,
-   "vagas": 144
+   "vagas": null
   },
   {
    "cod_curso": "17999",
@@ -10101,7 +10859,7 @@
    "CPC_cont": 2.824,
    "ENADE_cont": 2.091,
    "IDD": 3.376,
-   "vagas": 122
+   "vagas": null
   },
   {
    "cod_curso": "1405036",
@@ -10118,7 +10876,7 @@
    "CPC_cont": null,
    "ENADE_cont": 0.0,
    "IDD": 0.0,
-   "vagas": 320
+   "vagas": null
   },
   {
    "cod_curso": "1321852",
@@ -10135,7 +10893,7 @@
    "CPC_cont": 1.681,
    "ENADE_cont": 0.992,
    "IDD": 1.064,
-   "vagas": 30
+   "vagas": null
   },
   {
    "cod_curso": "1303777",
@@ -10152,7 +10910,7 @@
    "CPC_cont": 3.881,
    "ENADE_cont": 2.764,
    "IDD": 3.365,
-   "vagas": 162
+   "vagas": null
   },
   {
    "cod_curso": "95405",
@@ -10169,7 +10927,7 @@
    "CPC_cont": 1.119,
    "ENADE_cont": 0.967,
    "IDD": 1.642,
-   "vagas": 749
+   "vagas": null
   },
   {
    "cod_curso": "99606",
@@ -10186,7 +10944,7 @@
    "CPC_cont": 3.667,
    "ENADE_cont": 2.687,
    "IDD": 2.901,
-   "vagas": 120
+   "vagas": null
   },
   {
    "cod_curso": "1305028",
@@ -10203,7 +10961,7 @@
    "CPC_cont": 1.931,
    "ENADE_cont": 1.456,
    "IDD": 2.307,
-   "vagas": 154
+   "vagas": null
   },
   {
    "cod_curso": "1070620",
@@ -10220,7 +10978,7 @@
    "CPC_cont": 2.089,
    "ENADE_cont": 1.57,
    "IDD": 2.345,
-   "vagas": 167
+   "vagas": null
   },
   {
    "cod_curso": "1175062",
@@ -10237,7 +10995,7 @@
    "CPC_cont": 2.46,
    "ENADE_cont": 1.835,
    "IDD": 2.179,
-   "vagas": 42
+   "vagas": null
   },
   {
    "cod_curso": "1159062",
@@ -10254,7 +11012,7 @@
    "CPC_cont": 2.473,
    "ENADE_cont": 1.665,
    "IDD": 1.985,
-   "vagas": 70
+   "vagas": null
   },
   {
    "cod_curso": "1367045",
@@ -10271,7 +11029,7 @@
    "CPC_cont": 2.632,
    "ENADE_cont": 2.606,
    "IDD": 2.37,
-   "vagas": 60
+   "vagas": null
   },
   {
    "cod_curso": "92873",
@@ -10288,7 +11046,7 @@
    "CPC_cont": 3.406,
    "ENADE_cont": 3.216,
    "IDD": 3.843,
-   "vagas": 174
+   "vagas": null
   },
   {
    "cod_curso": "73105",
@@ -10305,7 +11063,7 @@
    "CPC_cont": 3.451,
    "ENADE_cont": 3.08,
    "IDD": 3.692,
-   "vagas": 145
+   "vagas": null
   },
   {
    "cod_curso": "1332460",
@@ -10322,7 +11080,7 @@
    "CPC_cont": 3.687,
    "ENADE_cont": 3.384,
    "IDD": 3.905,
-   "vagas": 325
+   "vagas": null
   },
   {
    "cod_curso": "1284451",
@@ -10339,7 +11097,7 @@
    "CPC_cont": 1.965,
    "ENADE_cont": 2.039,
    "IDD": 3.278,
-   "vagas": 58
+   "vagas": null
   },
   {
    "cod_curso": "14826",
@@ -10373,7 +11131,7 @@
    "CPC_cont": 3.175,
    "ENADE_cont": 2.03,
    "IDD": 3.033,
-   "vagas": 101
+   "vagas": null
   },
   {
    "cod_curso": "1364799",
@@ -10390,7 +11148,7 @@
    "CPC_cont": 2.706,
    "ENADE_cont": 1.569,
    "IDD": 2.709,
-   "vagas": 0
+   "vagas": null
   },
   {
    "cod_curso": "5000002",
@@ -10407,7 +11165,7 @@
    "CPC_cont": 3.814,
    "ENADE_cont": 2.848,
    "IDD": 3.741,
-   "vagas": 391
+   "vagas": null
   },
   {
    "cod_curso": "87824",
@@ -10424,7 +11182,7 @@
    "CPC_cont": 2.949,
    "ENADE_cont": 1.344,
    "IDD": 2.801,
-   "vagas": 136
+   "vagas": null
   },
   {
    "cod_curso": "1405422",
@@ -10441,7 +11199,7 @@
    "CPC_cont": 2.889,
    "ENADE_cont": 2.537,
    "IDD": 2.72,
-   "vagas": 64
+   "vagas": null
   },
   {
    "cod_curso": "1077039",
@@ -10458,7 +11216,7 @@
    "CPC_cont": 2.98,
    "ENADE_cont": 2.741,
    "IDD": 3.437,
-   "vagas": 85
+   "vagas": null
   },
   {
    "cod_curso": "96857",
@@ -10475,7 +11233,7 @@
    "CPC_cont": 2.99,
    "ENADE_cont": 2.064,
    "IDD": 2.484,
-   "vagas": 131
+   "vagas": null
   },
   {
    "cod_curso": "1283955",
@@ -10492,7 +11250,7 @@
    "CPC_cont": 1.972,
    "ENADE_cont": 0.676,
    "IDD": 1.104,
-   "vagas": 218
+   "vagas": null
   },
   {
    "cod_curso": "1059335",
@@ -10509,7 +11267,7 @@
    "CPC_cont": 2.395,
    "ENADE_cont": 1.365,
    "IDD": 1.498,
-   "vagas": 100
+   "vagas": null
   },
   {
    "cod_curso": "1070648",
@@ -10526,7 +11284,7 @@
    "CPC_cont": 2.279,
    "ENADE_cont": 2.359,
    "IDD": 1.288,
-   "vagas": 150
+   "vagas": null
   },
   {
    "cod_curso": "1280460",
@@ -10543,7 +11301,7 @@
    "CPC_cont": 1.428,
    "ENADE_cont": 1.051,
    "IDD": 2.026,
-   "vagas": 85
+   "vagas": null
   },
   {
    "cod_curso": "1322467",
@@ -10560,7 +11318,7 @@
    "CPC_cont": 3.467,
    "ENADE_cont": 3.048,
    "IDD": 3.71,
-   "vagas": 145
+   "vagas": null
   },
   {
    "cod_curso": "98153",
@@ -10594,7 +11352,7 @@
    "CPC_cont": 2.614,
    "ENADE_cont": 2.17,
    "IDD": 2.201,
-   "vagas": 169
+   "vagas": null
   },
   {
    "cod_curso": "99623",
@@ -10611,7 +11369,7 @@
    "CPC_cont": 3.499,
    "ENADE_cont": 2.429,
    "IDD": 3.653,
-   "vagas": 270
+   "vagas": null
   },
   {
    "cod_curso": "1047527",
@@ -10628,7 +11386,7 @@
    "CPC_cont": 3.179,
    "ENADE_cont": 2.135,
    "IDD": 2.754,
-   "vagas": 358
+   "vagas": null
   },
   {
    "cod_curso": "53628",
@@ -10645,7 +11403,7 @@
    "CPC_cont": 3.382,
    "ENADE_cont": 1.696,
    "IDD": 2.285,
-   "vagas": 160
+   "vagas": null
   },
   {
    "cod_curso": "1300503",
@@ -10662,7 +11420,7 @@
    "CPC_cont": 3.625,
    "ENADE_cont": 3.653,
    "IDD": 2.97,
-   "vagas": 54
+   "vagas": null
   },
   {
    "cod_curso": "1107632",
@@ -10679,7 +11437,7 @@
    "CPC_cont": 2.526,
    "ENADE_cont": 1.817,
    "IDD": 2.067,
-   "vagas": 269
+   "vagas": null
   },
   {
    "cod_curso": "1101258",
@@ -10696,7 +11454,7 @@
    "CPC_cont": 3.114,
    "ENADE_cont": 2.105,
    "IDD": 3.284,
-   "vagas": 150
+   "vagas": null
   },
   {
    "cod_curso": "99794",
@@ -10713,7 +11471,7 @@
    "CPC_cont": 2.118,
    "ENADE_cont": 1.088,
    "IDD": 1.295,
-   "vagas": 40
+   "vagas": null
   },
   {
    "cod_curso": "1300276",
@@ -10730,7 +11488,7 @@
    "CPC_cont": 2.762,
    "ENADE_cont": 1.76,
    "IDD": 2.141,
-   "vagas": 345
+   "vagas": null
   },
   {
    "cod_curso": "1330346",
@@ -10747,7 +11505,7 @@
    "CPC_cont": 1.819,
    "ENADE_cont": 1.303,
    "IDD": 1.326,
-   "vagas": 315
+   "vagas": null
   },
   {
    "cod_curso": "1047531",
@@ -10764,7 +11522,7 @@
    "CPC_cont": 2.873,
    "ENADE_cont": 2.055,
    "IDD": 2.914,
-   "vagas": 804
+   "vagas": null
   },
   {
    "cod_curso": "1179179",
@@ -10781,7 +11539,7 @@
    "CPC_cont": 2.489,
    "ENADE_cont": 2.244,
    "IDD": 3.331,
-   "vagas": 120
+   "vagas": null
   },
   {
    "cod_curso": "1303554",
@@ -10798,7 +11556,7 @@
    "CPC_cont": 2.585,
    "ENADE_cont": 1.693,
    "IDD": 2.37,
-   "vagas": 113
+   "vagas": null
   },
   {
    "cod_curso": "93413",
@@ -10815,7 +11573,7 @@
    "CPC_cont": 2.402,
    "ENADE_cont": 1.739,
    "IDD": 2.451,
-   "vagas": 100
+   "vagas": null
   },
   {
    "cod_curso": "58274",
@@ -10832,7 +11590,7 @@
    "CPC_cont": 2.128,
    "ENADE_cont": 1.492,
    "IDD": 1.876,
-   "vagas": 315
+   "vagas": null
   },
   {
    "cod_curso": "85588",
@@ -10849,7 +11607,7 @@
    "CPC_cont": 3.377,
    "ENADE_cont": 3.659,
    "IDD": 2.865,
-   "vagas": 80
+   "vagas": null
   },
   {
    "cod_curso": "110300",
@@ -10866,7 +11624,7 @@
    "CPC_cont": 2.747,
    "ENADE_cont": 1.901,
    "IDD": 1.781,
-   "vagas": 0
+   "vagas": null
   },
   {
    "cod_curso": "1283945",
@@ -10883,7 +11641,7 @@
    "CPC_cont": 2.707,
    "ENADE_cont": 2.207,
    "IDD": 2.265,
-   "vagas": 112
+   "vagas": null
   },
   {
    "cod_curso": "33549",
@@ -10900,7 +11658,7 @@
    "CPC_cont": 2.905,
    "ENADE_cont": 2.444,
    "IDD": 2.945,
-   "vagas": 691
+   "vagas": null
   },
   {
    "cod_curso": "101320",
@@ -10917,7 +11675,7 @@
    "CPC_cont": 3.301,
    "ENADE_cont": 2.498,
    "IDD": 3.163,
-   "vagas": 101
+   "vagas": null
   },
   {
    "cod_curso": "1366554",
@@ -10934,7 +11692,7 @@
    "CPC_cont": 2.076,
    "ENADE_cont": 0.394,
    "IDD": 1.35,
-   "vagas": 83
+   "vagas": null
   },
   {
    "cod_curso": "1353116",
@@ -10951,7 +11709,7 @@
    "CPC_cont": 2.7,
    "ENADE_cont": 2.7,
    "IDD": 0.0,
-   "vagas": 131
+   "vagas": null
   },
   {
    "cod_curso": "1387304",
@@ -10968,7 +11726,7 @@
    "CPC_cont": 2.122,
    "ENADE_cont": 1.021,
    "IDD": 1.98,
-   "vagas": 67
+   "vagas": null
   },
   {
    "cod_curso": "1280521",
@@ -10985,7 +11743,7 @@
    "CPC_cont": 2.73,
    "ENADE_cont": 2.107,
    "IDD": 2.228,
-   "vagas": 398
+   "vagas": null
   },
   {
    "cod_curso": "1283944",
@@ -11002,7 +11760,7 @@
    "CPC_cont": 2.917,
    "ENADE_cont": 1.748,
    "IDD": 2.742,
-   "vagas": 150
+   "vagas": null
   },
   {
    "cod_curso": "1283948",
@@ -11019,7 +11777,7 @@
    "CPC_cont": 2.645,
    "ENADE_cont": 1.532,
    "IDD": 2.099,
-   "vagas": 284
+   "vagas": null
   },
   {
    "cod_curso": "84317",
@@ -11036,7 +11794,7 @@
    "CPC_cont": 1.884,
    "ENADE_cont": 1.462,
    "IDD": 2.019,
-   "vagas": 50
+   "vagas": null
   },
   {
    "cod_curso": "1280496",
@@ -11053,7 +11811,7 @@
    "CPC_cont": 2.992,
    "ENADE_cont": 1.65,
    "IDD": 2.542,
-   "vagas": 326
+   "vagas": null
   },
   {
    "cod_curso": "1117245",
@@ -11070,7 +11828,7 @@
    "CPC_cont": 2.219,
    "ENADE_cont": 1.168,
    "IDD": 2.898,
-   "vagas": 170
+   "vagas": null
   },
   {
    "cod_curso": "90635",
@@ -11087,7 +11845,7 @@
    "CPC_cont": 1.879,
    "ENADE_cont": 1.101,
    "IDD": 1.548,
-   "vagas": 106
+   "vagas": null
   },
   {
    "cod_curso": "59561",
@@ -11104,7 +11862,7 @@
    "CPC_cont": 2.927,
    "ENADE_cont": 2.946,
    "IDD": 3.565,
-   "vagas": 245
+   "vagas": null
   },
   {
    "cod_curso": "1364541",
@@ -11121,7 +11879,7 @@
    "CPC_cont": 2.605,
    "ENADE_cont": 0.636,
    "IDD": 2.272,
-   "vagas": 129
+   "vagas": null
   },
   {
    "cod_curso": "1353321",
@@ -11138,7 +11896,7 @@
    "CPC_cont": 2.339,
    "ENADE_cont": 1.757,
    "IDD": 2.638,
-   "vagas": 440
+   "vagas": null
   },
   {
    "cod_curso": "101112",
@@ -11155,7 +11913,7 @@
    "CPC_cont": 2.259,
    "ENADE_cont": 1.179,
    "IDD": 1.425,
-   "vagas": 283
+   "vagas": null
   },
   {
    "cod_curso": "1175729",
@@ -11172,7 +11930,7 @@
    "CPC_cont": 2.88,
    "ENADE_cont": 1.468,
    "IDD": 2.402,
-   "vagas": 287
+   "vagas": null
   },
   {
    "cod_curso": "1160248",
@@ -11189,7 +11947,7 @@
    "CPC_cont": 1.96,
    "ENADE_cont": 1.899,
    "IDD": 1.872,
-   "vagas": 76
+   "vagas": null
   },
   {
    "cod_curso": "1109838",
@@ -11206,7 +11964,7 @@
    "CPC_cont": 3.223,
    "ENADE_cont": 2.237,
    "IDD": 2.649,
-   "vagas": 300
+   "vagas": null
   },
   {
    "cod_curso": "1331143",
@@ -11223,7 +11981,7 @@
    "CPC_cont": 2.875,
    "ENADE_cont": 3.055,
    "IDD": 4.126,
-   "vagas": 100
+   "vagas": null
   },
   {
    "cod_curso": "1279597",
@@ -11240,7 +11998,7 @@
    "CPC_cont": 4.301,
    "ENADE_cont": 3.456,
    "IDD": 4.601,
-   "vagas": 135
+   "vagas": null
   },
   {
    "cod_curso": "1304427",
@@ -11257,7 +12015,7 @@
    "CPC_cont": 1.918,
    "ENADE_cont": 1.168,
    "IDD": 2.156,
-   "vagas": 74
+   "vagas": null
   },
   {
    "cod_curso": "100433",
@@ -11274,7 +12032,7 @@
    "CPC_cont": 4.506,
    "ENADE_cont": 4.432,
    "IDD": 4.721,
-   "vagas": 62
+   "vagas": null
   },
   {
    "cod_curso": "121403",
@@ -11291,7 +12049,7 @@
    "CPC_cont": 2.849,
    "ENADE_cont": 2.881,
    "IDD": 2.004,
-   "vagas": 80
+   "vagas": null
   },
   {
    "cod_curso": "109608",
@@ -11308,7 +12066,7 @@
    "CPC_cont": 3.104,
    "ENADE_cont": 2.149,
    "IDD": 3.09,
-   "vagas": 79
+   "vagas": null
   },
   {
    "cod_curso": "1117477",
@@ -11325,7 +12083,7 @@
    "CPC_cont": 4.096,
    "ENADE_cont": 3.092,
    "IDD": 4.18,
-   "vagas": 120
+   "vagas": null
   },
   {
    "cod_curso": "101900",
@@ -11342,7 +12100,7 @@
    "CPC_cont": 3.271,
    "ENADE_cont": 2.399,
    "IDD": 3.278,
-   "vagas": 351
+   "vagas": null
   },
   {
    "cod_curso": "122794",
@@ -11359,7 +12117,7 @@
    "CPC_cont": 3.088,
    "ENADE_cont": 2.37,
    "IDD": 3.05,
-   "vagas": 232
+   "vagas": null
   },
   {
    "cod_curso": "1330400",
@@ -11376,7 +12134,7 @@
    "CPC_cont": 2.835,
    "ENADE_cont": 2.03,
    "IDD": 2.511,
-   "vagas": 55
+   "vagas": null
   },
   {
    "cod_curso": "1188951",
@@ -11393,7 +12151,7 @@
    "CPC_cont": 2.396,
    "ENADE_cont": 2.286,
    "IDD": 2.502,
-   "vagas": 544
+   "vagas": null
   },
   {
    "cod_curso": "1322247",
@@ -11410,7 +12168,7 @@
    "CPC_cont": 2.198,
    "ENADE_cont": 2.257,
    "IDD": 2.827,
-   "vagas": 42
+   "vagas": null
   },
   {
    "cod_curso": "117508",
@@ -11427,7 +12185,7 @@
    "CPC_cont": 2.243,
    "ENADE_cont": 0.754,
    "IDD": 1.856,
-   "vagas": 102
+   "vagas": null
   },
   {
    "cod_curso": "1303502",
@@ -11444,7 +12202,7 @@
    "CPC_cont": 1.953,
    "ENADE_cont": 1.32,
    "IDD": 0.736,
-   "vagas": 108
+   "vagas": null
   },
   {
    "cod_curso": "1193545",
@@ -11461,7 +12219,7 @@
    "CPC_cont": 2.248,
    "ENADE_cont": 1.489,
    "IDD": 1.944,
-   "vagas": 70
+   "vagas": null
   },
   {
    "cod_curso": "1199185",
@@ -11478,7 +12236,7 @@
    "CPC_cont": 2.643,
    "ENADE_cont": 1.79,
    "IDD": 2.553,
-   "vagas": 70
+   "vagas": null
   },
   {
    "cod_curso": "1071309",
@@ -11495,7 +12253,7 @@
    "CPC_cont": 2.117,
    "ENADE_cont": 1.751,
    "IDD": 1.039,
-   "vagas": 338
+   "vagas": null
   },
   {
    "cod_curso": "1283951",
@@ -11512,7 +12270,7 @@
    "CPC_cont": 2.611,
    "ENADE_cont": 1.658,
    "IDD": 2.288,
-   "vagas": 525
+   "vagas": null
   },
   {
    "cod_curso": "1280494",
@@ -11529,7 +12287,7 @@
    "CPC_cont": 2.913,
    "ENADE_cont": 1.865,
    "IDD": 2.968,
-   "vagas": 219
+   "vagas": null
   },
   {
    "cod_curso": "1279496",
@@ -11546,7 +12304,7 @@
    "CPC_cont": 3.4,
    "ENADE_cont": 1.489,
    "IDD": 2.466,
-   "vagas": 300
+   "vagas": null
   },
   {
    "cod_curso": "1331377",
@@ -11563,7 +12321,7 @@
    "CPC_cont": 2.541,
    "ENADE_cont": 0.763,
    "IDD": 2.647,
-   "vagas": 401
+   "vagas": null
   },
   {
    "cod_curso": "1283686",
@@ -11580,7 +12338,7 @@
    "CPC_cont": 2.31,
    "ENADE_cont": 1.004,
    "IDD": 2.409,
-   "vagas": 130
+   "vagas": null
   },
   {
    "cod_curso": "1322579",
@@ -11597,7 +12355,7 @@
    "CPC_cont": 1.961,
    "ENADE_cont": 0.926,
    "IDD": 2.01,
-   "vagas": 150
+   "vagas": null
   },
   {
    "cod_curso": "1184379",
@@ -11614,7 +12372,7 @@
    "CPC_cont": 2.144,
    "ENADE_cont": 1.319,
    "IDD": 1.388,
-   "vagas": 139
+   "vagas": null
   },
   {
    "cod_curso": "1284668",
@@ -11631,7 +12389,7 @@
    "CPC_cont": 1.637,
    "ENADE_cont": 1.026,
    "IDD": 1.408,
-   "vagas": 180
+   "vagas": null
   },
   {
    "cod_curso": "98045",
@@ -11648,7 +12406,7 @@
    "CPC_cont": 2.38,
    "ENADE_cont": 1.419,
    "IDD": 1.798,
-   "vagas": 302
+   "vagas": null
   },
   {
    "cod_curso": "1303464",
@@ -11665,7 +12423,7 @@
    "CPC_cont": 2.803,
    "ENADE_cont": 1.638,
    "IDD": 2.175,
-   "vagas": 210
+   "vagas": null
   },
   {
    "cod_curso": "1284322",
@@ -11682,7 +12440,7 @@
    "CPC_cont": 2.518,
    "ENADE_cont": 1.362,
    "IDD": 2.579,
-   "vagas": 609
+   "vagas": null
   },
   {
    "cod_curso": "1330429",
@@ -11699,7 +12457,7 @@
    "CPC_cont": 2.975,
    "ENADE_cont": 2.222,
    "IDD": 3.099,
-   "vagas": 201
+   "vagas": null
   },
   {
    "cod_curso": "1322095",
@@ -11716,7 +12474,7 @@
    "CPC_cont": 3.291,
    "ENADE_cont": 2.58,
    "IDD": 3.292,
-   "vagas": 253
+   "vagas": null
   },
   {
    "cod_curso": "1353994",
@@ -11733,7 +12491,7 @@
    "CPC_cont": 0.665,
    "ENADE_cont": 0.223,
    "IDD": 0.45,
-   "vagas": 160
+   "vagas": null
   },
   {
    "cod_curso": "123379",
@@ -11750,7 +12508,7 @@
    "CPC_cont": 2.795,
    "ENADE_cont": 1.916,
    "IDD": 2.081,
-   "vagas": 88
+   "vagas": null
   },
   {
    "cod_curso": "123363",
@@ -11767,7 +12525,7 @@
    "CPC_cont": 2.578,
    "ENADE_cont": 1.384,
    "IDD": 2.611,
-   "vagas": 284
+   "vagas": null
   },
   {
    "cod_curso": "5000750",
@@ -11784,7 +12542,7 @@
    "CPC_cont": 1.966,
    "ENADE_cont": 2.007,
    "IDD": 2.865,
-   "vagas": 75
+   "vagas": null
   },
   {
    "cod_curso": "1305061",
@@ -11801,7 +12559,7 @@
    "CPC_cont": 2.062,
    "ENADE_cont": 1.681,
    "IDD": 2.364,
-   "vagas": 400
+   "vagas": null
   },
   {
    "cod_curso": "1350396",
@@ -11818,7 +12576,7 @@
    "CPC_cont": 2.694,
    "ENADE_cont": 0.872,
    "IDD": 2.15,
-   "vagas": 49
+   "vagas": null
   },
   {
    "cod_curso": "1279650",
@@ -11835,7 +12593,7 @@
    "CPC_cont": 3.361,
    "ENADE_cont": 2.644,
    "IDD": 3.262,
-   "vagas": 245
+   "vagas": null
   },
   {
    "cod_curso": "53574",
@@ -11852,7 +12610,7 @@
    "CPC_cont": 3.526,
    "ENADE_cont": 2.766,
    "IDD": 3.858,
-   "vagas": 196
+   "vagas": null
   },
   {
    "cod_curso": "1283957",
@@ -11869,7 +12627,7 @@
    "CPC_cont": 1.411,
    "ENADE_cont": 0.261,
    "IDD": 0.006,
-   "vagas": 142
+   "vagas": null
   },
   {
    "cod_curso": "91993",
@@ -11886,7 +12644,7 @@
    "CPC_cont": 2.987,
    "ENADE_cont": 1.301,
    "IDD": 2.739,
-   "vagas": 91
+   "vagas": null
   },
   {
    "cod_curso": "99513",
@@ -11903,7 +12661,7 @@
    "CPC_cont": 2.358,
    "ENADE_cont": 1.647,
    "IDD": 1.913,
-   "vagas": 160
+   "vagas": null
   },
   {
    "cod_curso": "6732",
@@ -11920,7 +12678,7 @@
    "CPC_cont": 3.239,
    "ENADE_cont": 3.459,
    "IDD": 4.367,
-   "vagas": 115
+   "vagas": null
   },
   {
    "cod_curso": "1331736",
@@ -11937,7 +12695,7 @@
    "CPC_cont": 2.635,
    "ENADE_cont": 1.763,
    "IDD": 3.056,
-   "vagas": 70
+   "vagas": null
   },
   {
    "cod_curso": "96849",
@@ -11954,7 +12712,7 @@
    "CPC_cont": 2.935,
    "ENADE_cont": 2.546,
    "IDD": 2.295,
-   "vagas": 72
+   "vagas": null
   },
   {
    "cod_curso": "1283876",
@@ -11971,7 +12729,7 @@
    "CPC_cont": 3.715,
    "ENADE_cont": 2.455,
    "IDD": 3.542,
-   "vagas": 728
+   "vagas": null
   },
   {
    "cod_curso": "117302",
@@ -11988,7 +12746,7 @@
    "CPC_cont": 2.341,
    "ENADE_cont": 1.198,
    "IDD": 1.218,
-   "vagas": 162
+   "vagas": null
   },
   {
    "cod_curso": "1283115",
@@ -12005,7 +12763,7 @@
    "CPC_cont": 2.853,
    "ENADE_cont": 1.991,
    "IDD": 3.391,
-   "vagas": 60
+   "vagas": null
   },
   {
    "cod_curso": "108140",
@@ -12022,7 +12780,7 @@
    "CPC_cont": 2.535,
    "ENADE_cont": 1.544,
    "IDD": 1.618,
-   "vagas": 142
+   "vagas": null
   },
   {
    "cod_curso": "81040",
@@ -12039,7 +12797,7 @@
    "CPC_cont": 2.789,
    "ENADE_cont": 1.361,
    "IDD": 2.276,
-   "vagas": 128
+   "vagas": null
   },
   {
    "cod_curso": "81042",
@@ -12056,7 +12814,7 @@
    "CPC_cont": 2.779,
    "ENADE_cont": 1.597,
    "IDD": 2.58,
-   "vagas": 196
+   "vagas": null
   },
   {
    "cod_curso": "1283947",
@@ -12073,7 +12831,7 @@
    "CPC_cont": 2.588,
    "ENADE_cont": 1.49,
    "IDD": 2.121,
-   "vagas": 182
+   "vagas": null
   },
   {
    "cod_curso": "97251",
@@ -12090,7 +12848,7 @@
    "CPC_cont": 3.213,
    "ENADE_cont": 2.412,
    "IDD": 3.069,
-   "vagas": 100
+   "vagas": null
   },
   {
    "cod_curso": "1303507",
@@ -12107,7 +12865,7 @@
    "CPC_cont": 2.946,
    "ENADE_cont": 2.283,
    "IDD": 2.757,
-   "vagas": 114
+   "vagas": null
   },
   {
    "cod_curso": "1185942",
@@ -12124,7 +12882,7 @@
    "CPC_cont": 2.222,
    "ENADE_cont": 1.418,
    "IDD": 3.467,
-   "vagas": 109
+   "vagas": null
   },
   {
    "cod_curso": "1322854",
@@ -12158,7 +12916,7 @@
    "CPC_cont": null,
    "ENADE_cont": 0.0,
    "IDD": 0.0,
-   "vagas": 121
+   "vagas": null
   },
   {
    "cod_curso": "1283949",
@@ -12175,7 +12933,7 @@
    "CPC_cont": 2.193,
    "ENADE_cont": 1.025,
    "IDD": 1.837,
-   "vagas": 236
+   "vagas": null
   },
   {
    "cod_curso": "1330949",
@@ -12192,7 +12950,7 @@
    "CPC_cont": 2.759,
    "ENADE_cont": 1.821,
    "IDD": 2.683,
-   "vagas": 173
+   "vagas": null
   },
   {
    "cod_curso": "1189658",
@@ -12209,7 +12967,7 @@
    "CPC_cont": 2.557,
    "ENADE_cont": 1.725,
    "IDD": 3.046,
-   "vagas": 85
+   "vagas": null
   },
   {
    "cod_curso": "1285270",
@@ -12226,7 +12984,7 @@
    "CPC_cont": 2.966,
    "ENADE_cont": 2.679,
    "IDD": 1.876,
-   "vagas": 58
+   "vagas": null
   },
   {
    "cod_curso": "1354605",
@@ -12243,7 +13001,7 @@
    "CPC_cont": 2.67,
    "ENADE_cont": 2.492,
    "IDD": 3.084,
-   "vagas": 92
+   "vagas": null
   },
   {
    "cod_curso": "1047075",
@@ -12260,7 +13018,7 @@
    "CPC_cont": 3.062,
    "ENADE_cont": 2.976,
    "IDD": 3.355,
-   "vagas": 112
+   "vagas": null
   },
   {
    "cod_curso": "1303648",
@@ -12277,7 +13035,7 @@
    "CPC_cont": 2.514,
    "ENADE_cont": 1.63,
    "IDD": 2.026,
-   "vagas": 141
+   "vagas": null
   },
   {
    "cod_curso": "1199181",
@@ -12294,7 +13052,7 @@
    "CPC_cont": 3.034,
    "ENADE_cont": 2.395,
    "IDD": 2.814,
-   "vagas": 70
+   "vagas": null
   },
   {
    "cod_curso": "1279809",
@@ -12311,7 +13069,7 @@
    "CPC_cont": 2.945,
    "ENADE_cont": 2.497,
    "IDD": 3.096,
-   "vagas": 110
+   "vagas": null
   },
   {
    "cod_curso": "1303522",
@@ -12328,7 +13086,7 @@
    "CPC_cont": 2.917,
    "ENADE_cont": 1.939,
    "IDD": 2.719,
-   "vagas": 246
+   "vagas": null
   },
   {
    "cod_curso": "1330540",
@@ -12345,7 +13103,7 @@
    "CPC_cont": null,
    "ENADE_cont": 0.0,
    "IDD": 0.0,
-   "vagas": 127
+   "vagas": null
   },
   {
    "cod_curso": "1330482",
@@ -12362,7 +13120,7 @@
    "CPC_cont": 2.626,
    "ENADE_cont": 1.884,
    "IDD": 2.449,
-   "vagas": 248
+   "vagas": null
   },
   {
    "cod_curso": "1280396",
@@ -12379,7 +13137,7 @@
    "CPC_cont": 2.955,
    "ENADE_cont": 2.218,
    "IDD": 2.961,
-   "vagas": 570
+   "vagas": null
   },
   {
    "cod_curso": "1303960",
@@ -12396,7 +13154,7 @@
    "CPC_cont": 2.666,
    "ENADE_cont": 2.246,
    "IDD": 2.18,
-   "vagas": 60
+   "vagas": null
   },
   {
    "cod_curso": "110394",
@@ -12413,7 +13171,7 @@
    "CPC_cont": 2.715,
    "ENADE_cont": 2.318,
    "IDD": 3.094,
-   "vagas": 366
+   "vagas": null
   },
   {
    "cod_curso": "1104097",
@@ -12430,7 +13188,7 @@
    "CPC_cont": 1.872,
    "ENADE_cont": 0.478,
    "IDD": 1.537,
-   "vagas": 35
+   "vagas": null
   },
   {
    "cod_curso": "1102225",
@@ -12447,7 +13205,7 @@
    "CPC_cont": 2.248,
    "ENADE_cont": 1.647,
    "IDD": 1.513,
-   "vagas": 414
+   "vagas": null
   },
   {
    "cod_curso": "1300025",
@@ -12464,7 +13222,7 @@
    "CPC_cont": 2.642,
    "ENADE_cont": 1.902,
    "IDD": 2.618,
-   "vagas": 484
+   "vagas": null
   },
   {
    "cod_curso": "1299628",
@@ -12481,7 +13239,7 @@
    "CPC_cont": 2.598,
    "ENADE_cont": 1.238,
    "IDD": 2.45,
-   "vagas": 232
+   "vagas": null
   },
   {
    "cod_curso": "1280381",
@@ -12498,7 +13256,7 @@
    "CPC_cont": 2.723,
    "ENADE_cont": 1.529,
    "IDD": 2.332,
-   "vagas": 476
+   "vagas": null
   },
   {
    "cod_curso": "21030",
@@ -12515,7 +13273,7 @@
    "CPC_cont": 2.974,
    "ENADE_cont": 1.97,
    "IDD": 3.227,
-   "vagas": 104
+   "vagas": null
   },
   {
    "cod_curso": "64489",
@@ -12532,7 +13290,7 @@
    "CPC_cont": 2.243,
    "ENADE_cont": 2.185,
    "IDD": 2.663,
-   "vagas": 64
+   "vagas": null
   },
   {
    "cod_curso": "1383214",
@@ -12549,7 +13307,7 @@
    "CPC_cont": 2.083,
    "ENADE_cont": 1.62,
    "IDD": 2.694,
-   "vagas": 123
+   "vagas": null
   },
   {
    "cod_curso": "71427",
@@ -12566,7 +13324,7 @@
    "CPC_cont": 2.889,
    "ENADE_cont": 2.46,
    "IDD": 3.386,
-   "vagas": 80
+   "vagas": null
   },
   {
    "cod_curso": "71449",
@@ -12583,7 +13341,7 @@
    "CPC_cont": 2.792,
    "ENADE_cont": 2.149,
    "IDD": 2.729,
-   "vagas": 35
+   "vagas": null
   },
   {
    "cod_curso": "1287255",
@@ -12600,7 +13358,7 @@
    "CPC_cont": 2.941,
    "ENADE_cont": 2.207,
    "IDD": 2.724,
-   "vagas": 150
+   "vagas": null
   },
   {
    "cod_curso": "1280617",
@@ -12617,7 +13375,7 @@
    "CPC_cont": 2.281,
    "ENADE_cont": 1.991,
    "IDD": 3.553,
-   "vagas": 180
+   "vagas": null
   },
   {
    "cod_curso": "1353175",
@@ -12634,7 +13392,7 @@
    "CPC_cont": 2.438,
    "ENADE_cont": 1.736,
    "IDD": 2.952,
-   "vagas": 99
+   "vagas": null
   },
   {
    "cod_curso": "1323255",
@@ -12651,7 +13409,7 @@
    "CPC_cont": 2.398,
    "ENADE_cont": 1.675,
    "IDD": 1.276,
-   "vagas": 137
+   "vagas": null
   },
   {
    "cod_curso": "1349447",
@@ -12668,7 +13426,7 @@
    "CPC_cont": 2.104,
    "ENADE_cont": 1.755,
    "IDD": 0.0,
-   "vagas": 90
+   "vagas": null
   },
   {
    "cod_curso": "1350002",
@@ -12685,7 +13443,7 @@
    "CPC_cont": 2.246,
    "ENADE_cont": 1.91,
    "IDD": 2.19,
-   "vagas": 88
+   "vagas": null
   },
   {
    "cod_curso": "1332047",
@@ -12702,7 +13460,7 @@
    "CPC_cont": 2.642,
    "ENADE_cont": 2.118,
    "IDD": 2.458,
-   "vagas": 100
+   "vagas": null
   },
   {
    "cod_curso": "1280539",
@@ -12719,7 +13477,7 @@
    "CPC_cont": 2.006,
    "ENADE_cont": 0.44,
    "IDD": 1.231,
-   "vagas": 304
+   "vagas": null
   },
   {
    "cod_curso": "1332445",
@@ -12736,7 +13494,7 @@
    "CPC_cont": 3.011,
    "ENADE_cont": 2.827,
    "IDD": 3.524,
-   "vagas": 216
+   "vagas": null
   },
   {
    "cod_curso": "1172230",
@@ -12753,7 +13511,7 @@
    "CPC_cont": 3.276,
    "ENADE_cont": 3.108,
    "IDD": 3.293,
-   "vagas": 100
+   "vagas": null
   },
   {
    "cod_curso": "1180253",
@@ -12770,7 +13528,7 @@
    "CPC_cont": 1.644,
    "ENADE_cont": 1.208,
    "IDD": 2.613,
-   "vagas": 152
+   "vagas": null
   },
   {
    "cod_curso": "1322356",
@@ -12787,7 +13545,7 @@
    "CPC_cont": 3.488,
    "ENADE_cont": 3.457,
    "IDD": 4.152,
-   "vagas": 224
+   "vagas": null
   },
   {
    "cod_curso": "1364732",
@@ -12804,7 +13562,7 @@
    "CPC_cont": 2.541,
    "ENADE_cont": 1.583,
    "IDD": 1.893,
-   "vagas": 80
+   "vagas": null
   },
   {
    "cod_curso": "5001082",
@@ -12821,7 +13579,7 @@
    "CPC_cont": 1.393,
    "ENADE_cont": 0.314,
    "IDD": 1.285,
-   "vagas": 0
+   "vagas": null
   },
   {
    "cod_curso": "1199602",
@@ -12838,7 +13596,7 @@
    "CPC_cont": 1.742,
    "ENADE_cont": 0.961,
    "IDD": 1.609,
-   "vagas": 110
+   "vagas": null
   },
   {
    "cod_curso": "1349901",
@@ -12855,7 +13613,7 @@
    "CPC_cont": 2.765,
    "ENADE_cont": 1.856,
    "IDD": 3.109,
-   "vagas": 524
+   "vagas": null
   },
   {
    "cod_curso": "1365441",
@@ -12872,7 +13630,7 @@
    "CPC_cont": 4.089,
    "ENADE_cont": 3.423,
    "IDD": 4.76,
-   "vagas": 238
+   "vagas": null
   },
   {
    "cod_curso": "1288270",
@@ -12889,7 +13647,7 @@
    "CPC_cont": 3.62,
    "ENADE_cont": 3.497,
    "IDD": 2.864,
-   "vagas": 34
+   "vagas": null
   },
   {
    "cod_curso": "1358416",
@@ -12906,7 +13664,7 @@
    "CPC_cont": 2.902,
    "ENADE_cont": 2.565,
    "IDD": 3.675,
-   "vagas": 27
+   "vagas": null
   },
   {
    "cod_curso": "1262723",
@@ -12923,7 +13681,7 @@
    "CPC_cont": 1.932,
    "ENADE_cont": 0.213,
    "IDD": 1.468,
-   "vagas": 100
+   "vagas": null
   },
   {
    "cod_curso": "1364140",
@@ -12940,7 +13698,7 @@
    "CPC_cont": 2.642,
    "ENADE_cont": 2.0,
    "IDD": 4.358,
-   "vagas": 110
+   "vagas": null
   },
   {
    "cod_curso": "1385544",
@@ -12957,7 +13715,7 @@
    "CPC_cont": 2.87,
    "ENADE_cont": 2.469,
    "IDD": 2.575,
-   "vagas": 240
+   "vagas": null
   },
   {
    "cod_curso": "1441848",
@@ -12974,7 +13732,7 @@
    "CPC_cont": 3.396,
    "ENADE_cont": 3.202,
    "IDD": 2.954,
-   "vagas": 30
+   "vagas": null
   },
   {
    "cod_curso": "1325174",
@@ -12991,7 +13749,7 @@
    "CPC_cont": 1.433,
    "ENADE_cont": 1.567,
    "IDD": 1.495,
-   "vagas": 203
+   "vagas": null
   },
   {
    "cod_curso": "1288776",
@@ -13008,7 +13766,7 @@
    "CPC_cont": 2.604,
    "ENADE_cont": 1.778,
    "IDD": 3.24,
-   "vagas": 95
+   "vagas": null
   },
   {
    "cod_curso": "1283818",
@@ -13025,7 +13783,7 @@
    "CPC_cont": 3.256,
    "ENADE_cont": 2.871,
    "IDD": 3.258,
-   "vagas": 188
+   "vagas": null
   },
   {
    "cod_curso": "81052",
@@ -13042,7 +13800,7 @@
    "CPC_cont": 1.628,
    "ENADE_cont": 1.486,
    "IDD": 0.853,
-   "vagas": 74
+   "vagas": null
   },
   {
    "cod_curso": "1365027",
@@ -13059,7 +13817,7 @@
    "CPC_cont": 3.095,
    "ENADE_cont": 1.84,
    "IDD": 2.651,
-   "vagas": 132
+   "vagas": null
   },
   {
    "cod_curso": "1324797",
@@ -13076,7 +13834,7 @@
    "CPC_cont": 2.795,
    "ENADE_cont": 1.843,
    "IDD": 2.812,
-   "vagas": 165
+   "vagas": null
   },
   {
    "cod_curso": "1325013",
@@ -13093,7 +13851,7 @@
    "CPC_cont": 3.091,
    "ENADE_cont": 2.127,
    "IDD": 2.556,
-   "vagas": 178
+   "vagas": null
   },
   {
    "cod_curso": "1395900",
@@ -13110,7 +13868,7 @@
    "CPC_cont": 2.067,
    "ENADE_cont": 1.03,
    "IDD": 1.792,
-   "vagas": 240
+   "vagas": null
   },
   {
    "cod_curso": "1350439",
@@ -13127,7 +13885,7 @@
    "CPC_cont": 2.982,
    "ENADE_cont": 2.592,
    "IDD": 1.768,
-   "vagas": 91
+   "vagas": null
   },
   {
    "cod_curso": "121395",
@@ -13144,7 +13902,7 @@
    "CPC_cont": 2.755,
    "ENADE_cont": 2.442,
    "IDD": 1.274,
-   "vagas": 0
+   "vagas": null
   },
   {
    "cod_curso": "102530",
@@ -13161,7 +13919,7 @@
    "CPC_cont": 3.509,
    "ENADE_cont": 4.046,
    "IDD": 3.689,
-   "vagas": 101
+   "vagas": null
   },
   {
    "cod_curso": "107894",
@@ -13178,7 +13936,7 @@
    "CPC_cont": 3.507,
    "ENADE_cont": 3.529,
    "IDD": 3.091,
-   "vagas": 53
+   "vagas": null
   },
   {
    "cod_curso": "84854",
@@ -13195,7 +13953,7 @@
    "CPC_cont": 3.342,
    "ENADE_cont": 3.601,
    "IDD": 3.068,
-   "vagas": 40
+   "vagas": null
   }
  ]
 }

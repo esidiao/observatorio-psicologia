@@ -344,7 +344,7 @@ def conferir_riqueza(tolerancia=0):
 
 # --------------------------------------------------------------------------- #
 
-def executar(ano, pular_cnes=False, competencia=None):
+def executar(ano, pular_cnes=False, competencia=None, pular_suas=False):
     _rodar("extrair_censo.py", "--ano", ano)
     _rodar("ingestao.py", "--ano", ano)
     _rodar("extrair_cpc.py", "--ano-censo", ano)
@@ -354,7 +354,17 @@ def executar(ano, pular_cnes=False, competencia=None):
     else:
         print("\n[PIPELINE] CNES pulado por pedido; a cobertura de saúde ficará nula "
               "e a proveniência dirá isso.")
-    _rodar("extrair_suas.py")
+    if not pular_suas:
+        _rodar("extrair_suas.py")
+    else:
+        # O CadSUAS vem da API MI Social, que é de terceiro e já respondeu
+        # 401 a uma extração inteira. Quando ela está fora, reextrair o Censo
+        # não deveria ficar bloqueado: a cobertura socioassistencial continua
+        # sendo a que está em disco, com a data de extração que ela declara.
+        # Pular é diferente de zerar, e a proveniência diz qual dos dois foi.
+        print("\n[PIPELINE] CadSUAS pulado por pedido; a cobertura "
+              "socioassistencial continua sendo a já extraída, com a data que "
+              "a proveniência declara.")
     _rodar("consolidar.py")
     _rodar("registro_autoral.py")
 
@@ -381,10 +391,17 @@ def main():
                                 formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--check-only", action="store_true",
                    help="só verifica se as fontes têm edição nova")
-    p.add_argument("--ano", type=int, default=2024, help="ano do Censo")
+    # O ano padrão acompanha a edição PUBLICADA, não a anterior: deixar
+    # 2024 aqui depois de publicar 2025 faz um `python etl/pipeline.py`
+    # sem argumento REGREDIR o conjunto para a edição antiga, com todos
+    # os portões passando.
+    p.add_argument("--ano", type=int, default=2025, help="ano do Censo")
     p.add_argument("--competencia", help="competência do CNES (AAAAMM)")
     p.add_argument("--pular-cnes", action="store_true",
                    help="não reextrai o CNES (demorado); a cobertura fica nula")
+    p.add_argument("--pular-suas", action="store_true",
+                   help="não reextrai o CadSUAS (API de terceiro, já respondeu "
+                        "401); a cobertura socioassistencial fica a já extraída")
     p.add_argument("--so-riqueza", action="store_true",
                    help="roda apenas a conferência de riqueza")
     args = p.parse_args()
@@ -395,7 +412,7 @@ def main():
     if args.so_riqueza:
         conferir_riqueza()
         return
-    executar(args.ano, args.pular_cnes, args.competencia)
+    executar(args.ano, args.pular_cnes, args.competencia, args.pular_suas)
 
 
 if __name__ == "__main__":

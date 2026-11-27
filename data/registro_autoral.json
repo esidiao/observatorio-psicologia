@@ -8,8 +8,8 @@
     "obra": "Observatório Nacional da Formação em Psicologia",
     "descricao": "Sítio estático data-driven com indicadores de acesso territorial, qualidade e cobertura assistencial dos cursos de Psicologia no Brasil: formulação e cálculo dos índices ICT, E, IAF, ICAP, ICRP e ICAS, catálogo de indicadores, textos e desenho editorial."
   },
-  "registrado_em": "2026-10-24T12:11:07+00:00",
-  "git_commit_ancora": "fccfc6d1b7433999db212fe849a810446843a0b9",
+  "registrado_em": "2026-11-26T23:58:49+00:00",
+  "git_commit_ancora": "babbe82cbf6d8a63cf399edf8dcc05ce652fb5d5",
   "algoritmo": "SHA-256 sobre o conteúdo com fim de linha normalizado em LF",
   "fundamento": "Lei 9.610/1998 (direitos autorais) e Lei 9.609/1998 (programa de computador). O resumo combinado é impressão digital única do conjunto; o commit Git ancora a data no histórico versionado.",
   "como_verificar": [
@@ -22,9 +22,9 @@
   ],
   "natureza": "Declaração datada de conteúdo, com anterioridade ancorada no histórico do repositório. Permite comparar uma cópia com o original arquivo a arquivo. Não é registro em cartório nem depósito no INPI, e não substitui nenhum dos dois.",
   "escopo": "Apenas material autoral: código, textos, templates e o desenho dos índices. Não inclui os dados públicos (INEP, DATASUS, IBGE), que pertencem às respectivas fontes, nem bibliotecas de terceiros.",
-  "n_arquivos": 38,
-  "bytes_totais": 494374,
-  "sha256_combinado": "37f925ef3c494e619c3e363d6db65da6cadc6f703f2139851a47d9883eb8d24f",
+  "n_arquivos": 41,
+  "bytes_totais": 596861,
+  "sha256_combinado": "75612615f9f4a5327f77f46b3983848a864ad97f6cff24506f5b8f0420490c52",
   "arquivos": [
     {
       "arquivo": "README.md",
@@ -58,9 +58,9 @@
     },
     {
       "arquivo": "etl/extrair_censo.py",
-      "bytes": 8876,
-      "linhas": 215,
-      "sha256": "e1d13ac32a05db2a1a72275063cc3231b3d968c0d4b709fa97a07cd3a7af801d"
+      "bytes": 31996,
+      "linhas": 706,
+      "sha256": "ec66e1c84179ecec9d7b24fdb61e48587764a294621d7afab90c9f742144add2"
     },
     {
       "arquivo": "etl/extrair_cnes.py",
@@ -88,21 +88,21 @@
     },
     {
       "arquivo": "etl/ingestao.py",
-      "bytes": 17942,
-      "linhas": 439,
-      "sha256": "93e773cc15c9c73d885d79c42a93ff210f8e2f204ba12189b5cfe83e3e0099ca"
+      "bytes": 35341,
+      "linhas": 793,
+      "sha256": "6cd91873e31a2888d0370203a26cda026bcf751c3855785c295c42168fb842f5"
     },
     {
       "arquivo": "etl/pipeline.py",
-      "bytes": 15121,
-      "linhas": 377,
-      "sha256": "e4f12f5eea67ea9277502bbbefb6f21e6264499b29c0e7a138b7dba5434b4cfb"
+      "bytes": 17502,
+      "linhas": 420,
+      "sha256": "8c6db82b8771b2568424fa328c9fd03cb93fc93c11d59f0ddb5baf1f42bf41ab"
     },
     {
       "arquivo": "etl/rede.py",
-      "bytes": 19893,
-      "linhas": 506,
-      "sha256": "2bc07a5d0a48df591c0a1fbb3807c421d47f73bf2ab0d152e01228e3a5637c12"
+      "bytes": 22110,
+      "linhas": 558,
+      "sha256": "6fea14d5759b83d373a0f20397974a4f8984eb53015deaffae1d67a8da4d5c11"
     },
     {
       "arquivo": "etl/registro_autoral.py",
@@ -112,21 +112,21 @@
     },
     {
       "arquivo": "etl/serie.py",
-      "bytes": 11026,
-      "linhas": 268,
-      "sha256": "47ce3b843bd809e9826107d2d7db30281ab056d88c1aec59c28e5179027802fe"
+      "bytes": 23471,
+      "linhas": 514,
+      "sha256": "c51ec4147c56623b2eea9cad10827f36a5461b8cf4070cd91e2edc54318891ad"
     },
     {
       "arquivo": "site/build.py",
-      "bytes": 31625,
-      "linhas": 730,
-      "sha256": "bcba4588094a5b04be33da65879dfa02302ce72fac78b960edb40cc8932783ba"
+      "bytes": 34722,
+      "linhas": 789,
+      "sha256": "618677b559e1d115425ec9533052693a485c082a5cfb97e355b9f8d6fdc3b77e"
     },
     {
       "arquivo": "site/catalogo.py",
-      "bytes": 34667,
-      "linhas": 673,
-      "sha256": "acdf578486808b5a90db853410b487f3774ee8bbd2c84a6ee9c7029363129ca8"
+      "bytes": 39615,
+      "linhas": 759,
+      "sha256": "0ade326cf8062a9c5095f06052adfd7bc5d9787e82d6bd914a0820fa514cac7d"
     },
     {
       "arquivo": "site/estatistica.py",
@@ -202,9 +202,9 @@
     },
     {
       "arquivo": "site/templates/serie.html.j2",
-      "bytes": 6914,
-      "linhas": 201,
-      "sha256": "3b024e3e4a83c52aa786fecd6125c742ed28282a6dcf20202e73ea6c7c34daad"
+      "bytes": 7211,
+      "linhas": 206,
+      "sha256": "51b8349b6a9e420394a5569c266135c2c4dea754036c32f535efe85301c3885e"
     },
     {
       "arquivo": "site/templates/uf.html.j2",
@@ -225,6 +225,12 @@
       "sha256": "e3dfc00ae20ff3c91a12d38892075ced987dc509f96aea469e767b7f72049a25"
     },
     {
+      "arquivo": "tests/test_acessibilidade.py",
+      "bytes": 18132,
+      "linhas": 443,
+      "sha256": "6851709ed6d47a8fc43b29abba7824ebbb2091a8494b7a936ff99242241b142d"
+    },
+    {
       "arquivo": "tests/test_catalogo.py",
       "bytes": 5979,
       "linhas": 157,
@@ -232,15 +238,27 @@
     },
     {
       "arquivo": "tests/test_check_fontes.py",
-      "bytes": 8989,
+      "bytes": 8995,
       "linhas": 256,
-      "sha256": "3594e6ef48427727ce2469a63e5caae2ca4db536d55bd5391826b221e0f09d77"
+      "sha256": "5beccb291913a8e0985f42d91a8a319f0dbd945f68e8cacaaca2c4dc953a34cb"
+    },
+    {
+      "arquivo": "tests/test_conteudo_publicado.py",
+      "bytes": 10602,
+      "linhas": 254,
+      "sha256": "bce263da4c50bd508543b07b2b906c9180f0f7b5c520b92ca2ed5033d3bce805"
     },
     {
       "arquivo": "tests/test_links.py",
       "bytes": 7342,
       "linhas": 181,
       "sha256": "37c4f21610aa9485585ff5d22d3dec7575069c8fc848d3ec52472dab049537db"
+    },
+    {
+      "arquivo": "tests/test_sem_vazamento.py",
+      "bytes": 7843,
+      "linhas": 171,
+      "sha256": "a6c6537c000599b7af57e5dc6b310874b7a24051ad0be308198c536fe2903130"
     },
     {
       "arquivo": "tests/test_validacao.py",

@@ -5,17 +5,20 @@
   "match": "igualdade sobre o rótulo CINE normalizado",
   "observacao": "Somente campos com significado estável entre edições. Campos de perfil e qualidade mudam de definição entre anos e não entram na série.",
   "n_ies_no_brasil": "Instituições DISTINTAS no país, contadas sobre o conjunto nacional de códigos — não a soma das contagens estaduais, que conta em dobro quem oferta em mais de um estado.",
-  "gerado_em": "2026-09-10"
+  "gerado_em": "2026-11-26"
  },
  "anos": [
   "2021",
   "2022",
   "2023",
-  "2024"
+  "2024",
+  "2025"
  ],
  "campos": [
   "vagas_presencial",
   "vagas_ead",
+  "vagas_semipresencial",
+  "vagas_em_extincao",
   "vagas_total",
   "n_cursos_presencial",
   "n_ies",
@@ -29,6 +32,8 @@
   "2021": {
    "vagas_presencial": 247576,
    "vagas_ead": 7624,
+   "vagas_semipresencial": null,
+   "vagas_em_extincao": null,
    "vagas_total": 255200,
    "n_cursos_presencial": 1016,
    "n_ies": 840,
@@ -41,6 +46,8 @@
   "2022": {
    "vagas_presencial": 262870,
    "vagas_ead": 4057,
+   "vagas_semipresencial": null,
+   "vagas_em_extincao": null,
    "vagas_total": 266927,
    "n_cursos_presencial": 1118,
    "n_ies": 915,
@@ -53,6 +60,8 @@
   "2023": {
    "vagas_presencial": 279606,
    "vagas_ead": 2905,
+   "vagas_semipresencial": null,
+   "vagas_em_extincao": null,
    "vagas_total": 282511,
    "n_cursos_presencial": 1203,
    "n_ies": 985,
@@ -65,6 +74,8 @@
   "2024": {
    "vagas_presencial": 276250,
    "vagas_ead": 549,
+   "vagas_semipresencial": null,
+   "vagas_em_extincao": null,
    "vagas_total": 276799,
    "n_cursos_presencial": 1256,
    "n_ies": 1032,
@@ -73,6 +84,20 @@
    "ead_polos_municipios": 105,
    "matriculas": 375574,
    "concluintes": 49065
+  },
+  "2025": {
+   "vagas_presencial": 296638,
+   "vagas_ead": 591,
+   "vagas_semipresencial": 0,
+   "vagas_em_extincao": 200,
+   "vagas_total": 297229,
+   "n_cursos_presencial": 1316,
+   "n_ies": 1080,
+   "municipios_oferta": 514,
+   "ead_polos_registros": 2500,
+   "ead_polos_municipios": 1488,
+   "matriculas": 410621,
+   "concluintes": 44301
   }
  },
  "ufs": {
@@ -124,6 +149,20 @@
     "ead_polos_municipios": 0,
     "matriculas": 793,
     "concluintes": 63
+   },
+   "2025": {
+    "vagas_presencial": 1124,
+    "vagas_ead": 0,
+    "vagas_semipresencial": 0,
+    "vagas_em_extincao": 0,
+    "vagas_total": 1124,
+    "n_cursos_presencial": 5,
+    "n_ies": 5,
+    "municipios_oferta": 1,
+    "ead_polos_registros": 16,
+    "ead_polos_municipios": 13,
+    "matriculas": 885,
+    "concluintes": 116
    }
   },
   "AL": {
@@ -174,6 +213,20 @@
     "ead_polos_municipios": 1,
     "matriculas": 4947,
     "concluintes": 563
+   },
+   "2025": {
+    "vagas_presencial": 3401,
+    "vagas_ead": 0,
+    "vagas_semipresencial": 0,
+    "vagas_em_extincao": 0,
+    "vagas_total": 3401,
+    "n_cursos_presencial": 13,
+    "n_ies": 12,
+    "municipios_oferta": 4,
+    "ead_polos_registros": 30,
+    "ead_polos_municipios": 21,
+    "matriculas": 5381,
+    "concluintes": 585
    }
   },
   "AM": {
@@ -224,6 +277,20 @@
     "ead_polos_municipios": 1,
     "matriculas": 6403,
     "concluintes": 575
+   },
+   "2025": {
+    "vagas_presencial": 5755,
+    "vagas_ead": 0,
+    "vagas_semipresencial": 0,
+    "vagas_em_extincao": 0,
+    "vagas_total": 5755,
+    "n_cursos_presencial": 22,
+    "n_ies": 18,
+    "municipios_oferta": 6,
+    "ead_polos_registros": 45,
+    "ead_polos_municipios": 28,
+    "matriculas": 6786,
+    "concluintes": 352
    }
   },
   "AP": {
@@ -274,6 +341,20 @@
     "ead_polos_municipios": 0,
     "matriculas": 905,
     "concluintes": 95
+   },
+   "2025": {
+    "vagas_presencial": 842,
+    "vagas_ead": 0,
+    "vagas_semipresencial": 0,
+    "vagas_em_extincao": 0,
+    "vagas_total": 842,
+    "n_cursos_presencial": 5,
+    "n_ies": 5,
+    "municipios_oferta": 1,
+    "ead_polos_registros": 10,
+    "ead_polos_municipios": 7,
+    "matriculas": 1170,
+    "concluintes": 69
    }
   },
   "BA": {
@@ -324,6 +405,20 @@
     "ead_polos_municipios": 3,
     "matriculas": 18901,
     "concluintes": 2342
+   },
+   "2025": {
+    "vagas_presencial": 13284,
+    "vagas_ead": 0,
+    "vagas_semipresencial": 0,
+    "vagas_em_extincao": 0,
+    "vagas_total": 13284,
+    "n_cursos_presencial": 75,
+    "n_ies": 70,
+    "municipios_oferta": 28,
+    "ead_polos_registros": 165,
+    "ead_polos_municipios": 118,
+    "matriculas": 21134,
+    "concluintes": 2156
    }
   },
   "CE": {
@@ -374,6 +469,20 @@
     "ead_polos_municipios": 3,
     "matriculas": 15331,
     "concluintes": 1649
+   },
+   "2025": {
+    "vagas_presencial": 13335,
+    "vagas_ead": 0,
+    "vagas_semipresencial": 0,
+    "vagas_em_extincao": 0,
+    "vagas_total": 13335,
+    "n_cursos_presencial": 62,
+    "n_ies": 52,
+    "municipios_oferta": 20,
+    "ead_polos_registros": 123,
+    "ead_polos_municipios": 84,
+    "matriculas": 17317,
+    "concluintes": 1712
    }
   },
   "DF": {
@@ -424,6 +533,20 @@
     "ead_polos_municipios": 1,
     "matriculas": 10929,
     "concluintes": 1470
+   },
+   "2025": {
+    "vagas_presencial": 8742,
+    "vagas_ead": 4,
+    "vagas_semipresencial": 0,
+    "vagas_em_extincao": 0,
+    "vagas_total": 8746,
+    "n_cursos_presencial": 29,
+    "n_ies": 25,
+    "municipios_oferta": 1,
+    "ead_polos_registros": 30,
+    "ead_polos_municipios": 1,
+    "matriculas": 11513,
+    "concluintes": 1308
    }
   },
   "ES": {
@@ -474,6 +597,20 @@
     "ead_polos_municipios": 4,
     "matriculas": 6617,
     "concluintes": 968
+   },
+   "2025": {
+    "vagas_presencial": 5025,
+    "vagas_ead": 0,
+    "vagas_semipresencial": 0,
+    "vagas_em_extincao": 0,
+    "vagas_total": 5025,
+    "n_cursos_presencial": 28,
+    "n_ies": 28,
+    "municipios_oferta": 14,
+    "ead_polos_registros": 59,
+    "ead_polos_municipios": 35,
+    "matriculas": 7164,
+    "concluintes": 767
    }
   },
   "GO": {
@@ -524,6 +661,20 @@
     "ead_polos_municipios": 4,
     "matriculas": 14256,
     "concluintes": 1763
+   },
+   "2025": {
+    "vagas_presencial": 12063,
+    "vagas_ead": 0,
+    "vagas_semipresencial": 0,
+    "vagas_em_extincao": 0,
+    "vagas_total": 12063,
+    "n_cursos_presencial": 62,
+    "n_ies": 60,
+    "municipios_oferta": 27,
+    "ead_polos_registros": 64,
+    "ead_polos_municipios": 38,
+    "matriculas": 15667,
+    "concluintes": 1479
    }
   },
   "MA": {
@@ -574,6 +725,20 @@
     "ead_polos_municipios": 3,
     "matriculas": 7627,
     "concluintes": 850
+   },
+   "2025": {
+    "vagas_presencial": 22282,
+    "vagas_ead": 0,
+    "vagas_semipresencial": 0,
+    "vagas_em_extincao": 0,
+    "vagas_total": 22282,
+    "n_cursos_presencial": 27,
+    "n_ies": 23,
+    "municipios_oferta": 15,
+    "ead_polos_registros": 77,
+    "ead_polos_municipios": 65,
+    "matriculas": 8266,
+    "concluintes": 649
    }
   },
   "MG": {
@@ -624,6 +789,20 @@
     "ead_polos_municipios": 4,
     "matriculas": 32499,
     "concluintes": 4649
+   },
+   "2025": {
+    "vagas_presencial": 22331,
+    "vagas_ead": 0,
+    "vagas_semipresencial": 0,
+    "vagas_em_extincao": 0,
+    "vagas_total": 22331,
+    "n_cursos_presencial": 147,
+    "n_ies": 129,
+    "municipios_oferta": 62,
+    "ead_polos_registros": 221,
+    "ead_polos_municipios": 141,
+    "matriculas": 35484,
+    "concluintes": 4032
    }
   },
   "MS": {
@@ -674,6 +853,20 @@
     "ead_polos_municipios": 3,
     "matriculas": 4552,
     "concluintes": 629
+   },
+   "2025": {
+    "vagas_presencial": 2547,
+    "vagas_ead": 0,
+    "vagas_semipresencial": 0,
+    "vagas_em_extincao": 0,
+    "vagas_total": 2547,
+    "n_cursos_presencial": 16,
+    "n_ies": 13,
+    "municipios_oferta": 6,
+    "ead_polos_registros": 43,
+    "ead_polos_municipios": 29,
+    "matriculas": 4830,
+    "concluintes": 549
    }
   },
   "MT": {
@@ -724,6 +917,20 @@
     "ead_polos_municipios": 1,
     "matriculas": 5674,
     "concluintes": 715
+   },
+   "2025": {
+    "vagas_presencial": 5666,
+    "vagas_ead": 0,
+    "vagas_semipresencial": 0,
+    "vagas_em_extincao": 0,
+    "vagas_total": 5666,
+    "n_cursos_presencial": 37,
+    "n_ies": 36,
+    "municipios_oferta": 21,
+    "ead_polos_registros": 53,
+    "ead_polos_municipios": 36,
+    "matriculas": 6254,
+    "concluintes": 523
    }
   },
   "PA": {
@@ -774,6 +981,20 @@
     "ead_polos_municipios": 6,
     "matriculas": 9611,
     "concluintes": 1068
+   },
+   "2025": {
+    "vagas_presencial": 8064,
+    "vagas_ead": 0,
+    "vagas_semipresencial": 0,
+    "vagas_em_extincao": 0,
+    "vagas_total": 8064,
+    "n_cursos_presencial": 37,
+    "n_ies": 32,
+    "municipios_oferta": 13,
+    "ead_polos_registros": 121,
+    "ead_polos_municipios": 82,
+    "matriculas": 11184,
+    "concluintes": 1198
    }
   },
   "PB": {
@@ -824,6 +1045,20 @@
     "ead_polos_municipios": 1,
     "matriculas": 6962,
     "concluintes": 839
+   },
+   "2025": {
+    "vagas_presencial": 3891,
+    "vagas_ead": 0,
+    "vagas_semipresencial": 0,
+    "vagas_em_extincao": 0,
+    "vagas_total": 3891,
+    "n_cursos_presencial": 20,
+    "n_ies": 20,
+    "municipios_oferta": 8,
+    "ead_polos_registros": 27,
+    "ead_polos_municipios": 18,
+    "matriculas": 7628,
+    "concluintes": 893
    }
   },
   "PE": {
@@ -874,6 +1109,20 @@
     "ead_polos_municipios": 5,
     "matriculas": 16788,
     "concluintes": 2148
+   },
+   "2025": {
+    "vagas_presencial": 22430,
+    "vagas_ead": 0,
+    "vagas_semipresencial": 0,
+    "vagas_em_extincao": 0,
+    "vagas_total": 22430,
+    "n_cursos_presencial": 60,
+    "n_ies": 57,
+    "municipios_oferta": 23,
+    "ead_polos_registros": 108,
+    "ead_polos_municipios": 74,
+    "matriculas": 19268,
+    "concluintes": 2079
    }
   },
   "PI": {
@@ -924,6 +1173,20 @@
     "ead_polos_municipios": 1,
     "matriculas": 4825,
     "concluintes": 650
+   },
+   "2025": {
+    "vagas_presencial": 3593,
+    "vagas_ead": 0,
+    "vagas_semipresencial": 0,
+    "vagas_em_extincao": 0,
+    "vagas_total": 3593,
+    "n_cursos_presencial": 21,
+    "n_ies": 21,
+    "municipios_oferta": 8,
+    "ead_polos_registros": 30,
+    "ead_polos_municipios": 19,
+    "matriculas": 5066,
+    "concluintes": 500
    }
   },
   "PR": {
@@ -974,6 +1237,20 @@
     "ead_polos_municipios": 12,
     "matriculas": 22714,
     "concluintes": 2842
+   },
+   "2025": {
+    "vagas_presencial": 14975,
+    "vagas_ead": 587,
+    "vagas_semipresencial": 0,
+    "vagas_em_extincao": 200,
+    "vagas_total": 15562,
+    "n_cursos_presencial": 91,
+    "n_ies": 76,
+    "municipios_oferta": 33,
+    "ead_polos_registros": 210,
+    "ead_polos_municipios": 129,
+    "matriculas": 25032,
+    "concluintes": 3025
    }
   },
   "RJ": {
@@ -1024,6 +1301,20 @@
     "ead_polos_municipios": 13,
     "matriculas": 37688,
     "concluintes": 5145
+   },
+   "2025": {
+    "vagas_presencial": 29906,
+    "vagas_ead": 0,
+    "vagas_semipresencial": 0,
+    "vagas_em_extincao": 0,
+    "vagas_total": 29906,
+    "n_cursos_presencial": 82,
+    "n_ies": 42,
+    "municipios_oferta": 27,
+    "ead_polos_registros": 188,
+    "ead_polos_municipios": 62,
+    "matriculas": 40660,
+    "concluintes": 5064
    }
   },
   "RN": {
@@ -1074,6 +1365,20 @@
     "ead_polos_municipios": 3,
     "matriculas": 5526,
     "concluintes": 673
+   },
+   "2025": {
+    "vagas_presencial": 2800,
+    "vagas_ead": 0,
+    "vagas_semipresencial": 0,
+    "vagas_em_extincao": 0,
+    "vagas_total": 2800,
+    "n_cursos_presencial": 17,
+    "n_ies": 14,
+    "municipios_oferta": 7,
+    "ead_polos_registros": 17,
+    "ead_polos_municipios": 11,
+    "matriculas": 5988,
+    "concluintes": 825
    }
   },
   "RO": {
@@ -1124,6 +1429,20 @@
     "ead_polos_municipios": 0,
     "matriculas": 3290,
     "concluintes": 371
+   },
+   "2025": {
+    "vagas_presencial": 3384,
+    "vagas_ead": 0,
+    "vagas_semipresencial": 0,
+    "vagas_em_extincao": 0,
+    "vagas_total": 3384,
+    "n_cursos_presencial": 21,
+    "n_ies": 21,
+    "municipios_oferta": 9,
+    "ead_polos_registros": 28,
+    "ead_polos_municipios": 17,
+    "matriculas": 3459,
+    "concluintes": 375
    }
   },
   "RR": {
@@ -1174,6 +1493,20 @@
     "ead_polos_municipios": 0,
     "matriculas": 1190,
     "concluintes": 95
+   },
+   "2025": {
+    "vagas_presencial": 1093,
+    "vagas_ead": 0,
+    "vagas_semipresencial": 0,
+    "vagas_em_extincao": 0,
+    "vagas_total": 1093,
+    "n_cursos_presencial": 6,
+    "n_ies": 6,
+    "municipios_oferta": 1,
+    "ead_polos_registros": 10,
+    "ead_polos_municipios": 5,
+    "matriculas": 1307,
+    "concluintes": 146
    }
   },
   "RS": {
@@ -1224,6 +1557,20 @@
     "ead_polos_municipios": 12,
     "matriculas": 18983,
     "concluintes": 2060
+   },
+   "2025": {
+    "vagas_presencial": 12134,
+    "vagas_ead": 0,
+    "vagas_semipresencial": 0,
+    "vagas_em_extincao": 0,
+    "vagas_total": 12134,
+    "n_cursos_presencial": 77,
+    "n_ies": 58,
+    "municipios_oferta": 34,
+    "ead_polos_registros": 177,
+    "ead_polos_municipios": 118,
+    "matriculas": 19410,
+    "concluintes": 2145
    }
   },
   "SC": {
@@ -1274,6 +1621,20 @@
     "ead_polos_municipios": 9,
     "matriculas": 13189,
     "concluintes": 1681
+   },
+   "2025": {
+    "vagas_presencial": 8633,
+    "vagas_ead": 0,
+    "vagas_semipresencial": 0,
+    "vagas_em_extincao": 0,
+    "vagas_total": 8633,
+    "n_cursos_presencial": 65,
+    "n_ies": 47,
+    "municipios_oferta": 34,
+    "ead_polos_registros": 156,
+    "ead_polos_municipios": 93,
+    "matriculas": 15541,
+    "concluintes": 1588
    }
   },
   "SE": {
@@ -1324,6 +1685,20 @@
     "ead_polos_municipios": 1,
     "matriculas": 3190,
     "concluintes": 379
+   },
+   "2025": {
+    "vagas_presencial": 2267,
+    "vagas_ead": 0,
+    "vagas_semipresencial": 0,
+    "vagas_em_extincao": 0,
+    "vagas_total": 2267,
+    "n_cursos_presencial": 9,
+    "n_ies": 7,
+    "municipios_oferta": 4,
+    "ead_polos_registros": 23,
+    "ead_polos_municipios": 16,
+    "matriculas": 3579,
+    "concluintes": 360
    }
   },
   "SP": {
@@ -1374,6 +1749,20 @@
     "ead_polos_municipios": 13,
     "matriculas": 100143,
     "concluintes": 14553
+   },
+   "2025": {
+    "vagas_presencial": 65080,
+    "vagas_ead": 0,
+    "vagas_semipresencial": 0,
+    "vagas_em_extincao": 0,
+    "vagas_total": 65080,
+    "n_cursos_presencial": 271,
+    "n_ies": 195,
+    "municipios_oferta": 100,
+    "ead_polos_registros": 449,
+    "ead_polos_municipios": 214,
+    "matriculas": 107613,
+    "concluintes": 11422
    }
   },
   "TO": {
@@ -1424,6 +1813,20 @@
     "ead_polos_municipios": 1,
     "matriculas": 2041,
     "concluintes": 230
+   },
+   "2025": {
+    "vagas_presencial": 1991,
+    "vagas_ead": 0,
+    "vagas_semipresencial": 0,
+    "vagas_em_extincao": 0,
+    "vagas_total": 1991,
+    "n_cursos_presencial": 11,
+    "n_ies": 11,
+    "municipios_oferta": 7,
+    "ead_polos_registros": 20,
+    "ead_polos_municipios": 14,
+    "matriculas": 3035,
+    "concluintes": 384
    }
   }
  }
